@@ -96,6 +96,11 @@
         />
 
         <PortfolioCard mobile-layout
+          v-bind="projects.milan"
+          class="acmilan d-md-none"
+        />
+
+        <PortfolioCard mobile-layout
           v-bind="projects.avi"
           class="avi d-md-none"
         />
@@ -129,11 +134,6 @@
         <PortfolioCard mobile-layout
           v-bind="projects.disruptive"
           class="disruptive d-none d-md-block"
-        />
-
-        <PortfolioCard mobile-layout
-          v-bind="projects.milan"
-          class="acmilan d-md-none"
         />
 
         <PortfolioCard mobile-layout
