@@ -453,32 +453,4 @@ height: 300px;
 
 </style>
 
-<style src="~/static/styles/mobile.css">
-/* Project media retains its source composition at every viewport size. */
-.project-page .imgproject,
-.project-page .gallery-image,
-.project-page .cover-parallax {
-  display: block;
-  width: 100%;
-  height: auto !important;
-  min-height: 0 !important;
-  max-height: none !important;
-  aspect-ratio: var(--media-ratio, var(--image-ratio, 16 / 9)) !important;
-  background-size: contain !important;
-  background-position: center !important;
-  background-repeat: no-repeat;
-  transform: none;
-  align-self: start;
-}
-.project-page .imgbox {
-  overflow: visible;
-}
-.project-page .gallery-row,
-.project-page .gallery-column {
-  align-items: start;
-}
-
-.project-page .projectbox {
-  max-height: none;
-}
-</style>
+<style src="~/static/styles/mobile.css"></style>

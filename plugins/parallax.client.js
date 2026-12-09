@@ -21,16 +21,14 @@ function render() {
   const viewport = window.innerHeight
   const enabled = !motionQuery.matches && window.innerWidth >= 992 && window.matchMedia('(hover: hover) and (pointer: fine)').matches
   entries.forEach((entry, el) => {
-    const { width, height, top: visualTop } = el.getBoundingClientRect()
-    const top = visualTop - (entry.offset || 0)
+    const { width, height, top } = el.getBoundingClientRect()
     if (!width || !height) return
     // Opt-in frame movement preserves the photograph without overscanning it.
     if (el.dataset.parallaxMode === 'frame') {
       const progress = Math.max(0, Math.min(1, (viewport - top) / (viewport + height)))
       const offset = enabled ? (progress - 0.5) * 12 : 0
-      entry.offset = offset
       el.style.transform = `translateY(${offset}px)`
-      el.style.backgroundSize = 'contain'
+      el.style.backgroundSize = 'cover'
       el.style.backgroundPosition = 'center'
       el.style.backgroundRepeat = 'no-repeat'
       return

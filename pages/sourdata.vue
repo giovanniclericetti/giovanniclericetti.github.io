@@ -1,6 +1,6 @@
 <template>
 
-  <div class="project-page sourdata">
+  <div class="sourdata">
 
     <div class="container mt-4">
 
@@ -20,8 +20,8 @@
 
       <div cols="12" md="12" class=" mt-md-0 py-md-3 py-md-2 d-none d-md-block ">
 
-        <div role="img" :aria-label="$t(&quot;SourData brand identity and speculative data collection devices&quot;)" v-responsive-background="'/images/covers/hero/sourdata.jpg'" data-image-src="/images/covers/hero/sourdata.jpg" class="cover-parallax"
-             data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 2240 / 900"></div>
+        <img alt="" role="img" :aria-label="$t(&quot;SourData brand identity and speculative data collection devices&quot;)" v-responsive-background="'/images/covers/hero/sourdata.jpg'" data-image-src="/images/covers/hero/sourdata.jpg" class="cover-parallax"
+             data-parallax-image v-parallax>
       </div>
 
 
@@ -68,8 +68,8 @@
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <div role="img" :aria-label="$t(&quot;SourData devices displayed in presentation packaging&quot;)" v-responsive-background="'/images/sourdata/sourdata_2.jpg'" data-image-src="/images/sourdata/sourdata_2.jpg" class="img-parallax imgproject h600"
-                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 2240 / 1300"></div></div>
+            <img alt="" role="img" :aria-label="$t(&quot;SourData devices displayed in presentation packaging&quot;)" v-responsive-background="'/images/sourdata/sourdata_2.jpg'" data-image-src="/images/sourdata/sourdata_2.jpg" class="img-parallax imgproject h600"
+                 data-parallax-image v-parallax></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
@@ -82,8 +82,8 @@
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <div role="img" :aria-label="$t(&quot;Blue campaign posters introducing SourData products&quot;)" v-responsive-background="'/images/sourdata/sourdata_4.png'" data-image-src="/images/sourdata/sourdata_4.png" class="img-parallax imgproject h400"
-                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 2240 / 888"></div></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Blue campaign posters introducing SourData products&quot;)" v-responsive-background="'/images/sourdata/sourdata_4.png'" data-image-src="/images/sourdata/sourdata_4.png" class="img-parallax imgproject h400"
+                 data-parallax-image v-parallax></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
@@ -95,21 +95,21 @@
 
         <b-col cols="12" md="4" class="d-none d-md-block py-md-3 py-2 px-3">
         <div class="imgbox">
-          <div role="img" :aria-label="$t(&quot;Pink SourData wordmark on a typographic grid&quot;)" v-responsive-background="'/images/sourdata/sourdata_5.png'" data-image-src="/images/sourdata/sourdata_5.png" class="img-parallax imgproject h500"
-               data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 682 / 1042"></div></div>
+          <img alt="" role="img" :aria-label="$t(&quot;Pink SourData wordmark on a typographic grid&quot;)" v-responsive-background="'/images/sourdata/sourdata_5.png'" data-image-src="/images/sourdata/sourdata_5.png" class="img-parallax imgproject h500"
+               data-parallax-image v-parallax></div>
         </b-col>
 
 
         <b-col cols="12" md="8" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <div role="img" :aria-label="$t(&quot;Product descriptions and illustrations for the SourData collection&quot;)" v-responsive-background="'/images/sourdata/sourdata_6.png'" data-image-src="/images/sourdata/sourdata_6.png" class="img-parallax imgproject h500"
-                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 1520 / 1100"></div></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Product descriptions and illustrations for the SourData collection&quot;)" v-responsive-background="'/images/sourdata/sourdata_6.png'" data-image-src="/images/sourdata/sourdata_6.png" class="img-parallax imgproject h500"
+                 data-parallax-image v-parallax></div>
         </b-col>
 
         <b-col cols="12" md="12" class="d-none d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
-            <div role="img" :aria-label="$t(&quot;Diagram showing the SourData collection and exchange process&quot;)" v-responsive-background="'/images/sourdata/sourdata_9.png'" data-image-src="/images/sourdata/sourdata_9.png" class="img-parallax imgproject h400"
-                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 2240 / 900"></div></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Diagram showing the SourData collection and exchange process&quot;)" v-responsive-background="'/images/sourdata/sourdata_9.png'" data-image-src="/images/sourdata/sourdata_9.png" class="img-parallax imgproject h400"
+                 data-parallax-image v-parallax></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
@@ -120,20 +120,20 @@
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <div role="img" :aria-label="$t(&quot;Pink SourData packaging and collection devices beside fruit&quot;)" v-responsive-background="'/images/sourdata/sourdata_3.png'" data-image-src="/images/sourdata/sourdata_3.png" class="img-parallax imgproject h500"
-                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 2240 / 1100"></div></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Pink SourData packaging and collection devices beside fruit&quot;)" v-responsive-background="'/images/sourdata/sourdata_3.png'" data-image-src="/images/sourdata/sourdata_3.png" class="img-parallax imgproject h500"
+                 data-parallax-image v-parallax></div>
         </b-col>
 
         <b-col cols="12" md="6" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <div role="img" :aria-label="$t(&quot;SourData devices displayed beside a rose&quot;)" v-responsive-background="'/images/sourdata/sourdata_11.png'" data-image-src="/images/sourdata/sourdata_11.png" class="img-parallax imgproject h500"
-                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 1090 / 1100"></div></div>
+            <img alt="" role="img" :aria-label="$t(&quot;SourData devices displayed beside a rose&quot;)" v-responsive-background="'/images/sourdata/sourdata_11.png'" data-image-src="/images/sourdata/sourdata_11.png" class="img-parallax imgproject h500"
+                 data-parallax-image v-parallax></div>
         </b-col>
 
         <b-col cols="12" md="6" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <div role="img" :aria-label="$t(&quot;SourData collection devices and printed instructions&quot;)" v-responsive-background="'/images/sourdata/sourdata_10.png'" data-image-src="/images/sourdata/sourdata_10.png" class="img-parallax imgproject h500"
-                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 1090 / 1100"></div></div>
+            <img alt="" role="img" :aria-label="$t(&quot;SourData collection devices and printed instructions&quot;)" v-responsive-background="'/images/sourdata/sourdata_10.png'" data-image-src="/images/sourdata/sourdata_10.png" class="img-parallax imgproject h500"
+                 data-parallax-image v-parallax></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
@@ -149,20 +149,20 @@
 
         <b-col cols="12" md="4" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <div role="img" :aria-label="$t(&quot;Hand inserting a pink data token into the collection hub&quot;)" v-responsive-background="'/images/sourdata/sourdata_7.png'" data-image-src="/images/sourdata/sourdata_7.png" class="img-parallax imgproject h500"
-                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 872 / 1344"></div></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Hand inserting a pink data token into the collection hub&quot;)" v-responsive-background="'/images/sourdata/sourdata_7.png'" data-image-src="/images/sourdata/sourdata_7.png" class="img-parallax imgproject h500"
+                 data-parallax-image v-parallax></div>
         </b-col>
 
         <b-col cols="12" md="8" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <div role="img" :aria-label="$t(&quot;SourData personal-data dashboard with charts&quot;)" v-responsive-background="'/images/sourdata/sourdata_8.png'" data-image-src="/images/sourdata/sourdata_8.png" class="img-parallax imgproject h500"
-                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 1292 / 1000"></div></div>
+            <img alt="" role="img" :aria-label="$t(&quot;SourData personal-data dashboard with charts&quot;)" v-responsive-background="'/images/sourdata/sourdata_8.png'" data-image-src="/images/sourdata/sourdata_8.png" class="img-parallax imgproject h500"
+                 data-parallax-image v-parallax></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <div role="img" :aria-label="$t(&quot;Overview of pink and blue SourData website screens&quot;)" v-responsive-background="'/images/sourdata/sourdata_12.png'" data-image-src="/images/sourdata/sourdata_12.png" class="img-parallax imgproject h600"
-                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 2240 / 1400"></div></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Overview of pink and blue SourData website screens&quot;)" v-responsive-background="'/images/sourdata/sourdata_12.png'" data-image-src="/images/sourdata/sourdata_12.png" class="img-parallax imgproject h600"
+                 data-parallax-image v-parallax></div>
         </b-col>
 
 
