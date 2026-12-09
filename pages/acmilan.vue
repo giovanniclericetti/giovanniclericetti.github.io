@@ -1,6 +1,6 @@
 <template>
 
-  <div class="acmilan">
+  <div class="project-page acmilan">
 
 
 
@@ -24,7 +24,7 @@
 
 
 
-             data-parallax-image v-parallax></div>
+             data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 1139 / 440"></div>
       </div>
 
 

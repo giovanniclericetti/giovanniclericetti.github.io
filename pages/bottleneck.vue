@@ -1,6 +1,6 @@
 <template>
 
-  <div class="bottleneck">
+  <div class="project-page bottleneck">
 
     <div class="container mt-4">
 
@@ -13,8 +13,8 @@
 
       <div cols="12" md="12" class=" mt-md-0 py-md-3 py-md-2 d-none d-md-block ">
 
-        <img alt="" role="img" :aria-label="$t(&quot;Bottleneck notification platform on desktop and mobile&quot;)" v-responsive-background="'/images/covers/hero/bottleneck.jpg'" data-image-src="/images/covers/hero/bottleneck.jpg" class="cover-parallax"
-             data-parallax-image v-parallax>
+        <div role="img" :aria-label="$t(&quot;Bottleneck notification platform on desktop and mobile&quot;)" v-responsive-background="'/images/covers/hero/bottleneck.jpg'" data-image-src="/images/covers/hero/bottleneck.jpg" class="cover-parallax"
+             data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 2240 / 926"></div>
       </div>
 
 
@@ -60,8 +60,8 @@
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Bottleneck dashboard on laptop and smartphone&quot;)" v-responsive-background="'/images/bottleneck/bottleneck1.jpg'" data-image-src="/images/bottleneck/bottleneck1.jpg" class="img-parallax imgproject h600"
-                 data-parallax-image v-parallax></div>
+            <div role="img" :aria-label="$t(&quot;Bottleneck dashboard on laptop and smartphone&quot;)" v-responsive-background="'/images/bottleneck/bottleneck1.jpg'" data-image-src="/images/bottleneck/bottleneck1.jpg" class="img-parallax imgproject h600"
+                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 2240 / 1300"></div></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
@@ -81,26 +81,26 @@
 
         <b-col cols="12" md="8" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Notification taxonomy by urgency and application&quot;)" v-responsive-background="'/images/bottleneck/bottleneck2.jpg'" data-image-src="/images/bottleneck/bottleneck2.jpg" class="img-parallax imgproject h500"
-                 data-parallax-image v-parallax></div>
+            <div role="img" :aria-label="$t(&quot;Notification taxonomy by urgency and application&quot;)" v-responsive-background="'/images/bottleneck/bottleneck2.jpg'" data-image-src="/images/bottleneck/bottleneck2.jpg" class="img-parallax imgproject h500"
+                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 1970 / 1348"></div></div>
         </b-col>
 
         <b-col cols="12" md="4" class="d-none d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Flow diagram connecting Bottleneck features&quot;)" v-responsive-background="'/images/bottleneck/bottleneck3.jpg'" data-image-src="/images/bottleneck/bottleneck3.jpg" class="img-parallax imgproject h500"
-                 data-parallax-image v-parallax></div>
+            <div role="img" :aria-label="$t(&quot;Flow diagram connecting Bottleneck features&quot;)" v-responsive-background="'/images/bottleneck/bottleneck3.jpg'" data-image-src="/images/bottleneck/bottleneck3.jpg" class="img-parallax imgproject h500"
+                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 906 / 1306"></div></div>
         </b-col>
 
         <b-col cols="12" md="12" class="d-none d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Bottleneck information architecture diagram&quot;)" v-responsive-background="'/images/bottleneck/bottleneck5.jpg'" data-image-src="/images/bottleneck/bottleneck5.jpg" class="img-parallax imgproject h500"
-                 data-parallax-image v-parallax></div>
+            <div role="img" :aria-label="$t(&quot;Bottleneck information architecture diagram&quot;)" v-responsive-background="'/images/bottleneck/bottleneck5.jpg'" data-image-src="/images/bottleneck/bottleneck5.jpg" class="img-parallax imgproject h500"
+                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 2240 / 1008"></div></div>
         </b-col>
 
         <b-col cols="12" md="12" class="d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Bottleneck interface shown alongside research diagrams&quot;)" v-responsive-background="'/images/bottleneck/bottleneck6.jpg'" data-image-src="/images/bottleneck/bottleneck6.jpg" class="img-parallax imgproject h500"
-                 data-parallax-image v-parallax></div>
+            <div role="img" :aria-label="$t(&quot;Bottleneck interface shown alongside research diagrams&quot;)" v-responsive-background="'/images/bottleneck/bottleneck6.jpg'" data-image-src="/images/bottleneck/bottleneck6.jpg" class="img-parallax imgproject h500"
+                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 2240 / 1130"></div></div>
         </b-col>
 
 
@@ -151,21 +151,21 @@
 
         <b-col cols="12" md="12" class="d-block d-md-none  py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Overview of Bottleneck interface layouts and cards&quot;)" v-responsive-background="'/images/bottleneck/bottleneck4.jpg'" data-image-src="/images/bottleneck/bottleneck4.jpg" class="img-parallax imgproject " style="height: 250px;
+            <div role="img" :aria-label="$t(&quot;Overview of Bottleneck interface layouts and cards&quot;)" v-responsive-background="'/images/bottleneck/bottleneck4.jpg'" data-image-src="/images/bottleneck/bottleneck4.jpg" class="img-parallax imgproject " style="--media-ratio: 2240 / 1436; height: 250px;
      "
-                 data-parallax-image v-parallax></div>
+                 data-parallax-mode="frame" data-parallax-image v-parallax></div></div>
         </b-col>
 
         <b-col cols="12" md="12" class="d-none d-md-block d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Overview of Bottleneck interface layouts and cards&quot;)" v-responsive-background="'/images/bottleneck/bottleneck4.jpg'" data-image-src="/images/bottleneck/bottleneck4.jpg" class="img-parallax imgproject "
-                 data-parallax-image v-parallax></div>
+            <div role="img" :aria-label="$t(&quot;Overview of Bottleneck interface layouts and cards&quot;)" v-responsive-background="'/images/bottleneck/bottleneck4.jpg'" data-image-src="/images/bottleneck/bottleneck4.jpg" class="img-parallax imgproject "
+                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 2240 / 1436"></div></div>
         </b-col>
 
         <b-col cols="12" md="12" class="d-none d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Bottleneck integration with desktop operating systems&quot;)" v-responsive-background="'/images/bottleneck/bottleneck10.jpg'" data-image-src="/images/bottleneck/bottleneck10.jpg" class="img-parallax imgproject h500"
-                 data-parallax-image v-parallax></div>
+            <div role="img" :aria-label="$t(&quot;Bottleneck integration with desktop operating systems&quot;)" v-responsive-background="'/images/bottleneck/bottleneck10.jpg'" data-image-src="/images/bottleneck/bottleneck10.jpg" class="img-parallax imgproject h500"
+                 data-parallax-mode="frame" data-parallax-image v-parallax style="--media-ratio: 2240 / 900"></div></div>
         </b-col>
 
 

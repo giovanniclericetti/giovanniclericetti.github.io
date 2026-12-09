@@ -18,7 +18,7 @@ export default {
 
 <style scoped>
 .projectbox img {
-  width: 120%;
+  width: 100%;
   height: auto;
 
 
@@ -26,7 +26,7 @@ export default {
 
 .projectbox {
   background-color: white;
-  max-height: 600px;
+
   border-radius: var(--radius-medium, 20px);
   overflow: hidden;
 }
