@@ -26,12 +26,16 @@ export default {
   },
 
   // Global CSS: https://go.nuxtjs.dev/config-css
-  css: [],
+  css: ['~/static/styles/page-transitions.css'],
+
+  // The browser animates viewport snapshots, including the fixed mobile header.
+  pageTransition: { css: false },
 
   // Plugins to run before rendering page: https://go.nuxtjs.dev/config-plugins
   plugins: [
     '~/plugins/locale.js',
     '~/plugins/responsive-background.js',
+    { src: '~/plugins/page-transitions.client.js', mode: 'client' },
     { src: '~/plugins/image-guard.client.js', mode: 'client' },
     { src: '~/plugins/parallax.client.js', mode: 'client' },
     { src: '~/plugins/vue-prlx.js', mode: 'client' },

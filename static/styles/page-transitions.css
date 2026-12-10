@@ -1,0 +1,87 @@
+/* One viewport-sized surface: no transformed scroll containers or cloned DOM. */
+html.page-is-transitioning {
+  --page-transition-scale: 0.94;
+  --page-transition-radius: 28px;
+}
+
+html.page-is-transitioning::view-transition {
+  background: linear-gradient(45deg, #ffa857, #ff4466);
+}
+
+html.page-is-transitioning::view-transition-group(root) {
+  animation: none;
+}
+
+html.page-is-transitioning::view-transition-image-pair(root) {
+  isolation: isolate;
+}
+
+html.page-is-transitioning::view-transition-old(root),
+html.page-is-transitioning::view-transition-new(root) {
+  height: 100%;
+  mix-blend-mode: normal;
+  object-fit: cover;
+  overflow: clip;
+  transform-origin: center;
+  backface-visibility: hidden;
+}
+
+html.page-is-transitioning::view-transition-old(root) {
+  animation: portfolio-page-recede 340ms cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+
+html.page-is-transitioning::view-transition-new(root) {
+  animation: portfolio-page-arrive 700ms 260ms both;
+}
+
+/* Reveal the incoming text in the snapshot; normal scroll reveals resume after. */
+.page-is-transitioning .page-reveal {
+  opacity: 1;
+  transition: none;
+}
+
+.page-is-transitioning .portfolio-cursor {
+  visibility: hidden;
+}
+
+@keyframes portfolio-page-recede {
+  from {
+    transform: scale(1);
+    border-radius: 0;
+  }
+  to {
+    transform: scale(var(--page-transition-scale));
+    border-radius: var(--page-transition-radius);
+  }
+}
+
+@keyframes portfolio-page-arrive {
+  0% {
+    transform: translateY(100%) scale(var(--page-transition-scale));
+    border-radius: var(--page-transition-radius);
+    animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  54% {
+    transform: translateY(0) scale(var(--page-transition-scale));
+    border-radius: var(--page-transition-radius);
+    animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    border-radius: 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  html.page-is-transitioning {
+    --page-transition-scale: 0.92;
+    --page-transition-radius: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.page-is-transitioning::view-transition-old(root),
+  html.page-is-transitioning::view-transition-new(root) {
+    animation: none;
+  }
+}
