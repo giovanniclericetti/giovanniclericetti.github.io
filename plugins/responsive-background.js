@@ -1,5 +1,10 @@
 import Vue from 'vue'
-import { imageInfo, imageSource, imageVariant } from '~/utils/portfolio-images'
+import {
+  imageInfo,
+  imageSource,
+  imageVariant,
+  imagePreview,
+} from '~/utils/portfolio-images'
 
 const entries = new Map()
 let intersection
@@ -21,17 +26,26 @@ function update(el) {
   const travel =
     el.hasAttribute('data-parallax-image') &&
     el.dataset.parallaxMode !== 'frame' &&
-    window.innerWidth >= 992 && window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
+    window.innerWidth >= 992 &&
+    window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
     !window.matchMedia('(prefers-reduced-motion: reduce)').matches
       ? 64
       : 0
   // Supersample desktop artwork so small lettering and cover details stay crisp.
-  const pixelRatio = Math.max(window.devicePixelRatio || 1, window.innerWidth >= 992 ? 2 : 1)
+  const pixelRatio = Math.max(
+    window.devicePixelRatio || 1,
+    window.innerWidth >= 992 ? 2 : 1
+  )
   const required = info
     ? Math.max(width, ((height + travel) * info.width) / info.height) *
       pixelRatio
     : width * pixelRatio
-  const url = imageVariant(src, options.fullResolution && window.innerWidth >= 992 ? undefined : required * 1.06).url
+  const url = imageVariant(
+    src,
+    options.fullResolution && window.innerWidth >= 992
+      ? undefined
+      : required * 1.06
+  ).url
   if (entry.url === url) return
   entry.url = url
   if (!entry.loaded) el.classList.add('media-loading')
@@ -86,9 +100,19 @@ Vue.directive('responsive-background', {
       resize = 'ResizeObserver' in window ? new ResizeObserver(schedule) : null
       window.addEventListener('resize', schedule, { passive: true })
     }
-    const options = typeof binding.value === 'string' ? { src: binding.value } : binding.value
+    const options =
+      typeof binding.value === 'string' ? { src: binding.value } : binding.value
+    const preview = imagePreview(
+      options.mobile && window.innerWidth < 768 ? options.mobile : options.src
+    )
+    if (preview) {
+      el.style.backgroundImage = `url("${preview}")`
+      el.style.backgroundSize = 'cover'
+      el.style.backgroundPosition = 'center'
+    }
     const info = imageInfo(options.src)
-    if (info) el.style.setProperty('--media-ratio', `${info.width} / ${info.height}`)
+    if (info)
+      el.style.setProperty('--media-ratio', `${info.width} / ${info.height}`)
     entries.set(el, { value: binding.value, visible: !intersection })
     if (intersection) intersection.observe(el)
     if (resize) resize.observe(el)

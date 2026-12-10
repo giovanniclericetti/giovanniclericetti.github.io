@@ -21,6 +21,7 @@ export default function ({ app }) {
   const finish = (run) => {
     if (!run) return
     clearTimeout(run.timeout)
+    run.cleanups.forEach((cleanup) => cleanup())
     run.stage.remove()
     if (active !== run) return
     active = null
@@ -29,13 +30,37 @@ export default function ({ app }) {
 
   // A separate visual copy lets Vue render the destination immediately without
   // replacing the outgoing page mid-animation or capturing the backdrop into it.
-  const snapshot = (surface, scroll) => {
+  const snapshot = (surface, scroll, run) => {
     const copy = surface.cloneNode(true)
     copy.classList.add('transition-snapshot')
     copy.setAttribute('aria-hidden', 'true')
     copy.inert = true
     copy.querySelector('main').style.marginTop = `${-scroll}px`
     copy.querySelectorAll('[id]').forEach((node) => node.removeAttribute('id'))
+    if (run) {
+      const targets = copy.querySelectorAll('[data-image-src]')
+      surface.querySelectorAll('[data-image-src]').forEach((source, index) => {
+        const target = targets[index]
+        const update = () => {
+          target.style.backgroundImage = source.style.backgroundImage
+          target.classList.remove('media-loading', 'media-error')
+        }
+        source.addEventListener('portfolio:image-ready', update)
+        run.cleanups.push(() =>
+          source.removeEventListener('portfolio:image-ready', update)
+        )
+      })
+      copy.querySelectorAll('img[src]').forEach((img) => {
+        img.addEventListener(
+          'load',
+          () => {
+            img.classList.remove('media-loading', 'media-error')
+            img.style.removeProperty('background-image')
+          },
+          { once: true }
+        )
+      })
+    }
     return copy
   }
 
@@ -57,13 +82,19 @@ export default function ({ app }) {
     const outgoing = snapshot(surface, window.scrollY)
     stage.appendChild(outgoing)
     document.body.appendChild(stage)
-    const run = { path, stage, started: performance.now(), timeout: null }
+    const run = {
+      path,
+      stage,
+      started: performance.now(),
+      timeout: null,
+      cleanups: [],
+    }
     active = run
     root.classList.add('page-is-transitioning')
     outgoing.animate(
       [
         { transform: 'scale(1)', borderRadius: '0px' },
-        { transform: 'scale(0.8)', borderRadius: '28px' },
+        { transform: 'scale(0.9)', borderRadius: '28px' },
       ],
       {
         duration: 380,
@@ -116,14 +147,14 @@ export default function ({ app }) {
         requestAnimationFrame(async () => {
           if (active !== run) return
           const surface = document.querySelector('#__nuxt .portfolio-shell')
-          const incoming = snapshot(surface, window.scrollY)
+          const incoming = snapshot(surface, window.scrollY, run)
           incoming.classList.add('transition-incoming')
           run.stage.appendChild(incoming)
           try {
             await incoming.animate(
               [
-                { transform: 'translateY(100%) scale(0.8)' },
-                { transform: 'translateY(0) scale(0.8)' },
+                { transform: 'translateY(100%) scale(0.9)' },
+                { transform: 'translateY(0) scale(0.9)' },
               ],
               {
                 duration: 460,
@@ -135,7 +166,7 @@ export default function ({ app }) {
             if (active !== run) return
             await incoming.animate(
               [
-                { transform: 'scale(0.8)', borderRadius: '28px' },
+                { transform: 'scale(0.9)', borderRadius: '28px' },
                 { transform: 'scale(1)', borderRadius: '0px' },
               ],
               {

@@ -2,6 +2,7 @@
 import NuxtImg from '@nuxt/image/dist/runtime/components/nuxt-img.vue'
 import {
   imageInfo,
+  imagePreview,
   imageSource,
   imageVariant,
   imageCandidates,
@@ -28,9 +29,18 @@ export default {
         width: this.width || info.width,
         height: this.height || info.height,
         alt: this.alt,
-        style: info.width
-          ? { aspectRatio: `${info.width} / ${info.height}` }
-          : undefined,
+        style: {
+          ...(info.width
+            ? { aspectRatio: `${info.width} / ${info.height}` }
+            : {}),
+          ...(imagePreview(this.src)
+            ? {
+                backgroundImage: `url("${imagePreview(this.src)}")`,
+                backgroundSize: '100% 100%',
+                backgroundRepeat: 'no-repeat',
+              }
+            : {}),
+        },
         loading: this.loading,
         decoding: this.decoding,
       }
@@ -44,12 +54,16 @@ export default {
     },
   },
   mounted() {
-    this.imageReady = () => this.$el.classList.remove('media-loading', 'media-error')
+    this.imageReady = () => {
+      this.$el.classList.remove('media-loading', 'media-error')
+      this.$el.style.removeProperty('background-image')
+    }
     this.imageFailed = () => {
       this.$el.classList.remove('media-loading')
       this.$el.classList.add('media-error')
     }
     if (!this.$el.complete) this.$el.classList.add('media-loading')
+    else if (this.$el.naturalWidth) this.imageReady()
     this.$el.addEventListener('load', this.imageReady)
     // Preserve an original-format fallback if a browser cannot decode WebP.
     this.originalFallback = () => {

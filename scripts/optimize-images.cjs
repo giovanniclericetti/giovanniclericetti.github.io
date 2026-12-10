@@ -32,6 +32,13 @@ async function main() {
       .readFile(path.join(root, 'generated/image-cache.json'), 'utf8')
       .catch(() => '{}')
   )
+  const previewCache = JSON.parse(
+    await fs
+      .readFile(path.join(root, 'generated/image-preview-cache.json'), 'utf8')
+      .catch(() => '{}')
+  )
+  const previews = {}
+  const nextPreviewCache = {}
   const pending = new Map()
   const cache = {}
   const manifest = {}
@@ -45,11 +52,36 @@ async function main() {
         '/' +
         path.relative(path.join(root, 'static'), file).split(path.sep).join('/')
       // Preserve fine sponsor logos and lettering in the supplied cover artwork.
-      const losslessCover = /^\/images\/acm-partner-visibility\/(acm2_sm|acm2-next|acm2-card|preview_acm2|milan-card|acm3)\.png$/.test(src)
+      const losslessCover =
+        /^\/images\/acm-partner-visibility\/(acm2_sm|acm2-next|acm2-card|preview_acm2|milan-card|acm3)\.png$/.test(
+          src
+        )
       const photographic =
         src.startsWith('/images/acm-partner-visibility/') && !losslessCover
       const policy = photographic ? 'photo-webp-responsive-v2' : 'lossless-v1'
       const hash = crypto.createHash('sha256').update(input).digest('hex')
+      // Inline tiny recognizable previews: no network request on navigation.
+      const preview =
+        previewCache[src]?.hash === hash
+          ? previewCache[src].preview
+          : await sharp(input)
+              .resize({
+                width: 96,
+                height: 96,
+                fit: 'inside',
+                withoutEnlargement: true,
+              })
+              .webp({ quality: 40 })
+              .toBuffer()
+              .then(
+                (buffer) =>
+                  'data:image/webp;base64,' + buffer.toString('base64')
+              )
+              .catch(() => null)
+      if (preview) {
+        previews[src] = preview
+        nextPreviewCache[src] = { hash, preview }
+      }
       if (
         cached[src] &&
         cached[src].hash === hash &&
@@ -95,7 +127,9 @@ async function main() {
         ...new Set([...widths.filter((w) => w < width), width]),
       ]) {
         const quality = w >= 960 ? 94 : 86
-        const name = `${hash.slice(0, 16)}${photographic ? '-q' + quality : ''}-${w}.webp`
+        const name = `${hash.slice(0, 16)}${
+          photographic ? '-q' + quality : ''
+        }-${w}.webp`
         if (!pending.has(name))
           pending.set(
             name,
@@ -106,7 +140,11 @@ async function main() {
                 const temporary = dest + '.tmp'
                 await sharp(input)
                   .resize({ width: w, withoutEnlargement: true })
-                  .webp(photographic ? { quality, effort: 4 } : { lossless: true, effort: 0 })
+                  .webp(
+                    photographic
+                      ? { quality, effort: 4 }
+                      : { lossless: true, effort: 0 }
+                  )
                   .toFile(temporary)
                 await fs.rename(temporary, dest)
                 stat = await fs.stat(dest)
@@ -140,6 +178,14 @@ async function main() {
     }
   }
   await Promise.all(Array.from({ length: 4 }, worker))
+  await fs.writeFile(
+    path.join(root, 'generated/image-previews.json'),
+    JSON.stringify(previews)
+  )
+  await fs.writeFile(
+    path.join(root, 'generated/image-preview-cache.json'),
+    JSON.stringify(nextPreviewCache)
+  )
   // Remove derivatives whose sources or optimization policies are no longer used.
   const retained = new Set(
     Object.values(manifest).flatMap((entry) =>

@@ -1,3 +1,4 @@
+import previews from '~/generated/image-previews.json'
 import manifest from '~/generated/image-manifest.json'
 
 export function imageSource(src) {
@@ -23,4 +24,8 @@ export function imageCandidates(src) {
     (v) => imageVariant(src, v.width).url === v.url
   )
   return candidates.map((v) => `${v.url} ${v.width}w`).join(', ')
+}
+
+export function imagePreview(src) {
+  return previews[imageSource(src)]
 }

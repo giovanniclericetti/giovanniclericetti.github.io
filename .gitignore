@@ -95,3 +95,6 @@ sw.*
 /generated/image-manifest.json
 /generated/background-routes.json
 /generated/image-cache.json
+
+/generated/image-previews.json
+/generated/image-preview-cache.json
