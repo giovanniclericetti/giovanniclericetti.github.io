@@ -2,6 +2,80 @@ export default function ({ app }) {
   const root = document.documentElement
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
   let active = null
+  let preparation = null
+
+  const canAnimate = (to, from) =>
+    document.startViewTransition &&
+    !reducedMotion.matches &&
+    from.matched.length &&
+    to.path !== from.path &&
+    !document.hidden
+
+  const setBackdrop = (to) => {
+    // Read the same CSS token used by project headings, without duplicating colors.
+    const probe = document.createElement('div')
+    const slug = to.path.split('/').filter(Boolean)[0] || 'index'
+    probe.className = slug.startsWith('acm') ? 'acmilan' : slug
+    probe.hidden = true
+    document.body.appendChild(probe)
+    const primary = getComputedStyle(probe)
+      .getPropertyValue('--color-primary')
+      .trim()
+    probe.remove()
+    root.style.setProperty(
+      '--page-transition-background',
+      primary || 'linear-gradient(45deg, #ffa857, #ff4466)'
+    )
+  }
+
+  const clearPreparation = () => {
+    if (!preparation) return
+    clearTimeout(preparation.timeout)
+    preparation.animation.cancel()
+    preparation = null
+    root.classList.remove('page-is-preparing')
+    root.style.removeProperty('--page-transition-scroll')
+    root.style.removeProperty('--page-transition-height')
+  }
+
+  // Registered before Nuxt's component/data loading guards: visual feedback
+  // begins on navigation, even when the destination chunk is still downloading.
+  app.router.beforeEach((to, from, next) => {
+    clearPreparation()
+    setBackdrop(to)
+    if (!active && canAnimate(to, from)) {
+      const surface = document.querySelector('.portfolio-shell')
+      if (surface) {
+        root.style.setProperty(
+          '--page-transition-scroll',
+          `${window.scrollY}px`
+        )
+        root.style.setProperty(
+          '--page-transition-height',
+          `${document.body.scrollHeight}px`
+        )
+        root.classList.add('page-is-preparing')
+        const animation = surface.animate(
+          [
+            { transform: 'scale(1)', borderRadius: '0px' },
+            {
+              transform: `scale(${window.innerWidth < 768 ? 0.86 : 0.82})`,
+              borderRadius: window.innerWidth < 768 ? '16px' : '28px',
+            },
+          ],
+          {
+            duration: 160,
+            easing: 'cubic-bezier(0.16, 1, 0.3, 1)',
+            fill: 'both',
+          }
+        )
+        // Also release the frozen viewport if a later guard cancels silently.
+        preparation = { animation, timeout: setTimeout(clearPreparation, 8000) }
+        animation.finished.catch(() => {})
+      }
+    }
+    next()
+  })
 
   const settle = (run) => {
     clearTimeout(run.timeout)
@@ -13,7 +87,7 @@ export default function ({ app }) {
     settle(run)
     if (active !== run) return
     active = null
-    root.classList.remove('page-is-transitioning')
+    root.classList.remove('page-is-transitioning', 'page-was-prepared')
   }
 
   app.router.beforeResolve((to, from, next) => {
@@ -23,20 +97,20 @@ export default function ({ app }) {
     }
 
     // Keep initial loads, anchors and reduced-motion navigation immediate.
-    if (
-      !document.startViewTransition ||
-      reducedMotion.matches ||
-      !from.matched.length ||
-      to.path === from.path ||
-      document.hidden
-    ) {
+    if (!canAnimate(to, from)) {
+      clearPreparation()
       next()
       return
     }
 
+    const prepared = preparation
+    // Never hold route rendering for the outgoing animation. Assets can load
+    // while the immediate zoom is playing; a ready page can enter right away.
+
     const run = { transition: null, resolve: null, timeout: null }
     active = run
     root.classList.add('page-is-transitioning')
+    root.classList.toggle('page-was-prepared', !!prepared)
 
     run.transition = document.startViewTransition(async () => {
       const rendered = new Promise((resolve) => {
@@ -44,6 +118,7 @@ export default function ({ app }) {
       })
       // An interrupted navigation must never leave the browser waiting.
       run.timeout = setTimeout(() => settle(run), 1500)
+      clearPreparation()
       next()
       await rendered
     })
@@ -74,6 +149,7 @@ export default function ({ app }) {
   })
 
   app.router.onError(() => {
+    clearPreparation()
     if (!active) return
     settle(active)
     active.transition.skipTransition()
