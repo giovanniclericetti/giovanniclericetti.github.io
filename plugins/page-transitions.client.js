@@ -9,6 +9,7 @@ export default function ({ app }) {
     if (slug === 'index' || slug === 'about') return gradient
     const probe = document.createElement('div')
     probe.className = slug.startsWith('acm') ? 'acmilan' : slug
+    if (slug === 'audiovisualidentity') probe.className = 'avi'
     probe.hidden = true
     document.body.appendChild(probe)
     const primary = getComputedStyle(probe)
