@@ -24,6 +24,16 @@
   visibility: hidden;
 }
 
+/* Keep the real fixed navbar visible; only the viewport below it animates.
+   Preserve the copied nav slot so the content keeps its original spacing. */
+.page-transition-below-nav #__nuxt .mobile-nav-slot .header {
+  visibility: visible;
+}
+
+.page-transition-below-nav .transition-snapshot .mobile-nav-slot .header {
+  visibility: hidden;
+}
+
 .page-transition-stage .portfolio-cursor,
 .page-transition-stage .skip-link {
   display: none;

@@ -27,17 +27,17 @@ export default function ({ app }) {
     run.stage.remove()
     if (active !== run) return
     active = null
-    root.classList.remove('page-is-transitioning')
+    root.classList.remove('page-is-transitioning', 'page-transition-below-nav')
   }
 
   // A separate visual copy lets Vue render the destination immediately without
   // replacing the outgoing page mid-animation or capturing the backdrop into it.
-  const snapshot = (surface, scroll, run) => {
+  const snapshot = (surface, scroll, run, top = 0) => {
     const copy = surface.cloneNode(true)
     copy.classList.add('transition-snapshot')
     copy.setAttribute('aria-hidden', 'true')
     copy.inert = true
-    copy.querySelector('main').style.marginTop = `${-scroll}px`
+    copy.querySelector('main').style.marginTop = `${-scroll - top}px`
     // Keep SVG paint servers local to this copy: removing their IDs makes
     // gradient icons transparent, while sharing IDs can target the hidden page.
     const prefix = `transition-${++snapshotId}-`
@@ -97,22 +97,30 @@ export default function ({ app }) {
       return
     const surface = document.querySelector('#__nuxt .portfolio-shell')
     if (!surface) return
+    const nav = surface.querySelector('.mobile-nav-slot .header')
+    const top =
+      nav && getComputedStyle(nav).position === 'fixed'
+        ? nav.getBoundingClientRect().bottom
+        : 0
     const stage = document.createElement('div')
     stage.className = 'page-transition-stage'
     stage.setAttribute('aria-hidden', 'true')
     stage.style.background = backdrop(path)
-    const outgoing = snapshot(surface, window.scrollY)
+    stage.style.top = `${top}px`
+    const outgoing = snapshot(surface, window.scrollY, undefined, top)
     stage.appendChild(outgoing)
     document.body.appendChild(stage)
     const run = {
       path,
       stage,
+      top,
       started: performance.now(),
       timeout: null,
       cleanups: [],
     }
     active = run
     root.classList.add('page-is-transitioning')
+    root.classList.toggle('page-transition-below-nav', top > 0)
     outgoing.animate(
       [
         { transform: 'scale(1)', borderRadius: '0px' },
@@ -169,7 +177,7 @@ export default function ({ app }) {
         requestAnimationFrame(async () => {
           if (active !== run) return
           const surface = document.querySelector('#__nuxt .portfolio-shell')
-          const incoming = snapshot(surface, window.scrollY, run)
+          const incoming = snapshot(surface, window.scrollY, run, run.top)
           incoming.classList.add('transition-incoming')
           run.stage.appendChild(incoming)
           try {
