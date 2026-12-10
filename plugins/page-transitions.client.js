@@ -3,6 +3,7 @@ export default function ({ app }) {
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
   const gradient = 'linear-gradient(45deg, #ffa857, #ff4466)'
   let active = null
+  let snapshotId = 0
 
   const backdrop = (path) => {
     const slug = path.split('/').filter(Boolean)[0] || 'index'
@@ -37,7 +38,27 @@ export default function ({ app }) {
     copy.setAttribute('aria-hidden', 'true')
     copy.inert = true
     copy.querySelector('main').style.marginTop = `${-scroll}px`
-    copy.querySelectorAll('[id]').forEach((node) => node.removeAttribute('id'))
+    // Keep SVG paint servers local to this copy: removing their IDs makes
+    // gradient icons transparent, while sharing IDs can target the hidden page.
+    const prefix = `transition-${++snapshotId}-`
+    const ids = new Map()
+    copy.querySelectorAll('[id]').forEach((node) => {
+      ids.set(node.id, prefix + node.id)
+      node.id = prefix + node.id
+    })
+    copy.querySelectorAll('svg, svg *').forEach((node) => {
+      Array.from(node.attributes).forEach((attribute) => {
+        let value = attribute.value.replace(/url\(#([^)]+)\)/g, (match, id) =>
+          ids.has(id) ? `url(#${ids.get(id)})` : match
+        )
+        if (attribute.localName === 'href' && ids.has(value.slice(1))) {
+          value = `#${ids.get(value.slice(1))}`
+        }
+        if (value !== attribute.value) {
+          node.setAttributeNS(attribute.namespaceURI, attribute.name, value)
+        }
+      })
+    })
     if (run) {
       const targets = copy.querySelectorAll('[data-image-src]')
       surface.querySelectorAll('[data-image-src]').forEach((source, index) => {
