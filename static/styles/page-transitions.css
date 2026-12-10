@@ -1,130 +1,45 @@
-/* Freeze only the visible viewport while the next route loads. The fixed
-   mobile header remains attached to this viewport, including after scrolling. */
-html.page-is-preparing body {
-  min-height: var(--page-transition-height);
-}
-
-html.page-is-preparing body::before {
-  content: '';
+/* This backdrop is independent of the page surfaces and never changes the
+   normal page background. Both animated pages retain their original color. */
+.page-transition-stage {
   position: fixed;
   inset: 0;
-  background: var(
-    --page-transition-background,
-    linear-gradient(45deg, #ffa857, #ff4466)
-  );
-}
-
-.page-is-preparing .portfolio-shell {
-  position: fixed;
-  inset: 0;
-  z-index: 1;
+  z-index: 10000;
   overflow: clip;
-  background: var(--page-background);
+  pointer-events: none;
 }
 
-.page-is-preparing #main-content {
-  margin-top: calc(-1 * var(--page-transition-scroll));
+.page-transition-stage .transition-snapshot {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  visibility: visible;
+  background: var(--page-background, #f6f2f2);
+  border-radius: 28px;
+  transform: scale(1);
+  transform-origin: center;
+  will-change: transform;
 }
 
-.page-is-preparing .portfolio-cursor {
+.page-is-transitioning #__nuxt .portfolio-shell {
   visibility: hidden;
 }
 
-html.page-is-transitioning {
-  --page-transition-scale: 0.82;
-  --page-transition-radius: 28px;
+.page-transition-stage .portfolio-cursor,
+.page-transition-stage .skip-link {
+  display: none;
 }
 
-html.page-is-transitioning::view-transition {
-  background: var(
-    --page-transition-background,
-    linear-gradient(45deg, #ffa857, #ff4466)
-  );
-}
-
-html.page-is-transitioning::view-transition-group(root) {
-  animation: none;
-}
-
-html.page-is-transitioning::view-transition-image-pair(root) {
-  isolation: isolate;
-}
-
-html.page-is-transitioning::view-transition-old(root),
-html.page-is-transitioning::view-transition-new(root) {
-  height: 100%;
-  mix-blend-mode: normal;
-  object-fit: cover;
-  overflow: clip;
-  transform-origin: center;
-  backface-visibility: hidden;
-}
-
-html.page-is-transitioning::view-transition-old(root) {
-  animation: portfolio-page-recede 160ms cubic-bezier(0.65, 0, 0.35, 1) both;
-}
-
-html.page-is-transitioning::view-transition-new(root) {
-  animation: portfolio-page-arrive 380ms both;
-}
-
-/* The old snapshot already contains the immediate zoom: do not repeat it. */
-html.page-was-prepared::view-transition-old(root) {
-  animation: none;
-}
-
-html.page-was-prepared::view-transition-new(root) {
-  animation-delay: 0ms;
-}
-
-/* Reveal the incoming text in the snapshot; normal scroll reveals resume after. */
-.page-is-transitioning .page-reveal {
+.page-is-transitioning #__nuxt .page-reveal,
+.transition-incoming .page-reveal {
   opacity: 1;
   transition: none;
 }
 
-.page-is-transitioning .portfolio-cursor {
-  visibility: hidden;
-}
-
-@keyframes portfolio-page-recede {
-  from {
-    transform: scale(1);
-    border-radius: 0;
-  }
-  to {
-    transform: scale(var(--page-transition-scale));
-    border-radius: var(--page-transition-radius);
-  }
-}
-
-@keyframes portfolio-page-arrive {
-  0% {
-    transform: translateY(100%) scale(var(--page-transition-scale));
-    border-radius: var(--page-transition-radius);
-    animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
-  }
-  54% {
-    transform: translateY(0) scale(var(--page-transition-scale));
-    border-radius: var(--page-transition-radius);
-    animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1);
-  }
-  100% {
-    transform: translateY(0) scale(1);
-    border-radius: 0;
-  }
-}
-
-@media (max-width: 767.98px) {
-  html.page-is-transitioning {
-    --page-transition-scale: 0.86;
-    --page-transition-radius: 16px;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  html.page-is-transitioning::view-transition-old(root),
-  html.page-is-transitioning::view-transition-new(root) {
-    animation: none;
+  .page-transition-stage {
+    display: none;
+  }
+  .page-is-transitioning #__nuxt .portfolio-shell {
+    visibility: visible;
   }
 }

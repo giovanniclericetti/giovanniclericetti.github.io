@@ -1,26 +1,12 @@
 export default function ({ app }) {
   const root = document.documentElement
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
+  const gradient = 'linear-gradient(45deg, #ffa857, #ff4466)'
   let active = null
-  let preparation = null
 
-  const canAnimate = (to, from) =>
-    document.startViewTransition &&
-    !reducedMotion.matches &&
-    from.matched.length &&
-    to.path !== from.path &&
-    !document.hidden
-
-  const setBackdrop = (to) => {
-    const gradient = 'linear-gradient(45deg, #ffa857, #ff4466)'
-    const slug = to.path.split('/').filter(Boolean)[0] || 'index'
-    // Home and About keep the gradient even though their text has an accent.
-    if (slug === 'index' || slug === 'about') {
-      root.style.setProperty('--page-transition-background', gradient)
-      return
-    }
-
-    // Read the same CSS token used by project headings, without duplicating colors.
+  const backdrop = (path) => {
+    const slug = path.split('/').filter(Boolean)[0] || 'index'
+    if (slug === 'index' || slug === 'about') return gradient
     const probe = document.createElement('div')
     probe.className = slug.startsWith('acm') ? 'acmilan' : slug
     probe.hidden = true
@@ -29,133 +15,150 @@ export default function ({ app }) {
       .getPropertyValue('--color-primary')
       .trim()
     probe.remove()
-    root.style.setProperty('--page-transition-background', primary || gradient)
-  }
-
-  const clearPreparation = () => {
-    if (!preparation) return
-    clearTimeout(preparation.timeout)
-    preparation.animation.cancel()
-    preparation = null
-    root.classList.remove('page-is-preparing')
-    root.style.removeProperty('--page-transition-scroll')
-    root.style.removeProperty('--page-transition-height')
-  }
-
-  // Registered before Nuxt's component/data loading guards: visual feedback
-  // begins on navigation, even when the destination chunk is still downloading.
-  app.router.beforeEach((to, from, next) => {
-    clearPreparation()
-    setBackdrop(to)
-    if (!active && canAnimate(to, from)) {
-      const surface = document.querySelector('.portfolio-shell')
-      if (surface) {
-        root.style.setProperty(
-          '--page-transition-scroll',
-          `${window.scrollY}px`
-        )
-        root.style.setProperty(
-          '--page-transition-height',
-          `${document.body.scrollHeight}px`
-        )
-        root.classList.add('page-is-preparing')
-        const animation = surface.animate(
-          [
-            { transform: 'scale(1)', borderRadius: '0px' },
-            {
-              transform: `scale(${window.innerWidth < 768 ? 0.86 : 0.82})`,
-              borderRadius: window.innerWidth < 768 ? '16px' : '28px',
-            },
-          ],
-          {
-            duration: 160,
-            easing: 'cubic-bezier(0.16, 1, 0.3, 1)',
-            fill: 'both',
-          }
-        )
-        // Also release the frozen viewport if a later guard cancels silently.
-        preparation = { animation, timeout: setTimeout(clearPreparation, 8000) }
-        animation.finished.catch(() => {})
-      }
-    }
-    next()
-  })
-
-  const settle = (run) => {
-    clearTimeout(run.timeout)
-    if (run.resolve) run.resolve()
-    run.resolve = null
+    return primary || gradient
   }
 
   const finish = (run) => {
-    settle(run)
+    if (!run) return
+    clearTimeout(run.timeout)
+    run.stage.remove()
     if (active !== run) return
     active = null
-    root.classList.remove('page-is-transitioning', 'page-was-prepared')
+    root.classList.remove('page-is-transitioning')
   }
 
-  app.router.beforeResolve((to, from, next) => {
-    if (active) {
-      settle(active)
-      active.transition.skipTransition()
-    }
+  // A separate visual copy lets Vue render the destination immediately without
+  // replacing the outgoing page mid-animation or capturing the backdrop into it.
+  const snapshot = (surface, scroll) => {
+    const copy = surface.cloneNode(true)
+    copy.classList.add('transition-snapshot')
+    copy.setAttribute('aria-hidden', 'true')
+    copy.inert = true
+    copy.querySelector('main').style.marginTop = `${-scroll}px`
+    copy.querySelectorAll('[id]').forEach((node) => node.removeAttribute('id'))
+    return copy
+  }
 
-    // Keep initial loads, anchors and reduced-motion navigation immediate.
-    if (!canAnimate(to, from)) {
-      clearPreparation()
-      next()
+  const begin = (path) => {
+    if (active?.path === path) return
+    finish(active)
+    if (
+      reducedMotion.matches ||
+      document.hidden ||
+      path === app.router.currentRoute.path
+    )
       return
-    }
-
-    const prepared = preparation
-    // Never hold route rendering for the outgoing animation. Assets can load
-    // while the immediate zoom is playing; a ready page can enter right away.
-
-    const run = { transition: null, resolve: null, timeout: null }
+    const surface = document.querySelector('#__nuxt .portfolio-shell')
+    if (!surface) return
+    const stage = document.createElement('div')
+    stage.className = 'page-transition-stage'
+    stage.setAttribute('aria-hidden', 'true')
+    stage.style.background = backdrop(path)
+    const outgoing = snapshot(surface, window.scrollY)
+    stage.appendChild(outgoing)
+    document.body.appendChild(stage)
+    const run = { path, stage, started: performance.now(), timeout: null }
     active = run
     root.classList.add('page-is-transitioning')
-    root.classList.toggle('page-was-prepared', !!prepared)
-
-    run.transition = document.startViewTransition(async () => {
-      const rendered = new Promise((resolve) => {
-        run.resolve = resolve
-      })
-      // An interrupted navigation must never leave the browser waiting.
-      run.timeout = setTimeout(() => settle(run), 1500)
-      clearPreparation()
-      next()
-      await rendered
-    })
-    // A skipped capture is normal when the tab hides or navigation overlaps.
-    run.transition.ready.catch(() => {})
-    run.transition.finished.then(
-      () => finish(run),
-      () => finish(run)
+    outgoing.animate(
+      [
+        { transform: 'scale(1)', borderRadius: '0px' },
+        { transform: 'scale(0.8)', borderRadius: '28px' },
+      ],
+      {
+        duration: 380,
+        easing: 'cubic-bezier(0.65, 0, 0.35, 1)',
+        fill: 'forwards',
+      }
     )
+    // Release the visual layer even if another guard aborts navigation.
+    run.timeout = setTimeout(() => finish(run), 8000)
+  }
+
+  // Capture the click before Nuxt starts downloading route components or data.
+  document.addEventListener(
+    'click',
+    (event) => {
+      if (
+        event.defaultPrevented ||
+        event.button !== 0 ||
+        event.metaKey ||
+        event.ctrlKey ||
+        event.shiftKey ||
+        event.altKey
+      )
+        return
+      const link = event.target.closest('a[href]')
+      if (
+        !link ||
+        link.hasAttribute('download') ||
+        (link.target && link.target !== '_self')
+      )
+        return
+      const url = new URL(link.href, location.href)
+      if (url.origin !== location.origin) return
+      const { route } = app.router.resolve(url.pathname + url.search + url.hash)
+      if (route.matched.length) begin(route.path)
+    },
+    true
+  )
+
+  app.router.beforeEach((to, from, next) => {
+    if (from.matched.length && to.path !== from.path) begin(to.path)
+    next()
   })
 
-  app.router.afterEach(() => {
+  app.router.afterEach((to) => {
     const run = active
-    if (!run || !run.resolve) return
-    // Nuxt mounts the next page and restores scroll after its leave hook.
-    // Wait for that Vue update and two frames before capturing the destination.
+    if (!run || run.path !== to.path) return
     window.$nuxt.$nextTick(() => {
       requestAnimationFrame(() => {
-        requestAnimationFrame(() => {
+        requestAnimationFrame(async () => {
           if (active !== run) return
-          document
-            .getElementById('main-content')
-            ?.focus({ preventScroll: true })
-          settle(run)
+          const surface = document.querySelector('#__nuxt .portfolio-shell')
+          const incoming = snapshot(surface, window.scrollY)
+          incoming.classList.add('transition-incoming')
+          run.stage.appendChild(incoming)
+          try {
+            await incoming.animate(
+              [
+                { transform: 'translateY(100%) scale(0.8)' },
+                { transform: 'translateY(0) scale(0.8)' },
+              ],
+              {
+                duration: 460,
+                delay: Math.max(0, 300 - (performance.now() - run.started)),
+                easing: 'cubic-bezier(0.23, 1, 0.32, 1)',
+                fill: 'both',
+              }
+            ).finished
+            if (active !== run) return
+            await incoming.animate(
+              [
+                { transform: 'scale(0.8)', borderRadius: '28px' },
+                { transform: 'scale(1)', borderRadius: '0px' },
+              ],
+              {
+                duration: 420,
+                easing: 'cubic-bezier(0.65, 0, 0.35, 1)',
+                fill: 'forwards',
+              }
+            ).finished
+            if (active !== run) return
+            finish(run)
+            document
+              .getElementById('main-content')
+              ?.focus({ preventScroll: true })
+          } catch {
+            finish(run)
+          }
         })
       })
     })
   })
 
-  app.router.onError(() => {
-    clearPreparation()
-    if (!active) return
-    settle(active)
-    active.transition.skipTransition()
+  app.router.onError(() => finish(active))
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) finish(active)
   })
 }

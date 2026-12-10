@@ -28,7 +28,7 @@ export default {
   // Global CSS: https://go.nuxtjs.dev/config-css
   css: ['~/static/styles/page-transitions.css'],
 
-  // The browser animates viewport snapshots, including the fixed mobile header.
+  // The transition plugin animates separate viewport layers while Nuxt renders.
   pageTransition: { css: false },
 
   // Plugins to run before rendering page: https://go.nuxtjs.dev/config-plugins
