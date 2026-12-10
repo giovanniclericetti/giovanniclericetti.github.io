@@ -12,9 +12,16 @@ export default function ({ app }) {
     !document.hidden
 
   const setBackdrop = (to) => {
+    const gradient = 'linear-gradient(45deg, #ffa857, #ff4466)'
+    const slug = to.path.split('/').filter(Boolean)[0] || 'index'
+    // Home and About keep the gradient even though their text has an accent.
+    if (slug === 'index' || slug === 'about') {
+      root.style.setProperty('--page-transition-background', gradient)
+      return
+    }
+
     // Read the same CSS token used by project headings, without duplicating colors.
     const probe = document.createElement('div')
-    const slug = to.path.split('/').filter(Boolean)[0] || 'index'
     probe.className = slug.startsWith('acm') ? 'acmilan' : slug
     probe.hidden = true
     document.body.appendChild(probe)
@@ -22,10 +29,7 @@ export default function ({ app }) {
       .getPropertyValue('--color-primary')
       .trim()
     probe.remove()
-    root.style.setProperty(
-      '--page-transition-background',
-      primary || 'linear-gradient(45deg, #ffa857, #ff4466)'
-    )
+    root.style.setProperty('--page-transition-background', primary || gradient)
   }
 
   const clearPreparation = () => {
