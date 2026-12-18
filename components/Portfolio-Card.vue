@@ -2,7 +2,7 @@
 
     <div class=" projectcard" >
 
-      <span class="card-category-pill d-none d-md-block">{{ $t(projectType) }}</span>
+      <span v-if="projectType !== 'Work Experience'" class="card-category-pill d-none d-md-block">{{ $t(projectType) }}</span>
 
       <NuxtLink :to="to" class="projectcard-link">
 
