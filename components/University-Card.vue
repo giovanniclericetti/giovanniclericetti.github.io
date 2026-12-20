@@ -3,7 +3,7 @@
     <NuxtLink :to="'/' + project.to" class="university-link">
       <div class="university-cover" :style="{ aspectRatio: coverRatio }">
         <div v-responsive-background="project.thumbnail" v-parallax
-             :data-image-src="project.thumbnail" data-parallax-image data-parallax-travel="8"
+             :data-image-src="project.thumbnail" data-parallax-image data-parallax-travel="20"
              class="university-image" aria-hidden="true"></div>
       </div>
       <div class="university-copy">
