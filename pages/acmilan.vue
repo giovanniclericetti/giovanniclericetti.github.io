@@ -63,11 +63,11 @@
       </section>
 
       <ProjectNextPrevious
-        thumbnail="/images/acm-partner-visibility/9d3325330553433f.jpg"
-        class="column card-large biowhite acmilan2"
-        to="/acm-partner-visibility"
-        nextproject="Partner Visibility"
-      :pill1="projectContent['acm-partner-visibility'].pill1" :pill2="projectContent['acm-partner-visibility'].pill2" :pill3="projectContent['acm-partner-visibility'].pill3" :bionext="projectContent['acm-partner-visibility'].bio" />
+        thumbnail="/images/acm-hall-of-fame/cover.jpg"
+        class="column card-large biowhite acmilan"
+        to="/acm-hall-of-fame"
+        nextproject="Emirates Hall of Fame"
+        :bionext="projectContent['acm-hall-of-fame'].bio" />
 
 
 

@@ -172,11 +172,11 @@
       </b-row>
 
       <ProjectNextPrevious
-        thumbnail="/images/covers/hero/acm.svg"
-        class="column card-large biowhite acmilan"
-        to="/acmilan"
-        nextproject="Commercial Decks"
-      :pill1="projectContent.acmilan.pill1" :pill2="projectContent.acmilan.pill2" :pill3="projectContent.acmilan.pill3" :bionext="projectContent.acmilan.bio" />
+        thumbnail="/images/covers/hero/bottleneck.jpg"
+        class="column card-large biowhite bottleneck"
+        to="/bottleneck"
+        nextproject="Bottleneck"
+        :bionext="projectContent.bottleneck.bio" />
 
 
     </div>

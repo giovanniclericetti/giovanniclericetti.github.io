@@ -141,11 +141,11 @@
       </b-row>
 
       <ProjectNextPrevious
-        thumbnail="/images/covers/hero/bottleneck.jpg"
-        class="column card-large biowhite bottleneck"
-        to="/bottleneck"
-        nextproject="Bottleneck"
-      :pill1="projectContent.bottleneck.pill1" :pill2="projectContent.bottleneck.pill2" :pill3="projectContent.bottleneck.pill3" :bionext="projectContent.bottleneck.bio" />
+        thumbnail="/images/acm-partner-visibility/9d3325330553433f.jpg"
+        class="column card-large biowhite acmilan"
+        to="/acm-partner-visibility"
+        nextproject="Partner Visibility"
+        :bionext="projectContent['acm-partner-visibility'].bio" />
 
 
     </div>

@@ -165,11 +165,11 @@
       </b-row>
 
       <ProjectNextPrevious
-        thumbnail="/images/covers/hero/preview_cover.jpg"
-        class="column card-large biowhite previewpretest"
-        to="/previewpretest"
-        nextproject="Preview & Pretest"
-      :pill1="projectContent.previewpretest.pill1" :pill2="projectContent.previewpretest.pill2" :pill3="projectContent.previewpretest.pill3" :bionext="projectContent.previewpretest.bio" />
+        thumbnail="/images/covers/hero/avi.jpg"
+        class="column card-large biowhite avi"
+        to="/audiovisualidentity"
+        nextproject="Audiovisual Identity"
+        :bionext="projectContent.audiovisualidentity.bio" />
 
 
     </div>

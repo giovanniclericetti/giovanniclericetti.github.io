@@ -159,11 +159,11 @@
       </b-row>
 
       <ProjectNextPrevious
-        thumbnail="/images/covers/hero/sourdata.jpg"
-        class="column card-large biowhite sourdata"
-        to="/sourdata"
-        nextproject="SourData"
-      :pill1="projectContent.sourdata.pill1" :pill2="projectContent.sourdata.pill2" :pill3="projectContent.sourdata.pill3" :bionext="projectContent.sourdata.bio" />
+        thumbnail="/images/covers/hero/disruptive.jpg"
+        class="column card-large biowhite disruptive"
+        to="/disruptive"
+        nextproject="Disruptive"
+        :bionext="projectContent.disruptive.bio" />
 
 
     </div>

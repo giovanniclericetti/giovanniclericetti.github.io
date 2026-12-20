@@ -173,11 +173,11 @@
       </b-row>
 
       <ProjectNextPrevious
-        thumbnail="/images/covers/hero/referto.jpg"
-        class="column card-large biowhite referto"
-        to="/referto"
-        nextproject="Referto Magazine"
-      :pill1="projectContent.referto.pill1" :pill2="projectContent.referto.pill2" :pill3="projectContent.referto.pill3" :bionext="projectContent.referto.bio" />
+        thumbnail="/images/covers/hero/preview_cover.jpg"
+        class="column card-large biowhite previewpretest"
+        to="/previewpretest"
+        nextproject="Preview &amp; Pretest"
+        :bionext="projectContent.previewpretest.bio" />
 
 
     </div>

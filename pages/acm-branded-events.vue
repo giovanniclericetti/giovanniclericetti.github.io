@@ -80,11 +80,11 @@
       <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
       <ProjectNextPrevious
-        thumbnail="/images/acm-events-matchday/GCR24765_0PQcufMC_20261102113848 2.png"
-        class="column card-large biowhite acmilan3"
-        to="/acmilan3"
-        nextproject="Stadium Experience"
-      :pill1="projectContent.acmilan3.pill1" :pill2="projectContent.acmilan3.pill2" :pill3="projectContent.acmilan3.pill3" :bionext="projectContent.acmilan3.bio" />
+        thumbnail="/images/covers/hero/sourdata.jpg"
+        class="column card-large biowhite sourdata"
+        to="/sourdata"
+        nextproject="SourData"
+        :bionext="projectContent.sourdata.bio" />
     </div>
     <PortfolioFooter />
   </div>

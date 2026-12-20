@@ -43,11 +43,11 @@
       <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
       <ProjectNextPrevious
-        thumbnail="/images/acm-hall-of-fame/cover.jpg"
-        class="column card-large biowhite acmilan"
-        to="/acm-hall-of-fame"
-        nextproject="Emirates Hall of Fame"
-      :pill1="projectContent['acm-hall-of-fame'].pill1" :pill2="projectContent['acm-hall-of-fame'].pill2" :bionext="projectContent['acm-hall-of-fame'].bio" />
+        thumbnail="/images/acm-events-matchday/GCR24765_0PQcufMC_20261102113848 2.png"
+        class="column card-large biowhite acmilan3"
+        to="/acmilan3"
+        nextproject="Stadium Experience"
+        :bionext="projectContent.acmilan3.bio" />
     </div>
     <PortfolioFooter />
   </div>

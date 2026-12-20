@@ -151,11 +151,11 @@
       </b-row>
 
       <ProjectNextPrevious
-        thumbnail="/images/covers/hero/avi.jpg"
-        class="column card-large biowhite avi"
-        to="/audiovisualidentity"
-        nextproject="Audiovisual Identity"
-      :pill1="projectContent.audiovisualidentity.pill1" :pill2="projectContent.audiovisualidentity.pill2" :pill3="projectContent.audiovisualidentity.pill3" :bionext="projectContent.audiovisualidentity.bio" />
+        thumbnail="/images/covers/hero/referto.jpg"
+        class="column card-large biowhite referto"
+        to="/referto"
+        nextproject="Referto Magazine"
+        :bionext="projectContent.referto.bio" />
 
 
     </div>

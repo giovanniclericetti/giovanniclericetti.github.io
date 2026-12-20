@@ -56,11 +56,11 @@
         <a class="video-link" href="https://www.youtube.com/watch?v=Rio97BMeDAw" target="_blank" rel="noopener">{{ $t("Watch on YouTube") }} ↗</a>
       </section>
       <ProjectNextPrevious
-        thumbnail="/images/acm-events-matchday/GCR24765_0PQcufMC_20261102113848 2.png"
-        class="column card-large biowhite acmilan3"
-        to="/acmilan3"
-        nextproject="Stadium Experience"
-      :pill1="projectContent.acmilan3.pill1" :pill2="projectContent.acmilan3.pill2" :pill3="projectContent.acmilan3.pill3" :bionext="projectContent.acmilan3.bio" />
+        thumbnail="/images/acm-branded-events/cover.jpg"
+        class="column card-large biowhite branded-event"
+        to="/acm-branded-events"
+        nextproject="Branded Events"
+        :bionext="projectContent['acm-branded-events'].bio" />
     </div>
     <PortfolioFooter />
   </div>

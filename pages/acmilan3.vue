@@ -65,11 +65,11 @@
         <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
       <ProjectNextPrevious
-        thumbnail="/images/covers/hero/avi.jpg"
-        class="column card-large biowhite avi"
-        to="/audiovisualidentity"
-        nextproject="Audiovisual Identity"
-      :pill1="projectContent.audiovisualidentity.pill1" :pill2="projectContent.audiovisualidentity.pill2" :pill3="projectContent.audiovisualidentity.pill3" :bionext="projectContent.audiovisualidentity.bio" />
+        thumbnail="/images/covers/hero/acm.svg"
+        class="column card-large biowhite acmilan"
+        to="/acmilan"
+        nextproject="Commercial Decks"
+        :bionext="projectContent.acmilan.bio" />
     </div>
     <PortfolioFooter />
   </div>
