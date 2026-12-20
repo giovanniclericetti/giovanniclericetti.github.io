@@ -26,7 +26,7 @@
         <div v-for="(column, index) in universityColumns" :key="index" class="university-column">
           <UniversityCard v-for="key in column" :key="key" :project="projects[key]" :class="key" />
           <button v-if="index === 1" type="button" class="random-card" @click="openRandomProject">
-            <img src="/images/covers/university/random.png" alt="" width="584" height="640" loading="lazy">
+            <span class="random-cover"><img src="/images/covers/university/random.png" alt="" width="584" height="640" loading="lazy"></span>
             <span class="random-copy">
               <span class="random-title gradient">{{ italian ? 'Un progetto a caso…' : 'Random Project…' }}</span>
               <span class="random-description">{{ italian ? 'Feeling curious? Fai scegliere il dado per te.' : 'Feeling curious? Let the dice choose for you.' }}</span>
@@ -316,7 +316,8 @@ export default {
   width: 100%;
   flex-shrink: 0;
 }
-.random-card img { width: 25%; height: auto; border-radius: 22px; transition: transform 0.25s ease-out; }
+.random-cover { display: block; width: 25%; overflow: hidden; border-radius: 22px; }
+.random-card img { display: block; width: 100%; height: auto; transition: transform 0.25s ease-out; }
 .random-copy { flex: 1; min-width: 0; font-size: 15px; line-height: 1.4; }
 .random-title { display: block; font-size: 22px; font-weight: 700; line-height: 1.2; margin-bottom: 5px; text-wrap: balance; }
 .random-description { display: block; text-wrap: balance; }
@@ -335,7 +336,7 @@ export default {
   .university-grid { gap: 18px; }
   .university-column { gap: 18px; }
   .random-card { flex-direction: column; align-items: flex-start; }
-  .random-card img { width: 64px; }
+  .random-cover { width: 64px; }
 }
 @media (min-width: 768px) and (max-width: 991.98px) {
   .random-copy { font-size: 14px; }
@@ -352,7 +353,7 @@ export default {
   .university-grid > .university-column > .previewpretest { order: 4; }
   .university-grid > .university-column > .disruptive { order: 5; }
   .random-card { order: 6; flex-direction: row; align-items: center; }
-  .random-card img { width: 76px; }
+  .random-cover { width: 76px; }
   .university-section { margin-top: 56px; padding-bottom: 24px; }
 }
 </style>
