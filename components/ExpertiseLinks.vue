@@ -1,6 +1,11 @@
 <template>
   <nav class="expertise-links" aria-label="Design expertise">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="pi-tint" x1="0" y1="0" x2="1" y2="1">
+    <!-- Opaque tints (orange 10% → pink 30% over white) so shapes behind stay hidden. -->
+    <stop offset="0" stop-color="#fef5ec"/>
+    <stop offset="1" stop-color="#fbc6d2"/>
+  </linearGradient>
   <clipPath id="pi-slide"><rect x="19" y="25" width="82" height="45" rx="8"/></clipPath>
   <filter id="pi-outline" x="-60%" y="-70%" width="220%" height="240%" color-interpolation-filters="sRGB">
     <feGaussianBlur in="SourceAlpha" stdDeviation="3.1"/>
@@ -135,12 +140,12 @@ export default {
 }
 
 /* Supplied icons: white sticker outline, ink strokes, colour and motion on hover. */
-.pi svg { width: 90px; height: 90px; overflow: visible; fill: white; stroke: var(--ink);
+.pi svg { width: 90px; height: 90px; overflow: visible; fill: url(#pi-tint); stroke: var(--ink);
   stroke-width: 3.88; stroke-linecap: round; stroke-linejoin: round;
   filter: drop-shadow(0 3px 2px #32151c17); }
 .pi .ink { fill: var(--ink); stroke: none; }
 .pi .line { fill: none; }
-.pi .color { fill: white; transition: fill .26s; }
+.pi .color { fill: url(#pi-tint); transition: fill .26s; }
 .pi .dark { fill: var(--ink); transition: fill .26s; }
 .pi:is(:hover, :focus-visible, :active) .color { fill: #ffbb83; }
 .pi:is(:hover, :focus-visible, :active) .dark { fill: #ff5971; }
