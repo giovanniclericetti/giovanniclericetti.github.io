@@ -120,12 +120,10 @@ export default {
 
 .linkedin-frame {
   width: 100%;
-  max-width: 504px;
-  aspect-ratio: 504 / 399;
-  margin: 0 auto 48px;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: var(--radius-medium, 20px);
-  background: #fff;
+  background: #000;
 }
 .linkedin-frame iframe {
   display: block;
@@ -220,9 +218,6 @@ export default {
   }
   .gallery-image.mobile-hidden {
     display: none;
-  }
-  .linkedin-frame {
-    margin-bottom: 16px;
   }
   .branded-events-page ::v-deep .subtitle,
   .section-copy {
