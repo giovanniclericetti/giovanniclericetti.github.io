@@ -77,7 +77,7 @@ export default {
   padding: 5px 10px;
 }
 @media (hover: hover) and (pointer: fine) {
-  .university-link:hover .university-image { transform: scale(1.01); }
+  .university-link:hover .university-image { transform: scale(1.02); }
 }
 @media (prefers-reduced-motion: reduce) {
   .university-image { transition: none; }
