@@ -488,6 +488,22 @@
     "sha256": "f8950f9a8f777be64b2dad9808cb84c296af9a84aa04d08a7f7f626527078fb9"
   },
   {
+    "src": "/images/covers/university/sourdata.png",
+    "bytes": 495780,
+    "width": 580,
+    "height": 815,
+    "format": "png",
+    "sha256": "baca62e1d5f8a1058f6553807f3a2d6df69082ed1090c82423467a8f11fe1bb3"
+  },
+  {
+    "src": "/images/covers/university/referto.png",
+    "bytes": 482626,
+    "width": 580,
+    "height": 746,
+    "format": "png",
+    "sha256": "860ea8c3bd97cc3aa9f27658f2fa13f199eae9d4280dbe666c72d0219f3118a5"
+  },
+  {
     "src": "/images/acm-partner-visibility/9d3325330553433f.jpg",
     "bytes": 439604,
     "width": 1139,
@@ -502,6 +518,22 @@
     "height": 1400,
     "format": "png",
     "sha256": "58dabf54463064a9b8ae6822921de2cf4a2017d0e02d56e7e6b488c1b8d8b411"
+  },
+  {
+    "src": "/images/covers/university/audiovisual.png",
+    "bytes": 409928,
+    "width": 580,
+    "height": 512,
+    "format": "png",
+    "sha256": "f5d78d712cb284776d09825ddacf266c52ade38510327b6a0b0eb0695d14aff9"
+  },
+  {
+    "src": "/images/covers/university/preview.png",
+    "bytes": 390698,
+    "width": 580,
+    "height": 607,
+    "format": "png",
+    "sha256": "949665c80c9503b5891c1e0be0386a2a2e93ae654cb05be92f1cb5764c3dd8ed"
   },
   {
     "src": "/images/referto/referto6.jpg",
@@ -678,6 +710,14 @@
     "height": 1100,
     "format": "png",
     "sha256": "b724abf8c0d1b61ea269f5f63b4d0145064903b3a05224c845f57e6cf82f0bc0"
+  },
+  {
+    "src": "/images/covers/university/random.png",
+    "bytes": 278784,
+    "width": 584,
+    "height": 640,
+    "format": "png",
+    "sha256": "4d862eef1e6b9c6703e6ea67711236ad77bcfe965a6a775812758e79b285181d"
   },
   {
     "src": "/images/referto/referto13.jpg",
@@ -902,6 +942,14 @@
     "height": 1397,
     "format": "jpeg",
     "sha256": "eaa6fff2e19d31cb7b87eeefd9d32696c72aefb463876f465f811e78e38146c9"
+  },
+  {
+    "src": "/images/covers/university/bottleneck.png",
+    "bytes": 191002,
+    "width": 580,
+    "height": 523,
+    "format": "png",
+    "sha256": "462de0eb1733eb211c2fc9d1ce0efea88529f1d7014d219042202460367a949b"
   },
   {
     "src": "/images/covers/cards/milan-card.jpg",
@@ -1134,6 +1182,14 @@
     "height": 1300,
     "format": "jpeg",
     "sha256": "b56a4cfe4430726455c2d8c5cf30105ce0959f973206e941911a8e4beb25dade"
+  },
+  {
+    "src": "/images/covers/university/disruptive.png",
+    "bytes": 120076,
+    "width": 580,
+    "height": 629,
+    "format": "png",
+    "sha256": "49264943828ed01c051801bfd337b3db1e6506e9587cd1883b441b3883aa146f"
   },
   {
     "src": "/images/previewpretest/pretest6.jpg",

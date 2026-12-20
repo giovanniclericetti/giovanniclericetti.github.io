@@ -1,0 +1,84 @@
+<template>
+  <article class="university-card">
+    <NuxtLink :to="'/' + project.to" class="university-link">
+      <div class="university-cover" :style="{ aspectRatio: coverRatio }">
+        <div v-responsive-background="project.thumbnail" v-parallax
+             :data-image-src="project.thumbnail" data-parallax-image
+             class="university-image" aria-hidden="true"></div>
+      </div>
+      <div class="university-copy">
+        <h3>{{ $t(project.projectname) }}</h3>
+        <p>{{ $t(project.bio) }}</p>
+        <ul class="university-tags" :aria-label="$locale.state.language === 'it' ? 'Ambiti del progetto' : 'Project disciplines'">
+          <li v-for="(pill, index) in pills" :key="index">{{ $t(pill, `${project.to}.pill${index + 1}`) }}</li>
+        </ul>
+      </div>
+    </NuxtLink>
+  </article>
+</template>
+
+<script>
+export default {
+  name: 'UniversityCard',
+  props: { project: { type: Object, required: true } },
+  computed: {
+    pills() { return [this.project.pill1, this.project.pill2, this.project.pill3].filter(Boolean) },
+    coverRatio() {
+      return {
+        sourdata: '580 / 815',
+        audiovisualidentity: '580 / 512',
+        referto: '580 / 746',
+        bottleneck: '580 / 523',
+        previewpretest: '580 / 607',
+        disruptive: '580 / 629',
+      }[this.project.to]
+    },
+  },
+}
+</script>
+
+<style scoped>
+.university-card {
+  background: #fff;
+  border: 1px solid #dedede;
+  border-radius: 32px;
+  padding: 11px;
+  min-width: 0;
+}
+.university-link { display: block; color: #222; border-radius: 23px; }
+.university-link:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 5px; }
+.university-cover { position: relative; overflow: hidden; border-radius: 23px; }
+.university-image {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.university-copy { padding: 22px 8px 12px; }
+.university-copy h3 {
+  color: var(--color-primary);
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 6px;
+}
+.university-copy p { font-size: 15px; line-height: 1.4; margin: 0 0 12px; text-wrap: pretty; }
+.university-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; }
+.university-tags li {
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  border-radius: 999px;
+  padding: 5px 10px;
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .university-card { padding: 8px; border-radius: 24px; }
+  .university-cover { border-radius: 17px; }
+  .university-copy { padding: 16px 3px 8px; }
+  .university-copy h3 { font-size: 20px; }
+  .university-copy p { font-size: 14px; }
+}
+</style>

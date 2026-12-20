@@ -171,4 +171,7 @@ a:hover {
 
 
 
+@media (max-width: 359.98px) {
+  .index .italian-intro > span > .intro-link-word { white-space: normal; }
+}
 </style>

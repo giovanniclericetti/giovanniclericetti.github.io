@@ -1,173 +1,42 @@
 <template>
-  <div>
+  <div class="portfolio-sections">
+    <section class="milan-section" aria-labelledby="milan-heading">
+      <header class="section-heading">
+        <h2 id="milan-heading">{{ italian ? 'Progetti selezionati AC Milan' : 'AC Milan Selected Projects' }}</h2>
+        <p>{{ italian
+          ? 'Lavorare per un club come AC Milan mi ha portato a esplorare diverse aree del design sportivo, dal branding per i partner alle presentazioni commerciali, agli eventi e al matchday. Ecco una selezione dei miei lavori.'
+          : "Working for a club like AC Milan has taken me across many areas of sports design, from partner branding and commercial decks to events and matchday. Here's a selection of the work I've done." }}</p>
+      </header>
+      <div class="milan-grid">
+        <div v-for="(key, index) in ['milan', 'milan2', 'milan3']" :key="key">
+          <PortfolioCard v-bind="projects[key]" :class="['acmilan', 'acmilan2', 'acmilan3'][index]" class="d-none d-lg-block" />
+          <PortfolioCard v-bind="projects[key]" :class="['acmilan', 'acmilan2', 'acmilan3'][index]" class="d-lg-none" mobile-layout />
+        </div>
+      </div>
+    </section>
 
-    <b-row class="d-lg-flex d-none" >
-
-
-      <b-col cols="12" md="12" lg="4" class="portfolio-column">
-
-        <PortfolioCard
-          v-bind="projects.milan2"
-          class="acmilan2"
-        />
-
-        <PortfolioCard
-          class="acmilan"
-          v-bind="projects.milan"
-        />
-
-        <PortfolioCard
-          v-bind="projects.sourdata"
-          class="sourdata"
-        />
-
-
-        <div class="column-filler" aria-hidden="true"></div>
-      </b-col>
-
-      <b-col cols="12" md="12" lg="4" class="portfolio-column">
-
-        <PortfolioCard
-          v-bind="projects.milan3"
-          class="acmilan3"
-        />
-
-        <PortfolioCard
-          v-bind="projects.disruptive"
-          class="disruptive"
-        />
-
-        <PortfolioCard
-          class="previewpretest"
-          v-bind="projects.previewpretest"
-        />
-
-        <div class="column-filler" aria-hidden="true"></div>
-      </b-col>
-
-      <b-col cols="12" md="12" lg="4" class="portfolio-column">
-
-        <PortfolioCard
-          v-bind="projects.avi"
-          class="avi"
-        />
-
-        <PortfolioCard
-          v-bind="projects.referto"
-          class="referto"
-        />
-
-
-        <PortfolioCard
-          v-bind="projects.bottleneck"
-          class="bottleneck"
-        />
-
-        <PortfolioCard
-          v-bind="projects.carachioggia"
-          class="carachioggia"
-        />
-
-
-
-
-
-        <div class="column-filler" aria-hidden="true"></div>
-      </b-col>
-
-
-
-    </b-row>
-
-
-
-    <b-row class="d-lg-none d-block" >
-
-      <b-col cols="12" class="compact-project-grid">
-
-        <PortfolioCard mobile-layout
-          v-bind="projects.milan3"
-          class="acmilan3"
-        />
-
-        <PortfolioCard mobile-layout
-          v-bind="projects.milan2"
-          class="acmilan2"
-        />
-
-        <PortfolioCard mobile-layout
-          v-bind="projects.milan"
-          class="acmilan d-md-none"
-        />
-
-        <PortfolioCard mobile-layout
-          v-bind="projects.avi"
-          class="avi d-md-none"
-        />
-
-        <PortfolioCard mobile-layout
-          v-bind="projects.milan"
-          class="acmilan d-none d-md-block"
-        />
-
-        <PortfolioCard mobile-layout
-          v-bind="projects.referto"
-          class="referto"
-        />
-
-        <PortfolioCard mobile-layout
-          v-bind="projects.bottleneck"
-          class="bottleneck"
-        />
-
-        <PortfolioCard mobile-layout
-          v-bind="projects.carachioggia"
-          class="carachioggia"
-        />
-
-
-        <PortfolioCard mobile-layout
-          v-bind="projects.previewpretest"
-          class="previewpretest d-md-none"
-        />
-
-        <PortfolioCard mobile-layout
-          v-bind="projects.disruptive"
-          class="disruptive d-none d-md-block"
-        />
-
-        <PortfolioCard mobile-layout
-          v-bind="projects.avi"
-          class="avi d-none d-md-block"
-        />
-
-        <PortfolioCard mobile-layout
-          class="disruptive d-md-none"
-          v-bind="projects.disruptive"
-        />
-
-        <PortfolioCard mobile-layout
-          v-bind="projects.previewpretest"
-          class="previewpretest d-none d-md-block"
-        />
-
-        <PortfolioCard mobile-layout
-          v-bind="projects.sourdata"
-          class="sourdata"
-        />
-
-
-
-
-
-      </b-col>
-
-    </b-row>
-
-
+    <section class="university-section" aria-labelledby="university-heading">
+      <header class="section-heading">
+        <h2 id="university-heading" class="gradient">{{ italian ? 'Progetti universitari e personali' : 'University and Passion Projects' }}</h2>
+        <p>{{ italian
+          ? 'All’università ho allenato lo sguardo alla struttura, alla composizione e al dettaglio grafico, attraverso progetti per i corsi del Politecnico di Milano e altri nati per pura passione. Eccone alcuni.'
+          : 'At university I trained my eye for structure, composition and graphic detail, through projects for Politecnico di Milano courses and others born out of pure passion. Here are a few.' }}</p>
+      </header>
+      <div class="university-grid">
+        <div v-for="(column, index) in universityColumns" :key="index" class="university-column">
+          <UniversityCard v-for="key in column" :key="key" :project="projects[key]" :class="key" />
+          <button v-if="index === 1" type="button" class="random-card" @click="openRandomProject">
+            <img src="/images/covers/university/random.png" alt="" width="584" height="640" loading="lazy">
+            <span class="random-copy">
+              <span class="random-title gradient">{{ italian ? 'Un progetto a caso…' : 'Random Project…' }}</span>
+              <span>{{ italian ? 'Lasciati sorprendere: scopri un progetto a caso.' : 'Feeling curious? Discover a project at random.' }}</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
   </div>
 </template>
-
 <script>
 import projectContent from '~/utils/project-content'
 export default {
@@ -218,8 +87,8 @@ export default {
           projectType: 'Polimi Master Thesis',
           title: 'Audiovisual Identity',
           projectname: 'Audiovisual Identity',
-          thumbnail: '/images/covers/cards/avi-card.jpg',
-          mobileThumbnail: '/images/covers/cards/avi-card.jpg',
+          thumbnail: '/images/covers/university/audiovisual.png',
+          mobileThumbnail: '/images/covers/university/audiovisual.png',
           category: ['coding', 'ux-ui', 'branding', 'graphic'],
           class: 'column card-small biowhite',
           to: "audiovisualidentity",
@@ -248,9 +117,9 @@ export default {
           pill3: projectContent.disruptive.pill3,
           projectType: 'Personal Project',
           title: 'Disruptive',
-          thumbnail: '/images/covers/cards/disruptive-card.jpg',
+          thumbnail: '/images/covers/university/disruptive.png',
           projectname: 'Disruptive',
-          mobileThumbnail: '/images/covers/cards-sm/disruptive_sm.jpg',
+          mobileThumbnail: '/images/covers/university/disruptive.png',
           category: ['ux-ui', 'branding', 'graphic'],
           class: 'column card-medium biodark',
           to: "disruptive",
@@ -264,8 +133,8 @@ export default {
           pill3: projectContent.sourdata.pill3,
           title: 'SourData',
           projectname: 'SourData',
-          thumbnail: '/images/covers/cards/sourdata-card.jpg',
-          mobileThumbnail: '/images/covers/cards-sm/sourdata_sm.jpg',
+          thumbnail: '/images/covers/university/sourdata.png',
+          mobileThumbnail: '/images/covers/university/sourdata.png',
           category: ['coding', 'ux-ui', 'branding', 'graphic'],
           class: 'column card-extraextralarge biowhite',
           to: "sourdata",
@@ -278,8 +147,8 @@ export default {
           pill3: projectContent.previewpretest.pill3,
           projectType: 'Personal Project',
           title: 'Preview Pretest',
-          thumbnail: '/images/covers/cards/preview-card.jpg',
-          mobileThumbnail: '/images/covers/cards-sm/preview_sm.jpg',
+          thumbnail: '/images/covers/university/preview.png',
+          mobileThumbnail: '/images/covers/university/preview.png',
           projectname: 'Preview & Pretest',
           category: ['coding', 'ux-ui', 'branding', 'graphic'],
           class: 'column card-medium biowhite',
@@ -292,8 +161,8 @@ export default {
           pill2: projectContent.referto.pill2,
           pill3: projectContent.referto.pill3,
           title: 'Referto',
-          thumbnail: '/images/covers/cards/referto-card.jpg',
-          mobileThumbnail: '/images/covers/cards-sm/referto_sm.jpg',
+          thumbnail: '/images/covers/university/referto.png',
+          mobileThumbnail: '/images/covers/university/referto.png',
           category: ['branding', 'graphic', 'ux-ui'],
           class: 'column card-large biodark md-biowhite',
           to: "referto",
@@ -321,8 +190,8 @@ export default {
           pill2: projectContent.bottleneck.pill2,
           pill3: projectContent.bottleneck.pill3,
           title: 'bottleneck',
-          thumbnail: '/images/covers/cards/bottleneck-card.jpg',
-          mobileThumbnail: '/images/covers/cards/bottleneck-card.jpg',
+          thumbnail: '/images/covers/university/bottleneck.png',
+          mobileThumbnail: '/images/covers/university/bottleneck.png',
           category: ['branding', 'graphic'],
           class: 'column card-medium biowhite',
           to: "bottleneck",
@@ -334,6 +203,15 @@ export default {
       },
       currentCategory: false
     }
+  },
+  computed: {
+    italian() { return this.$locale.state.language === 'it' },
+    universityColumns() {
+      return [['sourdata', 'bottleneck'], ['avi', 'previewpretest'], ['referto', 'disruptive']]
+    },
+  },
+  watch: {
+    italian() { this.$nextTick(this.scheduleCardTextFit) },
   },
   mounted() {
     this.fitObserver = new ResizeObserver(this.scheduleCardTextFit)
@@ -350,6 +228,11 @@ export default {
     cancelAnimationFrame(this.fitFrame)
   },
   methods: {
+    openRandomProject() {
+      const keys = ['sourdata', 'avi', 'referto', 'bottleneck', 'previewpretest', 'disruptive', 'carachioggia']
+      const key = keys[Math.floor(Math.random() * keys.length)]
+      this.$router.push('/' + this.projects[key].to)
+    },
     scheduleCardTextFit() {
       cancelAnimationFrame(this.fitFrame)
       this.fitFrame = requestAnimationFrame(this.fitCardText)
@@ -402,111 +285,61 @@ export default {
 
 
 <style scoped lang="scss">
-
-.portfolio-column {
+.section-heading {
+  text-align: center;
+  margin: 0 auto 48px;
+  max-width: 760px;
+}
+.section-heading h2 {
+  font-size: clamp(28px, 3vw, 36px);
+  font-weight: 700;
+  margin-bottom: 20px;
+  margin-inline: auto;
+}
+.section-heading p { font-size: 16px; line-height: 1.5; margin: 0; text-wrap: pretty; }
+.milan-grid, .university-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
+.milan-grid { align-items: start; }
+.university-section { margin-top: 80px; padding-bottom: 64px; }
+.university-column { display: flex; flex-direction: column; gap: 26px; min-width: 0; }
+.random-card {
   display: flex;
-  flex-direction: column;
-}
-
-.portfolio-column > .projectcard {
-  flex-shrink: 0;
-}
-
-.portfolio-column > .projectcard:nth-last-child(2) {
-  margin-bottom: 0;
-}
-
-.column-filler {
-  flex: 1 0 0;
-  position: relative;
-  overflow: hidden;
-  pointer-events: none;
-}
-
-.column-filler::after {
-  content: '';
-  position: absolute;
-  inset: 32px 0 0;
-  border-radius: var(--radius-large, 35px);
-  background: linear-gradient(to bottom, rgba(200, 200, 200, 0.5), rgba(200, 200, 200, 0));
-}
-
-
-@media (min-width: 768px) and (max-width: 991.98px) {
-  .compact-project-grid {
-    column-count: 2;
-    column-gap: 30px;
-  }
-
-  .compact-project-grid > .projectcard {
-    min-width: 0;
-    break-inside: avoid;
-    margin-bottom: 30px;
-  }
-}
-
-
-
-.slider {
-  background-color: #ECE9E9;
-  border-radius: var(--radius-pill, 100px);
-  width: max-content;
-}
-
-.btn {
-  border: none;
-  background-color: #ECE9E9;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid #dedede;
+  border-radius: 30px;
+  text-align: left;
+  color: #222;
   cursor: pointer;
-  border-radius: var(--radius-pill, 100px);
-  padding-left: 20px;
-  padding-right: 20px;
+  width: 100%;
 }
-
-
-/* Add a grey background color on mouse-over */
-.btn:hover {
-  background: #F6F2F2;
-  transition: 0.25s ease-out;
-}
-
-/* Add a dark background color to the active button */
-.btn.active {
-  /*background: -webkit-linear-gradient(45deg, #FFA857, #FF4466);
-  color: white;*/
-  background: white;
-}
-
-.biowhite{
-  --color-secondary: white;
-}
-
-.biodark{
-  --color-secondary: #222222;
-}
-
-h6{
-  --color-secondary: white;
-}
-
-
+.random-card img { width: 25%; height: auto; border-radius: 22px; }
+.random-copy { flex: 1; min-width: 0; font-size: 14px; line-height: 1.4; }
+.random-title { display: block; font-size: 22px; font-weight: 700; line-height: 1.2; margin-bottom: 5px; }
+.random-card:focus-visible { outline: 3px solid #ff4466; outline-offset: 4px; }
+.biowhite { --color-secondary: white; }
+.biodark { --color-secondary: #222; }
 @media (max-width: 991.98px) {
-
-.btn {
-  padding-left: 9px;
-  padding-right: 9px;
+  .milan-grid { gap: 20px; }
+  .university-grid { gap: 18px; }
+  .university-column { gap: 18px; }
+  .random-card { flex-direction: column; align-items: flex-start; }
+  .random-card img { width: 64px; }
 }
-
-  p{
-    font-size: 14px;
-  }
-
-  @media (max-width: 767.98px) {
-    .md-biowhite{
-      --color-secondary: white;
-    }
-  }
-
-
+@media (max-width: 767.98px) {
+  .section-heading { margin-bottom: 28px; }
+  .section-heading p { font-size: 14px; }
+  .milan-grid, .university-grid { grid-template-columns: 1fr; gap: 24px; }
+  .university-column { display: contents; }
+  .university-grid > .university-column > .sourdata { order: 0; }
+  .university-grid > .university-column > .avi { order: 1; }
+  .university-grid > .university-column > .referto { order: 2; }
+  .university-grid > .university-column > .bottleneck { order: 3; }
+  .university-grid > .university-column > .previewpretest { order: 4; }
+  .university-grid > .university-column > .disruptive { order: 5; }
+  .random-card { order: 6; flex-direction: row; align-items: center; }
+  .random-card img { width: 76px; }
+  .university-section { margin-top: 56px; padding-bottom: 24px; }
 }
-
 </style>
