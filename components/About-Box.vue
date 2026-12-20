@@ -10,7 +10,7 @@
         <div class="blocchisx">
           <div style="padding-left: 0px; padding-bottom: 20px">
             <b-row class="d-flex no-gutters" style="height:230px">
-              <b-col cols="8" style="padding-left: 20px; padding-right: 20px;">
+              <b-col class="resume-col" style="padding-left: 20px; padding-right: 20px;">
                 <a href="/documents/giovanniclericetti.pdf" download="Giovanni-Clericetti-CV.pdf" style="text-decoration: none;">
                   <div class="boxround bggradient resume-gradient" style="height: 230px;" ref="container" @mousemove="moveImage">
                     <div class="d-flex justify-content-center align-items-center pt-3" style="height: 40%">
@@ -90,7 +90,8 @@ export default {
         { song: "Dove si balla", singer: "Dargen D'Amico", href: "https://open.spotify.com/intl-it/track/3FVa0R2evbgjVOd3bejudr?si=2cd9eded04694ba2" },
         { song: "Rockstar", singer: "Sfera Ebbasta", href: "https://open.spotify.com/intl-it/track/3js3wKPw8VxBWtcXtwyUnA?si=59de8edffe524d5b" },
         { song: "Mi Sento Vivo", singer: "Gianni Bismark", href: "https://open.spotify.com/intl-it/track/1c1OvbTdYjo1MJ3DhYn8P5?si=8c955201e1d4472f" },
-        { song: "Vetri Neri", singer: "Capo Plaza, Anna", href: "https://open.spotify.com/intl-it/track/1K9qAxGT4cWUicf2OezSen?si=9902d4f64016412b" }
+        { song: "Vetri Neri", singer: "Capo Plaza, Anna", href: "https://open.spotify.com/intl-it/track/1K9qAxGT4cWUicf2OezSen?si=9902d4f64016412b" },
+        { song: "Nord sud ovest est", singer: "883", href: "https://open.spotify.com/intl-it/track/7F54orEV7IMKtKG5X9Ig9y?si=23e1797278a84091" }
       ]
     };
   },
@@ -105,6 +106,11 @@ export default {
 </script>
 
 <style lang="scss" scoped>
+/* The Spotify tile starts halfway across the LinkedIn tile below it. */
+.resume-col {
+  flex: 0 0 calc(71.428571% - 55.83px);
+  max-width: calc(71.428571% - 55.83px);
+}
 .contact-tiles {
   display: grid;
   grid-template-columns: calc(42.857143% - 18.095238px) minmax(0, 1fr) 105px;

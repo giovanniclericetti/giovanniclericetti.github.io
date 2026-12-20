@@ -32,6 +32,8 @@
 
     <About-Box class="d-lg-block d-none" />
 
+    <AboutExtras />
+
     <About-CV class="about-cv-desktop d-none d-lg-block"/>
     <About-CV-Accordion class="about-cv-mobile d-lg-none d-block"/>
     </div>

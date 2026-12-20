@@ -1328,6 +1328,14 @@
     "sha256": "5858bca6f019e4c89fbc3007b2d31327b00ba3b261d656b355b7ee8ab72ea15a"
   },
   {
+    "src": "/images/aboutme/photos/4.png",
+    "bytes": 176991,
+    "width": 343,
+    "height": 258,
+    "format": "png",
+    "sha256": "b6bdc49739b90e84adb5cdafc1f7de40cd812cef242750c805ae8aea53b45327"
+  },
+  {
     "src": "/images/avi/avi10.jpg",
     "bytes": 176862,
     "width": 2114,
@@ -1342,6 +1350,22 @@
     "height": 1075,
     "format": "jpeg",
     "sha256": "e384cb5909432d94169e0e148f355da00e119f317e0f609112e840c7686ffc0f"
+  },
+  {
+    "src": "/images/aboutme/photos/8.png",
+    "bytes": 173276,
+    "width": 343,
+    "height": 258,
+    "format": "png",
+    "sha256": "b4bcd9c810d0e8450600b8de7680124fe083156832e5f2878d2953e531f8db9b"
+  },
+  {
+    "src": "/images/aboutme/photos/7.png",
+    "bytes": 171834,
+    "width": 343,
+    "height": 258,
+    "format": "png",
+    "sha256": "1d5e46e060260464e7f198d5bbca601e87bb2626f31fe906151c3085bb82709b"
   },
   {
     "src": "/images/referto/referto1.jpg",
@@ -1392,6 +1416,14 @@
     "sha256": "6ab8429cca20d46a0f72be4333decc9ba8e19cbcc841828587a229a69571a15e"
   },
   {
+    "src": "/images/aboutme/photos/5.png",
+    "bytes": 163942,
+    "width": 343,
+    "height": 258,
+    "format": "png",
+    "sha256": "d0ce52e7f1bb4788213b90c1ebb8b343f7618682a7fa40155a95beb39af80066"
+  },
+  {
     "src": "/images/disruptive/disruptive3.jpg",
     "bytes": 163066,
     "width": 2240,
@@ -1414,6 +1446,14 @@
     "height": 1282,
     "format": "jpeg",
     "sha256": "2a0b9c2b89ffd64a52eaecf342eb0a3b4cdcc32e88fbb806ac55169fece33aa7"
+  },
+  {
+    "src": "/images/aboutme/photos/3.png",
+    "bytes": 157648,
+    "width": 343,
+    "height": 258,
+    "format": "png",
+    "sha256": "2085fa41c686f7be6590fc566db038397bb8b774e3d177c48a086e2a1e23fde4"
   },
   {
     "src": "/images/referto/referto2.jpg",
@@ -1448,6 +1488,14 @@
     "sha256": "0e4433743f4a435a342a200f7a0a0a7696b3454bf4819bc68d433966033210ce"
   },
   {
+    "src": "/images/aboutme/photos/2.png",
+    "bytes": 152826,
+    "width": 343,
+    "height": 258,
+    "format": "png",
+    "sha256": "74adca9514e00ef056c7ed1feda7c7157553685d76876395e0478df186ad3b52"
+  },
+  {
     "src": "/images/acm-clivet/big-screen-campaign.jpg",
     "bytes": 150505,
     "width": 1800,
@@ -1478,6 +1526,14 @@
     "height": 250,
     "format": "png",
     "sha256": "759809e58b236bc8bdb1b399cf9baf303702bc50f8014f0bfb4aaea640acf1e1"
+  },
+  {
+    "src": "/images/aboutme/photos/6.png",
+    "bytes": 146469,
+    "width": 343,
+    "height": 258,
+    "format": "png",
+    "sha256": "1f826b21743d98757ffe880e571f35b739a226dc239c05722b1651cf5fd1efb6"
   },
   {
     "src": "/images/previewpretest/pretest8.jpg",
@@ -1582,6 +1638,14 @@
     "height": 629,
     "format": "png",
     "sha256": "49264943828ed01c051801bfd337b3db1e6506e9587cd1883b441b3883aa146f"
+  },
+  {
+    "src": "/images/aboutme/photos/1.png",
+    "bytes": 118191,
+    "width": 343,
+    "height": 258,
+    "format": "png",
+    "sha256": "8a05868c024444a34a776f760b4e5cf92b3b4d68ece7a93c8f7aefb69c4158bc"
   },
   {
     "src": "/images/previewpretest/pretest6.jpg",
@@ -2080,6 +2144,14 @@
     "sha256": "a37c71f05cff4e7216cf0aa7233696ecae876d2b2355c37c3a080b101c3b79bb"
   },
   {
+    "src": "/images/aboutme/apps/keynote.png",
+    "bytes": 16006,
+    "width": 120,
+    "height": 120,
+    "format": "png",
+    "sha256": "36775e8126a1d9632a838109394012c7c2455fd5a64e61f3c0012f352d2fadd5"
+  },
+  {
     "src": "/images/covers/next/bn-next.jpg",
     "bytes": 15310,
     "width": 1300,
@@ -2208,12 +2280,36 @@
     "sha256": "ae97108459aa4422f2d44799b093c4c3b8ff03dc0006cac4a39f398f828791e9"
   },
   {
+    "src": "/images/aboutme/apps/chatgpt.png",
+    "bytes": 4664,
+    "width": 120,
+    "height": 120,
+    "format": "png",
+    "sha256": "a196e06bcb7b49220152905c9ac16c93a03898e60cfc480be717ee9cad11100d"
+  },
+  {
+    "src": "/images/aboutme/apps/illustrator.png",
+    "bytes": 4193,
+    "width": 120,
+    "height": 120,
+    "format": "png",
+    "sha256": "778c554d7c4693d2372c0f1eb13161d9c50860e31de268b5a6ef6cc4b17f7378"
+  },
+  {
     "src": "/images/aboutme/itca.png",
     "bytes": 3591,
     "width": 94,
     "height": 94,
     "format": "png",
     "sha256": "0356fab5e0fa6646394b5252ac76070f7771af303a191e0317370c083e4e4c0e"
+  },
+  {
+    "src": "/images/aboutme/apps/figma.png",
+    "bytes": 2622,
+    "width": 120,
+    "height": 120,
+    "format": "png",
+    "sha256": "20ab35f879b6eab184a7e57535e9b5389d5139bd1ad79b58a05eb3448d28bdca"
   },
   {
     "src": "/favicon.svg",
