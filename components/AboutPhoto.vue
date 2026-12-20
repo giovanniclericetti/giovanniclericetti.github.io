@@ -10,26 +10,6 @@
 
 
   <div class=" mt-3">
-    <b-row class="p-0 m-0 " >
-
-      <b-col cols="3" class=" p-0">
-        <div class="socialboxsm mr-3 "> <a href="https://t.me/giovanniclericetti" target="_blank"> <img alt="Telegram" src="~static/images/aboutme/telegram.svg" /> </a> </div>
-      </b-col>
-
-      <b-col cols="3" class=" p-0">
-        <div class="socialboxsm mr-3">  <a href="https://www.instagram.com/giovanniclericetti.png/" target="_blank"> <img alt="Instagram" src="~static/images/aboutme/instagram.svg" /> </a> </div>
-      </b-col>
-
-
-
-      <b-col cols="" class=" p-0">
-        <div class="socialboxsm bg-white justify-content-center d-flex align-items-center" style="height: 100%"> <a style="width: 75%" href="https://www.linkedin.com/in/giovanniclericetti/" target="_blank"> <LinkedInTileLabel /> </a> </div>
-      </b-col>
-
-    </b-row>
-  </div>
-
-  <div class=" mt-3">
     <b-row class="p-0 m-0" >
 
       <b-col cols="8" class=" p-0">
@@ -50,7 +30,7 @@
       </b-col>
 
       <b-col cols="4" class="p-0" style="height: 130px;">
-        <div class="ml-3 d-flex justify-content-center align-items-center bg-white pt-2" style="text-align: center; height: 130px; overflow: hidden; border-radius: var(--radius-large, 35px);"> <a href="mailto:giovanni.clericetti@gmail.com" > <img v-if="$locale.state.language === 'en'" style="width: 85%" alt="Mail me" src="~static/images/aboutme/letswork.svg" /><span v-else class="work-together-label">{{ $t("Mail me") }}<img src="~static/images/aboutme/mail-icon.svg" alt="" /></span> </a> </div>
+        <div class="ml-3 d-flex justify-content-center align-items-center bg-white" style="text-align: center; height: 130px; overflow: hidden; border-radius: var(--radius-large, 35px);"> <a class="linkedin-only" href="https://www.linkedin.com/in/giovanniclericetti/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><span class="linkedin-logo"><img src="~static/images/aboutme/checklinkedin.svg" alt="" /></span></a> </div>
       </b-col>
 
     </b-row>
@@ -72,6 +52,10 @@ export default {
 <style scoped>
 .mobile-resume-label { font-size: 24px; color: white; }
 .mobile-resume-label.italian-label { font-size: clamp(18px, 4.8vw, 24px); text-align: center; padding-inline: 8px; }
+/* LinkedIn logo only: crop the "in" mark out of the "Check my" artwork. */
+.linkedin-only { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+.linkedin-logo { position: relative; display: block; width: 64px; height: 64px; overflow: hidden; border-radius: 8px; }
+.linkedin-logo img { position: absolute; right: 0; top: 0; width: 219px; max-width: none; height: 64px; }
 .work-together-label { display: block; padding: 8px; color: #DB4B3E; font-size: clamp(14px, 3.6vw, 20px); font-weight: 800; line-height: 1.15; }
 .work-together-label img { display: block; width: 40px; height: 30px; margin: 8px auto 0; }
 

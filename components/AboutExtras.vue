@@ -279,7 +279,10 @@ export default {
 }
 
 @media (max-width: 767.98px) {
+  .extras-box.tools-box { height: 150px; gap: 14px; }
   .tools-title { font-size: 20px; text-align: center; }
+  /* The phone stylesheet removes shadows site-wide; the app icons need theirs. */
+  .tools-box .tool img { box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), 0 6px 14px rgba(0, 0, 0, 0.14) !important; }
   .photos-caption { font-size: 16px; }
   .tool { width: 64px; height: 64px; margin: 0 -10px; }
   .tools-box:hover .tool { margin: 0 6px; }
