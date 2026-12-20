@@ -92,7 +92,7 @@ export default {
   color: #222;
   font-size: 17px;
   line-height: 1.4;
-  text-align: left;
+  text-align: center;
   /* Two or three lines of similar width. */
   text-wrap: balance !important;
 }
