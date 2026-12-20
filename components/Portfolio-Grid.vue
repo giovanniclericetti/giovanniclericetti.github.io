@@ -60,7 +60,7 @@ export default {
           to: 'acm-partner-visibility#section-2',
         },
         'stadium-matchday': {
-          projectname: 'Stadium & Matchday',
+          projectname: 'Stadium Experience',
           bio: projectContent.acmilan3.bio,
           pill1: projectContent.acmilan3.pill1, pill2: projectContent.acmilan3.pill2, pill3: projectContent.acmilan3.pill3,
           thumbnail: '/images/covers/milan/stadium-matchday.jpg',

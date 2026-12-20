@@ -55,7 +55,7 @@ export default {
   },
   "acmilan3": {
     "projectType": "Work Project",
-    "title": "Stadium & Matchday",
+    "title": "Stadium Experience",
     "bio": "Brand experiences, physical fan activations, match-by-match content design, supervision of hospitality areas and live visual production for AC Milan.",
     "intro": "**Brand experiences**, **physical fan activations**, **match-by-match content** design, supervision of **hospitality areas** and **live visual production** for AC Milan.",
     "sections": [
