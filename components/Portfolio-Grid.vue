@@ -77,11 +77,11 @@ export default {
         },
         'hall-of-fame': {
           projectname: 'Emirates Hall of Fame',
-          bio: 'Visual assets and installations for ceremonies and Emirates activations.',
-          pill1: 'Partnership Marketing', pill2: 'Activations', pillContext: 'hall-of-fame',
+          bio: projectContent['acm-hall-of-fame'].bio,
+          pill1: projectContent['acm-hall-of-fame'].pill1, pill2: projectContent['acm-hall-of-fame'].pill2,
           thumbnail: '/images/covers/milan/hall-of-fame.jpg',
           coverRatio: '631 / 579',
-          to: 'acmilan3#section-0',
+          to: 'acm-hall-of-fame',
         },
         'branded-events': {
           projectname: 'Branded Events',

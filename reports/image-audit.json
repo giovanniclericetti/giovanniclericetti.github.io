@@ -400,6 +400,14 @@
     "sha256": "7377fdcdbab9b4afb156a7aead2d279ec2acefc0fadf919dd7a0722b125c8b19"
   },
   {
+    "src": "/images/acm-hall-of-fame/cards-collection.jpg",
+    "bytes": 804687,
+    "width": 2800,
+    "height": 1181,
+    "format": "jpeg",
+    "sha256": "ab8472c2ddf8b02820a4cb6d991e1e01939f99377adfe562d8e4697ebf48562c"
+  },
+  {
     "src": "/images/acm-partner-visibility/5cea1f75d1d9ee93.jpg",
     "bytes": 754853,
     "width": 1826,
@@ -544,6 +552,14 @@
     "sha256": "860ea8c3bd97cc3aa9f27658f2fa13f199eae9d4280dbe666c72d0219f3118a5"
   },
   {
+    "src": "/images/acm-hall-of-fame/stadium-screen.jpg",
+    "bytes": 476001,
+    "width": 1800,
+    "height": 1460,
+    "format": "jpeg",
+    "sha256": "2f9c29b05ae4604b3db64e8dd4a8ac0ab8110ee09675c9e1730144ee3825c15d"
+  },
+  {
     "src": "/images/acm-branded-events/christmas-stadium-screens.jpg",
     "bytes": 457163,
     "width": 1273,
@@ -592,6 +608,14 @@
     "sha256": "2dc0b9c8a044758caee03008936aced78a19066d5b14c42340038cb059e06a64"
   },
   {
+    "src": "/images/acm-hall-of-fame/pitchside-led.jpg",
+    "bytes": 418300,
+    "width": 1800,
+    "height": 1154,
+    "format": "jpeg",
+    "sha256": "51dc1320a5c637b3848f2d3cd8632e9903b866af9cf9fed2060fd7f34ec1f997"
+  },
+  {
     "src": "/images/covers/university/audiovisual.png",
     "bytes": 409928,
     "width": 580,
@@ -624,6 +648,14 @@
     "sha256": "a5b0f3d5643c3a53ad2f24fc6b188b2137a27fb18b89af84791d6fa8a70e1ec6"
   },
   {
+    "src": "/images/acm-hall-of-fame/cover.jpg",
+    "bytes": 397851,
+    "width": 2800,
+    "height": 1179,
+    "format": "jpeg",
+    "sha256": "0d5e71d8eec1cc2bddb8b155248c7d115e2ede30f1fcbd1cd756f4829f8a9897"
+  },
+  {
     "src": "/images/covers/university/preview.png",
     "bytes": 390698,
     "width": 580,
@@ -638,6 +670,14 @@
     "height": 1326,
     "format": "jpeg",
     "sha256": "d93f78cc650d15ee52904cb8aa1d89e9d0aba29f0004ccf0f7e67f6abfea1935"
+  },
+  {
+    "src": "/images/acm-hall-of-fame/website-members.jpg",
+    "bytes": 389132,
+    "width": 2800,
+    "height": 1434,
+    "format": "jpeg",
+    "sha256": "cea12114644ae426995fbd10f8425e3a511d593d225564b50bbea8f77c8f20a2"
   },
   {
     "src": "/images/acm-branded-events/summer-of-bud-san-siro-lounge.jpg",
@@ -704,6 +744,14 @@
     "sha256": "b5f954bb4825701863576e72e4ba8be95bb6001790ae7fd4622fc89675ce6ea8"
   },
   {
+    "src": "/images/acm-hall-of-fame/video-tower.jpg",
+    "bytes": 354565,
+    "width": 1800,
+    "height": 1384,
+    "format": "jpeg",
+    "sha256": "9e4acb29528670c77f4ab24c4cc49f5ad8b2074574599cf8a7ae36525b2192c6"
+  },
+  {
     "src": "/images/acm-branded-events/christmas-table.jpg",
     "bytes": 351316,
     "width": 1800,
@@ -742,6 +790,14 @@
     "height": 1922,
     "format": "jpeg",
     "sha256": "58ebc73da720dd8a34ff13bf12847e8a0c7f90070b486752bd370f2b261679d4"
+  },
+  {
+    "src": "/images/acm-hall-of-fame/outdoor-billboard.jpg",
+    "bytes": 338855,
+    "width": 1800,
+    "height": 1121,
+    "format": "jpeg",
+    "sha256": "383ed304cb447130414ad7a3e42b6da1d403e329f4d6c4174b3fbab38f0c550c"
   },
   {
     "src": "/images/acm-partner-visibility/773ea7ae3821c062.jpg",
@@ -960,12 +1016,28 @@
     "sha256": "1a921d31b607835c9129ccc4fe3b4ac23b55554c5628e31790d099aa691e3d7f"
   },
   {
+    "src": "/images/acm-hall-of-fame/gullit-award.jpg",
+    "bytes": 261579,
+    "width": 1800,
+    "height": 1200,
+    "format": "jpeg",
+    "sha256": "55b8beed7bf64d28aa3fd32e9a996873a64091bd54bf01df1f1f7a68d6e9da34"
+  },
+  {
     "src": "/images/acm-branded-events/corporate-msc-backdrop.jpg",
     "bytes": 261567,
     "width": 1731,
     "height": 1426,
     "format": "jpeg",
     "sha256": "037618990f6b26c6788f251a1d7ed3787179cbad9cc57d83df27afd52f0af428"
+  },
+  {
+    "src": "/images/acm-hall-of-fame/ceremony-group.jpg",
+    "bytes": 260893,
+    "width": 1800,
+    "height": 1218,
+    "format": "jpeg",
+    "sha256": "a484dc5137c0231b8928fa3a9d39821673175a97b2e82f1e236d3e0c234b30ec"
   },
   {
     "src": "/images/disruptive/disruptive8.jpg",

@@ -76,6 +76,28 @@ export default {
     "pill2": "Live Production",
     "pill3": "Hospitality"
   },
+  "acm-hall-of-fame": {
+    "projectType": "Work Project",
+    "title": "Emirates Hall of Fame",
+    "bio": "A case study of a partner activation: from the poll on the AC Milan website to the live celebration at the stadium.",
+    "intro": "A case study of a partner activation: from the **poll on the AC Milan website** to the **live celebration at the stadium**.",
+    "pill1": "Partnership Marketing",
+    "pill2": "Activations",
+    "sections": [
+      {
+        "title": "The start: cards and poll",
+        "description": "The **Hall of Fame** is a contest by partner **Emirates** that, over four years, selects one player per role to enter **Rossoneri history**. The graphics are designed **in continuity with previous editions** to celebrate AC Milan’s legends. It all starts with the **cards** and the graphics for the **website** and **social media**, where the inductee is chosen among all the candidates."
+      },
+      {
+        "title": "The development: stadium materials",
+        "description": "At the stadium, materials are branded for every phase: the **contest**, inviting fans to vote, the **predictor** on the winner and the **award ceremony**. Here too, the identity is adapted across the **big screen**, **indoor LEDs**, **tunnel**, outdoor areas and **pitchside LED boards**."
+      },
+      {
+        "title": "The grand finale: the celebration",
+        "description": "The final step is the **award ceremony**, featuring **projected graphics** in a **laser show**. The work also includes preparing the **production** and the **ceremony set**, made up of a **pedestal**, an **arch** and a **carpet**."
+      }
+    ]
+  },
   "audiovisualidentity": {
     "projectType": "Polimi Master Thesis",
     "title": "Audiovisual Identity",

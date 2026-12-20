@@ -90,10 +90,17 @@ export default {
 
 <style scoped lang="scss">
 
+/* One row only: a tag that does not fit wraps into the clipped area. */
 .next-project-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-content: flex-start;
+  max-height: 32px;
+  overflow: hidden;
+}
+.next-project-pills .pillshome {
   white-space: nowrap;
-  overflow-x: auto;
-  overflow-y: hidden;
 }
 
 .pillshome {
