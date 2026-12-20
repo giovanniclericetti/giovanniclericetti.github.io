@@ -45,7 +45,7 @@ export default {
   width: var(--size);
   height: var(--size);
   transform: rotateX(-28deg) rotateY(-38deg);
-  transition: transform 1.6s cubic-bezier(0.2, 0.75, 0.2, 1);
+  transition: transform 2s cubic-bezier(0.2, 0.75, 0.2, 1);
 }
 .dice-face {
   position: absolute;
@@ -79,7 +79,7 @@ export default {
 }
 @media (hover: hover) and (pointer: fine) {
   .random-card:hover .dice { transform: rotateX(692deg) rotateY(772deg); }
-  .random-card:hover .dice-hop { animation: dice-hop 1.1s ease-out; }
+  .random-card:hover .dice-hop { animation: dice-hop 1.4s ease-out; }
 }
 .random-card:focus-visible .dice { transform: rotateX(692deg) rotateY(772deg); }
 @keyframes dice-hop {
