@@ -49,7 +49,7 @@
     </NuxtLink>
     <NuxtLink to="/acmilan" class="pi">
 <svg viewBox="0 0 120 120" aria-hidden="true">
-<g filter="url(#pi-outline)"><g class="art"><g transform="rotate(-6 60 60)">
+<g filter="url(#pi-outline)"><g class="art"><g transform="rotate(6 60 60)">
   <path d="M49 83H71L81 102H39Z"/>
   <path d="M25 22H95Q105 22 105 32V77Q105 87 95 87H25Q15 87 15 77V32Q15 22 25 22Z"/>
   <path class="line" d="M16 73H104"/>
@@ -120,7 +120,7 @@ export default {
 
 <style scoped>
 .expertise-links {
-  --ink: #100e12;
+  --ink: #3a383d;
   --spring: cubic-bezier(.27, 1.52, .48, 1);
   display: grid;
   grid-template-columns: repeat(3, minmax(max-content, 1fr));
