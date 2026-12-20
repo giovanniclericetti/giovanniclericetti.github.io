@@ -1,7 +1,7 @@
 <template>
   <nav class="expertise-links" aria-label="Design expertise">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<linearGradient id="pi-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0607A"/><stop offset="1" stop-color="#F7A24B"/></linearGradient>
+<linearGradient id="pi-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF4466"/><stop offset="1" stop-color="#FF8A3D"/></linearGradient>
 <filter id="pi-sticker" x="-30%" y="-30%" width="160%" height="160%"><feMorphology in="SourceAlpha" operator="dilate" radius="5" result="d"/><feFlood flood-color="#fff"/><feComposite in2="d" operator="in" result="o"/><feGaussianBlur in="d" stdDeviation="3" result="b"/><feOffset in="b" dy="3" result="bo"/><feFlood flood-color="#000" flood-opacity=".12"/><feComposite in2="bo" operator="in" result="s"/><feMerge><feMergeNode in="s"/><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <clipPath id="pi-screen"><rect x="25" y="26" width="70" height="46" rx="4"/></clipPath>
 </defs></svg>
@@ -85,15 +85,15 @@ export default { name: 'ExpertiseLinks' }
   .pi svg { width: 66px; height: 66px; }
 }
 
-/* Supplied sticker icons: grey at rest, coloured and animated on hover. */
+/* Supplied sticker icons: soft colours at rest, vivid and animated on hover. */
 .pi .art{transition:transform 0.81s cubic-bezier(.34,1.56,.64,1);transform-origin:60px 60px}
 .pi .k{stroke:#1E1E1E;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round;transition:stroke 0.54s}
-.pi .f0{fill:#FFF}.pi .f1{fill:#EDEDED}.pi .f2,.pi .ac{fill:#BDBDBD}.pi .tx{fill:#1E1E1E}
+.pi .f0{fill:#FFF}.pi .f1{fill:#FFF3EA}.pi .f2{fill:#FFD9C4}.pi .ac{fill:#FFB59A}.pi .tx{fill:#1E1E1E}
 .pi .f0,.pi .f1,.pi .f2,.pi .tx{transition:fill 0.54s}
 .pi:is(:hover,:focus-visible) .k{stroke:#1E1E1E}
 .pi:is(:hover,:focus-visible) .f0{fill:#fff}
-.pi:is(:hover,:focus-visible) .f1{fill:#FFF1E8}
-.pi:is(:hover,:focus-visible) .f2{fill:#FBC9B4}
+.pi:is(:hover,:focus-visible) .f1{fill:#FFD9BD}
+.pi:is(:hover,:focus-visible) .f2{fill:#FF9C73}
 .pi:is(:hover,:focus-visible) .ac{fill:url(#pi-grad)}
 .pi:is(:hover,:focus-visible) .tx{fill:#1E1E1E}
 .pi:is(:hover,:focus-visible) .art{transform:translateY(-5px) rotate(-3deg) scale(1.04)}
