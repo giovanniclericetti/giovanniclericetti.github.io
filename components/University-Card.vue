@@ -66,7 +66,8 @@ export default {
   margin: 0 0 6px;
 }
 #main-content .university-copy p { font-size: 15px; line-height: 1.4; margin: 0 0 12px; text-wrap: balance; }
-.university-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; }
+/* Keep one row: a tag that does not fit wraps into the clipped area. */
+.university-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; max-height: 25px; overflow: hidden; padding: 0; margin: 0; }
 .university-tags li {
   background: var(--color-primary);
   color: #fff;
@@ -75,6 +76,7 @@ export default {
   line-height: 1.2;
   border-radius: 999px;
   padding: 5px 10px;
+  white-space: nowrap;
 }
 @media (hover: hover) and (pointer: fine) {
   .university-link:hover .university-image { transform: scale(1.02); }

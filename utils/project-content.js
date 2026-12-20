@@ -6,8 +6,7 @@ export default {
     "bio": "Presentation design, commercial storytelling and visual mockups supporting AC Milan's partnerships.",
     "overview": "Design and development of sponsorship presentations, commercial proposals and supporting visual materials for AC Milan's partnership activities. Working with the Commercial, Marketing and Strategy teams, I help structure complex information and partnership opportunities into clear, engaging presentations that reflect the Club's visual identity. The work also includes mockups and visual simulations showing how potential partnerships could take shape across physical spaces and communication channels. Each presentation is tailored to its audience and commercial objectives, with particular attention to narrative structure, information hierarchy and graphic consistency. Only a limited selection of this work can be shown due to confidentiality requirements.",
     "pill1": "Presentation",
-    "pill2": "Partnerships",
-    "pill3": "Mockup"
+    "pill2": "Mockup"
   },
   "acm-partner-visibility": {
     "projectType": "Work Project",
@@ -16,7 +15,6 @@ export default {
     "overview": "AC Milan's commercial partnerships appear in many settings, from training facilities and stadium spaces to media environments, digital channels and communication materials. My work involves designing and adapting partner branding applications so that visibility reflects each agreement while remaining consistent with the Club's identity. Alongside the individual assets, the work involves updating layouts, applying brand guidelines, preparing production files and checking the quality of final materials. The aim is to maintain visual continuity across very different formats while responding to the specific requirements of each partnership and environment.",
     "pill1": "Venue Branding",
     "pill2": "Media Visibility",
-    "pill3": "Co-branding",
     "sections": [
       {
         "title": "Venue Branding",
@@ -52,8 +50,7 @@ export default {
         "title": "Corporate Event",
         "description": "Design of **visual materials** and **branded setups** for corporate events and partner initiatives, with each application adapted to its setting and brand identity. Examples include business events at **Terrazza Martini**, **Casa Milan** and **San Siro’s hospitality areas**. The work covers backdrops, screen graphics and physical branding materials, and follows the whole process from **final artwork** to **production coordination** and **on-site setup**."
       }
-    ],
-    "pill3": "Screen Graphics"
+    ]
   },
   "acmilan3": {
     "projectType": "Work Project",
@@ -75,8 +72,8 @@ export default {
       }
     ],
     "pill1": "Fan Activations",
-    "pill2": "Hospitality",
-    "pill3": "Live Production"
+    "pill2": "Live Production",
+    "pill3": "Hospitality"
   },
   "audiovisualidentity": {
     "projectType": "Polimi Master Thesis",

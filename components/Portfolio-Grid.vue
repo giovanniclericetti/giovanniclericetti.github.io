@@ -54,7 +54,7 @@ export default {
         'clivet': {
           projectname: 'Clivet Case Study',
           bio: 'Co-branded communication materials for partner initiatives.',
-          pill1: 'Co-branding', pill2: 'Partnerships', pillContext: 'clivet',
+          pill1: 'Partnership Marketing', pillContext: 'clivet',
           thumbnail: '/images/covers/milan/clivet.png',
           coverRatio: '580 / 368',
           to: 'acm-partner-visibility#section-2',
@@ -78,7 +78,7 @@ export default {
         'hall-of-fame': {
           projectname: 'Emirates Hall of Fame',
           bio: 'Visual assets and installations for ceremonies and Emirates activations.',
-          pill1: 'Ceremonies', pill2: 'Activations', pillContext: 'hall-of-fame',
+          pill1: 'Partnership Marketing', pill2: 'Activations', pillContext: 'hall-of-fame',
           thumbnail: '/images/covers/milan/hall-of-fame.jpg',
           coverRatio: '631 / 579',
           to: 'acmilan3#section-0',
