@@ -87,8 +87,8 @@ export default { name: 'ExpertiseLinks' }
 
 /* Supplied sticker icons: grey at rest, coloured and animated on hover. */
 .pi .art{transition:transform 0.81s cubic-bezier(.34,1.56,.64,1);transform-origin:60px 60px}
-.pi .k{stroke:#666;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round;transition:stroke 0.54s}
-.pi .f0{fill:#FFF}.pi .f1{fill:#D4D4D4}.pi .f2{fill:#B2B2B2}.pi .ac{fill:#8E8E8E}.pi .tx{fill:#666}
+.pi .k{stroke:#1E1E1E;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round;transition:stroke 0.54s}
+.pi .f0{fill:#FFF}.pi .f1{fill:#EDEDED}.pi .f2,.pi .ac{fill:#BDBDBD}.pi .tx{fill:#1E1E1E}
 .pi .f0,.pi .f1,.pi .f2,.pi .tx{transition:fill 0.54s}
 .pi:is(:hover,:focus-visible) .k{stroke:#1E1E1E}
 .pi:is(:hover,:focus-visible) .f0{fill:#fff}
