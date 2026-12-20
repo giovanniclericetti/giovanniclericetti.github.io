@@ -5,7 +5,7 @@
 <filter id="pi-sticker" x="-30%" y="-30%" width="160%" height="160%"><feMorphology in="SourceAlpha" operator="dilate" radius="5" result="d"/><feFlood flood-color="#fff"/><feComposite in2="d" operator="in" result="o"/><feGaussianBlur in="d" stdDeviation="3" result="b"/><feOffset in="b" dy="3" result="bo"/><feFlood flood-color="#000" flood-opacity=".12"/><feComposite in2="bo" operator="in" result="s"/><feMerge><feMergeNode in="s"/><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <clipPath id="pi-screen"><rect x="25" y="26" width="70" height="46" rx="4"/></clipPath>
 </defs></svg>
-    <a href="#university-projects" class="pi">
+    <a href="#university-projects" class="pi" @click="scrollToProjects">
 <svg viewBox="0 0 120 120" aria-hidden="true"><g filter="url(#pi-sticker)"><g class="art" transform-origin="60 60"><g transform="rotate(-8 60 60)">
 <g class="mv fan-l"><rect class="k f1" x="22" y="34" width="24" height="60" rx="5" transform="rotate(-20 34 94)"/></g>
 <rect class="k f2" x="40" y="30" width="24" height="64" rx="5" transform="rotate(-4 52 94)"/>
@@ -54,7 +54,50 @@
 </template>
 
 <script>
-export default { name: 'ExpertiseLinks' }
+const ease = t => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2)
+const stopEvents = ['wheel', 'touchstart', 'keydown', 'mousedown']
+
+export default {
+  name: 'ExpertiseLinks',
+  beforeDestroy() { this.stopScroll() },
+  methods: {
+    // Smoothly scroll to the university projects; the target is re-measured
+    // every frame because images above it may still be loading.
+    scrollToProjects(event) {
+      const target = document.getElementById('university-projects')
+      if (!target) return
+      event.preventDefault()
+      this.stopScroll()
+      const margin = parseFloat(getComputedStyle(target).scrollMarginTop) || 0
+      const destination = () => Math.max(0, target.getBoundingClientRect().top + window.scrollY - margin)
+      const start = window.scrollY
+      const distance = Math.abs(destination() - start)
+      history.replaceState(history.state, '', '#university-projects')
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || distance < 2) {
+        window.scrollTo(0, destination())
+        return
+      }
+      const duration = Math.min(1200, Math.max(600, distance * 0.55))
+      const began = performance.now()
+      this.onUserScroll = () => this.stopScroll()
+      stopEvents.forEach(name => window.addEventListener(name, this.onUserScroll, { passive: true }))
+      const step = now => {
+        const progress = Math.min(1, (now - began) / duration)
+        window.scrollTo(0, start + (destination() - start) * ease(progress))
+        if (progress < 1) this.frame = requestAnimationFrame(step)
+        else this.stopScroll()
+      }
+      this.frame = requestAnimationFrame(step)
+    },
+    stopScroll() {
+      cancelAnimationFrame(this.frame)
+      this.frame = null
+      if (!this.onUserScroll) return
+      stopEvents.forEach(name => window.removeEventListener(name, this.onUserScroll))
+      this.onUserScroll = null
+    },
+  },
+}
 </script>
 
 <style scoped>

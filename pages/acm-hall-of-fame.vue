@@ -7,9 +7,9 @@
         :subtitle="project.intro" :project-type="project.projectType"
       :pill1="project.pill1" :pill2="project.pill2" />
       <div class="pt-md-3 d-none d-md-block">
-        <div v-responsive-background="'/images/acm-hall-of-fame/cover.jpg'" data-image-src="/images/acm-hall-of-fame/cover.jpg" class="cover-parallax no-credit" :aria-label="$t(&quot;Emirates Hall of Fame identity and player cards&quot;)" data-parallax-image data-parallax-mode="frame" v-parallax role="img"></div>
+        <div v-responsive-background="'/images/acm-hall-of-fame/cover.jpg'" data-image-src="/images/acm-hall-of-fame/cover.jpg" class="cover-parallax no-credit framed" :aria-label="$t(&quot;Emirates Hall of Fame identity and player cards&quot;)" data-parallax-image data-parallax-mode="frame" v-parallax role="img"></div>
       </div>
-      <div class="cover-mobile no-credit d-block d-md-none">
+      <div class="cover-mobile no-credit framed d-block d-md-none">
         <PortfolioImage src="/images/acm-hall-of-fame/cover.jpg" :alt="$t(&quot;Emirates Hall of Fame identity and player cards&quot;)" loading="eager" fetchpriority="high" />
       </div>
       <section class="project-section" aria-labelledby="section-0">
@@ -18,8 +18,8 @@
           <p><RichText :text="project.sections[0].description" /></p>
         </div>
         <div class="gallery-row" style="--columns: 1.262fr 1.422fr">
-          <div v-responsive-background="'/images/acm-hall-of-fame/cards-collection.jpg'" v-parallax data-parallax-image data-parallax-mode="frame" data-image-src="/images/acm-hall-of-fame/cards-collection.jpg" class="gallery-image no-credit" role="img" :aria-label="$t(&quot;Hall of Fame candidate cards&quot;)" style="--image-ratio: 1.262"></div>
-          <div v-responsive-background="'/images/acm-hall-of-fame/website-members.jpg'" v-parallax data-parallax-image data-parallax-mode="frame" data-image-src="/images/acm-hall-of-fame/website-members.jpg" class="gallery-image no-credit" role="img" :aria-label="$t(&quot;Hall of Fame members page on the AC Milan website&quot;)" style="--image-ratio: 1.422"></div>
+          <div v-responsive-background="'/images/acm-hall-of-fame/cards-collection.jpg'" v-parallax data-parallax-image data-parallax-mode="frame" data-image-src="/images/acm-hall-of-fame/cards-collection.jpg" class="gallery-image no-credit framed" role="img" :aria-label="$t(&quot;Hall of Fame candidate cards&quot;)" style="--image-ratio: 1.262"></div>
+          <div v-responsive-background="'/images/acm-hall-of-fame/website-members.jpg'" v-parallax data-parallax-image data-parallax-mode="frame" data-image-src="/images/acm-hall-of-fame/website-members.jpg" class="gallery-image no-credit framed" role="img" :aria-label="$t(&quot;Hall of Fame members page on the AC Milan website&quot;)" style="--image-ratio: 1.422"></div>
         </div>
       </section>
       <section class="project-section" aria-labelledby="section-1">
@@ -96,6 +96,11 @@ export default {
 /* Original designs carry no photo credit. */
 .no-credit::after {
   content: none !important;
+}
+
+/* A light outline separates the pale graphics from the page background. */
+.framed {
+  border: 1px solid #dedede;
 }
 
 .video-frame {
