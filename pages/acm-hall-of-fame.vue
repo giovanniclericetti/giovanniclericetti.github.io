@@ -42,6 +42,9 @@
           <h4 aria-level="2" id="section-2">{{ $t("The grand finale: the celebration", "acm-hall-of-fame.sections.2.title") }}</h4>
           <p><RichText :text="project.sections[2].description" /></p>
         </div>
+        <div class="video-frame">
+          <iframe :title="$t(&quot;Emirates Hall of Fame celebration — video&quot;)" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7453011713374699520?compact=1" loading="lazy" allowfullscreen></iframe>
+        </div>
         <div class="gallery-row" style="--columns: 1.5fr 1.48fr">
           <div v-responsive-background="'/images/acm-hall-of-fame/gullit-award.jpg'" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-hall-of-fame/gullit-award.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Ruud Gullit with the Hall of Fame award&quot;)" style="--image-ratio: 1.5"></div>
           <div v-responsive-background="'/images/acm-hall-of-fame/ceremony-group.jpg'" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-hall-of-fame/ceremony-group.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Hall of Fame ceremony on the San Siro pitch&quot;)" style="--image-ratio: 1.48"></div>
@@ -155,6 +158,7 @@ export default {
   text-wrap: pretty;
   margin-bottom: 0;
 }
+.section-copy + .video-frame,
 .section-copy + .gallery-row {
   margin-top: 0;
 }
