@@ -321,7 +321,7 @@ export default {
 .random-title { display: block; font-size: 22px; font-weight: 700; line-height: 1.2; margin-bottom: 5px; }
 .random-card:focus-visible { outline: 3px solid #ff4466; outline-offset: 4px; }
 @media (hover: hover) and (pointer: fine) {
-  .random-card:hover img { transform: scale(1.04); }
+  .random-card:hover img { transform: scale(1.01); }
 }
 @media (prefers-reduced-motion: reduce) {
   .random-card img { transition: none; }

@@ -3,7 +3,7 @@
     <NuxtLink :to="'/' + project.to" class="university-link">
       <div class="university-cover" :style="{ aspectRatio: coverRatio }">
         <div v-responsive-background="project.thumbnail" v-parallax
-             :data-image-src="project.thumbnail" data-parallax-image data-parallax-travel="32"
+             :data-image-src="project.thumbnail" data-parallax-image data-parallax-travel="8"
              class="university-image" aria-hidden="true"></div>
       </div>
       <div class="university-copy">
@@ -77,7 +77,7 @@ export default {
   padding: 5px 10px;
 }
 @media (hover: hover) and (pointer: fine) {
-  .university-link:hover .university-image { transform: scale(1.04); }
+  .university-link:hover .university-image { transform: scale(1.01); }
 }
 @media (prefers-reduced-motion: reduce) {
   .university-image { transition: none; }
