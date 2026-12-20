@@ -25,7 +25,7 @@
         <div ref="track" class="photos-track">
           <div v-for="copy in 3" :key="copy" class="photos-group" :aria-hidden="copy > 1 ? 'true' : null">
             <div v-for="photo in photos" :key="photo" class="photo-card">
-              <PortfolioImage :src="photo" alt="" loading="lazy" sizes="(min-width: 992px) 240px, 200px" draggable="false" />
+              <PortfolioImage :src="photo" alt="" loading="eager" sizes="(min-width: 992px) 240px, 200px" draggable="false" />
             </div>
           </div>
         </div>
@@ -75,7 +75,7 @@ export default {
       const track = this.$refs.track
       this.cards = track ? [...track.querySelectorAll('.photo-card')].map((el) => ({
         el,
-        center: el.offsetLeft + el.offsetWidth / 2,
+        center: this.leftInTrack(el, track) + el.offsetWidth / 2,
       })) : []
       this.viewWidth = this.$refs.viewport ? this.$refs.viewport.clientWidth : 0
     },
@@ -95,16 +95,23 @@ export default {
     render() {
       const w = this.groupWidth
       if (!w) return
-      // Keep the visible position inside the middle copy so both directions loop seamlessly.
-      this.offset = ((this.offset % w) + w) % w - w
+      // Keep the visible position inside the middle copy, so there is always a full copy
+      // on both sides and the strip loops seamlessly like a continuous ring.
+      this.offset = ((this.offset % w) + w) % w - 2 * w
       this.$refs.track.style.transform = `translate3d(${this.offset}px,0,0)`
       this.bend()
+    },
+    // Layout position inside the track (the 3D groups can act as offset parents).
+    leftInTrack(el, track) {
+      let left = 0
+      for (let node = el; node && node !== track; node = node.offsetParent) left += node.offsetLeft
+      return left
     },
     // Wrap the strip around a vertical cylinder: photos turn away and shrink towards the edges.
     bend() {
       const half = this.viewWidth / 2
       if (!half || !this.cards) return
-      const radius = half / 1.05 // the box edges sit about 60° around the cylinder
+      const radius = half / 0.55 // a wide, gentle curve: the box edges sit about 33° around
       for (const card of this.cards) {
         const x = card.center + this.offset - half
         const angle = x / radius
