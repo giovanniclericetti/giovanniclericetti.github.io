@@ -40,9 +40,10 @@ export default function ({ app }) {
     copy.querySelector('main').style.marginTop = `${-scroll - top}px`
     // Keep SVG paint servers local to this copy: removing their IDs makes
     // gradient icons transparent, while sharing IDs can target the hidden page.
+    // Other IDs stay: styles such as "#main-content p" set text size and wrapping.
     const prefix = `transition-${++snapshotId}-`
     const ids = new Map()
-    copy.querySelectorAll('[id]').forEach((node) => {
+    copy.querySelectorAll('svg [id]').forEach((node) => {
       ids.set(node.id, prefix + node.id)
       node.id = prefix + node.id
     })
