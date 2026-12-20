@@ -282,7 +282,8 @@ export default {
   .random-copy { font-size: 14px; }
 }
 @media (max-width: 767.98px) {
-  .section-heading { margin-bottom: 28px; }
+  .section-heading { margin-bottom: 28px; text-align: left; }
+  .section-heading h2 { font-size: 20px; line-height: 1.15; margin: 0 0 10px; }
   #main-content .section-heading p { font-size: 14px; }
   .milan-grid, .university-grid { grid-template-columns: 1fr; gap: 24px; }
   .milan-column, .university-column { display: contents; }
@@ -297,7 +298,7 @@ export default {
   .university-grid > .university-column > .bottleneck { order: 3; }
   .university-grid > .university-column > .previewpretest { order: 4; }
   .university-grid > .university-column > .disruptive { order: 5; }
-  .random-card { order: 6; flex-direction: row; align-items: center; }
+  .random-card { order: -1; flex-direction: row; align-items: center; }
   .random-cover { width: 76px; }
   .university-section { margin-top: 56px; padding-bottom: 24px; }
 }

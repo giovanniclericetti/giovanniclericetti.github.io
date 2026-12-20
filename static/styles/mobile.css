@@ -300,6 +300,18 @@
     font-size: 12px;
     line-height: 1.5;
   }
+  /* Getty credit only once, after the last section that carries it. */
+  .portfolio-shell .project-section:has(~ .project-section .image-credits) .image-credits {
+    display: none;
+  }
+  /* Project pages share the homepage card corner radius. */
+  .portfolio-shell {
+    --radius-medium: 23px;
+  }
+  .portfolio-shell main .index .homepage-intro .titleindex {
+    font-size: clamp(24px, 6.6vw, 28px);
+    line-height: 1.35;
+  }
   .portfolio-shell .subtitlecv {
     font-size: 15px;
   }

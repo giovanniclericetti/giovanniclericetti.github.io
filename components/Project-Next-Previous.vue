@@ -119,8 +119,8 @@ export default {
 @media (max-width: 767.98px) {
   .project-next { padding: 0 !important; margin-block: 56px !important; }
   .next-project-title h4 { font-size: 22px; line-height: 1.25; margin: 6px 0 16px; }
-  .nextcard { width: 100%; padding: 10px; border-radius: 26px; }
-  .nextcard-media { aspect-ratio: 16 / 9; border-radius: 18px; }
+  .nextcard { width: 100%; padding: 11px; border-radius: 32px; }
+  .nextcard-media { aspect-ratio: 16 / 9; border-radius: 23px; }
   .nextcard-body { gap: 12px; padding: 14px 4px 4px; }
   .nextcard-arrow { width: 36px; height: 36px; }
   .nextcard-text { font-size: 15px; }

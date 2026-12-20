@@ -85,6 +85,9 @@ export default {
   .university-image { transition: none; }
   .university-link:hover .university-image { transform: none; }
 }
+@media (max-width: 767.98px) {
+  .university-cover { aspect-ratio: 1 / 1 !important; }
+}
 @media (min-width: 768px) and (max-width: 991.98px) {
   .university-card { padding: 8px; border-radius: 24px; }
   .university-cover { border-radius: 17px; }
