@@ -43,32 +43,8 @@
       </section>
       <section class="project-section" aria-labelledby="section-1">
         <div class="section-copy">
-          <h4 aria-level="2" id="section-1">{{ $t("Corporate & Partner Events", "acmilan3.sections.1.title") }}</h4>
+          <h4 aria-level="2" id="section-1">{{ $t("Matchday & Sport Production", "acmilan3.sections.1.title") }}</h4>
           <p>{{ $t(project.sections[1].description) }}</p>
-        </div>
-        <div class="gallery-row" style="--columns: 1fr 1fr">
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/SA1_8305_1iBhF4js_20260714110000 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/SA1_8305_1iBhF4js_20260714110000 3.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Summer of Bud event at Milanello&quot;)" style="--image-ratio: 1.5"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/SA2_0013_ZP3h6MqK_20260714105640 2.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/SA2_0013_ZP3h6MqK_20260714105640 2.png" class="gallery-image" role="img" :aria-label="$t(&quot;Summer of Bud branded installation&quot;)" style="--image-ratio: 1.5"></div>
-        </div>
-        <div class="gallery-row" style="--columns: 35fr 41fr 22fr">
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/image 634.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/image 634.png" class="gallery-image" role="img" :aria-label="$t(&quot;Game Changers corporate event materials&quot;)" style="--image-ratio: 1.05"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/VL_L8956_rFaGwTjP 1.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/VL_L8956_rFaGwTjP 1.png" class="gallery-image" role="img" :aria-label="$t(&quot;The Art of Collaboration event at Terrazza Martini&quot;)" style="--image-ratio: 1.2300000000000002"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/FS3_4829_F0QJd8l6.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/FS3_4829_F0QJd8l6.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Upgrade Your Business event screens&quot;)" style="--image-ratio: 0.66"></div>
-        </div>
-        <div class="gallery-row" style="--columns: 1fr 1fr">
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/FR3_3197_JEHvr5s2 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/FR3_3197_JEHvr5s2 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Partner event backdrop at Casa Milan&quot;)" style="--image-ratio: 1.5"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/MM4_2041_Wbw6dYom_20260522100547 2.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/MM4_2041_Wbw6dYom_20260522100547 2.png" class="gallery-image" role="img" :aria-label="$t(&quot;Partner dinner menu and table setting&quot;)" style="--image-ratio: 1.5"></div>
-        </div>
-        <div class="gallery-row" style="--columns: 40fr 60fr">
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/FS8_5480_Bf7DMWoV 2.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/FS8_5480_Bf7DMWoV 2.png" class="gallery-image" role="img" :aria-label="$t(&quot;AC Milan and MSC event backdrop&quot;)" style="--image-ratio: 1.35"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/MM4_2032_BA0C394l_20260522100607 2.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/MM4_2032_BA0C394l_20260522100607 2.png" class="gallery-image" role="img" :aria-label="$t(&quot;Partner dinner setup at Casa Milan&quot;)" style="--image-ratio: 2.025"></div>
-        </div>
-        <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
-      </section>
-      <section class="project-section" aria-labelledby="section-2">
-        <div class="section-copy">
-          <h4 aria-level="2" id="section-2">{{ $t("Matchday & Sport Production", "acmilan3.sections.2.title") }}</h4>
-          <p>{{ $t(project.sections[2].description) }}</p>
         </div>
         <div class="gallery-row" style="--columns: 1fr 1fr">
           <div v-responsive-background="{ src: '/images/acm-events-matchday/MM3_1888_6ASwckrp_20260829052529 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/MM3_1888_6ASwckrp_20260829052529 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Giant shirt tribute to Franco Baresi&quot;)" style="--image-ratio: 1.5"></div>

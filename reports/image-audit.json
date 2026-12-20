@@ -400,14 +400,6 @@
     "sha256": "7377fdcdbab9b4afb156a7aead2d279ec2acefc0fadf919dd7a0722b125c8b19"
   },
   {
-    "src": "/images/acm-events-matchday/branded-events-hero.jpg",
-    "bytes": 767514,
-    "width": 1920,
-    "height": 800,
-    "format": "jpeg",
-    "sha256": "979c3dc77c6a879b15265c50ca7b1778e843c416427908afdf869b6a06d367ef"
-  },
-  {
     "src": "/images/acm-partner-visibility/5cea1f75d1d9ee93.jpg",
     "bytes": 754853,
     "width": 1826,
@@ -472,12 +464,28 @@
     "sha256": "d01f5034ea2a15f205a3730452d3a33b59299e9974014336d22322573deddb27"
   },
   {
+    "src": "/images/acm-branded-events/summer-of-bud-installation.jpg",
+    "bytes": 578902,
+    "width": 1800,
+    "height": 1200,
+    "format": "jpeg",
+    "sha256": "682b6313c193d093f154dd391a7de5780bb8fb95b61f2e44767ba63807b84732"
+  },
+  {
     "src": "/images/covers/ACM2/acm2-card.png",
     "bytes": 573444,
     "width": 550,
     "height": 944,
     "format": "png",
     "sha256": "90d097c322fba29069c0e93d8b37a7b89fb28b2411edcdfc4c06a3af8c081a0d"
+  },
+  {
+    "src": "/images/acm-branded-events/christmas-letterboxes.jpg",
+    "bytes": 548181,
+    "width": 1800,
+    "height": 1453,
+    "format": "jpeg",
+    "sha256": "ad687cfab9b6f9bc2e1a8194bd516e9770a455fd5e2f5457ab4e301b66e7e5fc"
   },
   {
     "src": "/images/avi/avi13.jpg",
@@ -496,6 +504,14 @@
     "sha256": "f8950f9a8f777be64b2dad9808cb84c296af9a84aa04d08a7f7f626527078fb9"
   },
   {
+    "src": "/images/acm-branded-events/corporate-dinner-menu.jpg",
+    "bytes": 508019,
+    "width": 1800,
+    "height": 1290,
+    "format": "jpeg",
+    "sha256": "807bd5b0e976b900ceff3fb34f00ad68426fd6fb04f9a150b8ad2234d1ab627c"
+  },
+  {
     "src": "/images/covers/university/sourdata.png",
     "bytes": 495780,
     "width": 580,
@@ -504,12 +520,52 @@
     "sha256": "baca62e1d5f8a1058f6553807f3a2d6df69082ed1090c82423467a8f11fe1bb3"
   },
   {
+    "src": "/images/acm-branded-events/christmas-lounge.jpg",
+    "bytes": 495776,
+    "width": 1608,
+    "height": 2000,
+    "format": "jpeg",
+    "sha256": "235dab0eed5c19c6b8942d24325c60d0e617230ca7acf5f7860ab6b01bab93cf"
+  },
+  {
+    "src": "/images/acm-branded-events/summer-of-bud-milanello.jpg",
+    "bytes": 487698,
+    "width": 1800,
+    "height": 1447,
+    "format": "jpeg",
+    "sha256": "e5e6f242a8526295613c049272e2efc4dc697ed78a3d98378260f2083018f88a"
+  },
+  {
     "src": "/images/covers/university/referto.png",
     "bytes": 482626,
     "width": 580,
     "height": 746,
     "format": "png",
     "sha256": "860ea8c3bd97cc3aa9f27658f2fa13f199eae9d4280dbe666c72d0219f3118a5"
+  },
+  {
+    "src": "/images/acm-branded-events/christmas-stadium-screens.jpg",
+    "bytes": 457163,
+    "width": 1273,
+    "height": 2000,
+    "format": "jpeg",
+    "sha256": "60ff93ac2fa7ad768f38cdb11ceb33b36d936f0b614f62c2d65cc0a722bb955b"
+  },
+  {
+    "src": "/images/acm-branded-events/christmas-partner-ledwall.jpg",
+    "bytes": 455312,
+    "width": 1800,
+    "height": 1255,
+    "format": "jpeg",
+    "sha256": "8110de6f92c89dea93af1b836a9655f9c4b317ae8a9c102a65dc700a2a2da91c"
+  },
+  {
+    "src": "/images/acm-branded-events/christmas-entrance.jpg",
+    "bytes": 444500,
+    "width": 1800,
+    "height": 2000,
+    "format": "jpeg",
+    "sha256": "842d05fe699b22d02b7fd1bb15e72cabcaae807a53c115684f9353766e3d5c34"
   },
   {
     "src": "/images/acm-partner-visibility/9d3325330553433f.jpg",
@@ -528,12 +584,44 @@
     "sha256": "58dabf54463064a9b8ae6822921de2cf4a2017d0e02d56e7e6b488c1b8d8b411"
   },
   {
+    "src": "/images/acm-branded-events/cover.jpg",
+    "bytes": 429021,
+    "width": 1920,
+    "height": 803,
+    "format": "jpeg",
+    "sha256": "2dc0b9c8a044758caee03008936aced78a19066d5b14c42340038cb059e06a64"
+  },
+  {
     "src": "/images/covers/university/audiovisual.png",
     "bytes": 409928,
     "width": 580,
     "height": 512,
     "format": "png",
     "sha256": "f5d78d712cb284776d09825ddacf266c52ade38510327b6a0b0eb0695d14aff9"
+  },
+  {
+    "src": "/images/acm-branded-events/corporate-casa-milan-backdrop.jpg",
+    "bytes": 406787,
+    "width": 1800,
+    "height": 1199,
+    "format": "jpeg",
+    "sha256": "64026d2ad4cfde8209a69b38ce52d6d2f9008108faa3593f26e89ff7e8ad0111"
+  },
+  {
+    "src": "/images/acm-branded-events/christmas-stadium-exterior.jpg",
+    "bytes": 403907,
+    "width": 1800,
+    "height": 872,
+    "format": "jpeg",
+    "sha256": "2800e765e64e05431a957177c824dfc85e4e28e0cffeb55b3b363a4d0d6359fa"
+  },
+  {
+    "src": "/images/acm-branded-events/corporate-terrazza-martini.jpg",
+    "bytes": 400548,
+    "width": 1610,
+    "height": 1277,
+    "format": "jpeg",
+    "sha256": "a5b0f3d5643c3a53ad2f24fc6b188b2137a27fb18b89af84791d6fa8a70e1ec6"
   },
   {
     "src": "/images/covers/university/preview.png",
@@ -550,6 +638,14 @@
     "height": 1326,
     "format": "jpeg",
     "sha256": "d93f78cc650d15ee52904cb8aa1d89e9d0aba29f0004ccf0f7e67f6abfea1935"
+  },
+  {
+    "src": "/images/acm-branded-events/summer-of-bud-san-siro-lounge.jpg",
+    "bytes": 387569,
+    "width": 1800,
+    "height": 1460,
+    "format": "jpeg",
+    "sha256": "a8d3d1e3a8aab6186ee82c7dd6ed7bad37eb09a63034b2f0155c2ae3d881ce91"
   },
   {
     "src": "/images/sourdata/sourdata_6.png",
@@ -590,6 +686,22 @@
     "height": 1934,
     "format": "png",
     "sha256": "17b4730a2dd984b0f7f439dd61a3ee2f4925034e5d6b99e48709d6049b45e8d3"
+  },
+  {
+    "src": "/images/acm-branded-events/christmas-menu.jpg",
+    "bytes": 358570,
+    "width": 1731,
+    "height": 2000,
+    "format": "jpeg",
+    "sha256": "b5f954bb4825701863576e72e4ba8be95bb6001790ae7fd4622fc89675ce6ea8"
+  },
+  {
+    "src": "/images/acm-branded-events/christmas-table.jpg",
+    "bytes": 351316,
+    "width": 1800,
+    "height": 1200,
+    "format": "jpeg",
+    "sha256": "79a2677bbdd4ac5bd6a2b49d627a960ef12f49370cd003e2fe19632a6e137f91"
   },
   {
     "src": "/images/covers/milan/hall-of-fame.jpg",
@@ -638,6 +750,14 @@
     "height": 1108,
     "format": "jpeg",
     "sha256": "280570f3573c9a1b07fb8c5e8a78ddbc3954eba00cdb9b91fad8158e3e11dfba"
+  },
+  {
+    "src": "/images/acm-branded-events/christmas-welcome-portal.jpg",
+    "bytes": 327574,
+    "width": 1800,
+    "height": 1379,
+    "format": "jpeg",
+    "sha256": "781c86e97bbfcf99b00ff6d2f60584e9ae49ff4981a369c16ae3b71a8fdbaa3a"
   },
   {
     "src": "/images/covers/next/avi-next.svg",
@@ -744,6 +864,14 @@
     "sha256": "119564103ca4f65fefc32a5652ee38aedc4c6d3b980d9011449b658f6b77a4d8"
   },
   {
+    "src": "/images/acm-branded-events/corporate-upgrade-your-business.jpg",
+    "bytes": 284587,
+    "width": 920,
+    "height": 1428,
+    "format": "jpeg",
+    "sha256": "1b45c7bc66dbc69803693180f6e2bebc6c206c8ed9c477df2e553437e66622f6"
+  },
+  {
     "src": "/images/sourdata/sourdata_10.png",
     "bytes": 282381,
     "width": 1090,
@@ -824,6 +952,14 @@
     "sha256": "1a921d31b607835c9129ccc4fe3b4ac23b55554c5628e31790d099aa691e3d7f"
   },
   {
+    "src": "/images/acm-branded-events/corporate-msc-backdrop.jpg",
+    "bytes": 261567,
+    "width": 1731,
+    "height": 1426,
+    "format": "jpeg",
+    "sha256": "037618990f6b26c6788f251a1d7ed3787179cbad9cc57d83df27afd52f0af428"
+  },
+  {
     "src": "/images/disruptive/disruptive8.jpg",
     "bytes": 260379,
     "width": 2406,
@@ -846,6 +982,14 @@
     "height": 68,
     "format": "svg",
     "sha256": "1a17e7e81a9860c09c311be0e0075dfe3513a1082a37da38ebb2d091198639bb"
+  },
+  {
+    "src": "/images/acm-branded-events/corporate-casa-milan-dinner.jpg",
+    "bytes": 250819,
+    "width": 1358,
+    "height": 1100,
+    "format": "jpeg",
+    "sha256": "550de97cd6cb1829dfed186e2125c5898408e208a57affe1c4c7c4574f134b59"
   },
   {
     "src": "/images/covers/ACM2/acm2_sm.png",
@@ -926,6 +1070,14 @@
     "height": 1397,
     "format": "jpeg",
     "sha256": "c5b325b2a8538804d86e1c37ebfc332ec83f94fb04409513f872517dd6a2ff8a"
+  },
+  {
+    "src": "/images/acm-branded-events/summer-of-bud-san-siro-backdrop.jpg",
+    "bytes": 228225,
+    "width": 1800,
+    "height": 1121,
+    "format": "jpeg",
+    "sha256": "e3ccee83eb3c704046160ef61b46d08398e2588d8b1f5b7d569226e0e7ac46fa"
   },
   {
     "src": "/images/covers/hero/carachioggia.jpg",
@@ -1088,6 +1240,14 @@
     "sha256": "a8dda6e7b79d59d0d740cd8d2294092abdcf7a3ccf764a569ea111bb37765caa"
   },
   {
+    "src": "/images/acm-branded-events/corporate-table-number.jpg",
+    "bytes": 166796,
+    "width": 1330,
+    "height": 2000,
+    "format": "jpeg",
+    "sha256": "6457b5d43df8fb2b33d3eceefbd7da02923aeecd0f4585ba374a6cd237359f7c"
+  },
+  {
     "src": "/images/covers/cards/avi-card.jpg",
     "bytes": 165853,
     "width": 550,
@@ -1128,12 +1288,28 @@
     "sha256": "54e1fbc041d9b452571a8b87043184b94112946f6d37c8995c5bce749676755f"
   },
   {
+    "src": "/images/acm-branded-events/corporate-game-changers.jpg",
+    "bytes": 157411,
+    "width": 1445,
+    "height": 1380,
+    "format": "jpeg",
+    "sha256": "1fea0dfc2010ecedf6adfd986135775f7f137b89804faabebc48badcb838bf30"
+  },
+  {
     "src": "/images/avi/avi16.jpg",
     "bytes": 155279,
     "width": 2114,
     "height": 1698,
     "format": "jpeg",
     "sha256": "9ddd5fa766dc126b6ef564ebc592375b5d3cbc761252647900be5804cb2694a8"
+  },
+  {
+    "src": "/images/acm-branded-events/christmas-parking-ledwall.jpg",
+    "bytes": 149697,
+    "width": 1800,
+    "height": 890,
+    "format": "jpeg",
+    "sha256": "df55b89e2088c67e43a3f33a0f1bf6fcdd4f7d8371e5c59457985157bcba4ceb"
   },
   {
     "src": "/images/covers/ACM2/preview_acm2.png",

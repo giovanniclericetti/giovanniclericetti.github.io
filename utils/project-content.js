@@ -34,24 +34,22 @@ export default {
   },
   "acm-branded-events": {
     "projectType": "Work Project",
-    "title": "ACM Branded Events",
-    "bio": "Visual materials and branded setups for corporate events and partner initiatives.",
-    "overview": "AC Milan hosts corporate events, partner initiatives and private occasions in venues that differ widely in scale and character. My work involves designing the visual materials and branded setups for these events, adapting each application to its setting and to the identities involved. It covers backdrops, screen graphics and printed materials, from the first mockups to final artwork, production coordination and on-site setup.",
+    "title": "Branded Event",
+    "bio": "Designing and adapting event identities for AC Milan and its partners across different venues.",
     "pill1": "Branding",
     "pill2": "Activations",
-    "pill3": "Event Design",
     "sections": [
       {
-        "title": "Partner Experiences",
-        "description": "Visual materials and branded settings created around a partner's identity and the venue hosting the event. For Summer of Bud, the spaces at Milanello were transformed with branded installations, alongside training sessions and player meet-and-greets. The same approach extends to co-branded objects and displays, bringing the partner and the Club together in a consistent visual language."
+        "title": "Christmas Party 2026",
+        "description": "For Christmas 2026, the project covered four parties over three days: Partners, press, youth academy and staff. All of them took place at San Siro, so a single master identity was created and adapted to each event.\n\nThe work ranges from the stadium’s digital screens to the setup, from the menu to the letterboxes. It also includes a partner video and a LED wall showing photos of moments shared between AC Milan and its partners."
       },
       {
-        "title": "Business Events",
-        "description": "Visual communication for corporate and business events hosted in venues such as Terrazza Martini, Casa Milan and San Siro's hospitality areas. Each event has its own graphic direction, applied across backdrops, screens and printed materials, so that guests find the same identity from the entrance to the stage."
+        "title": "The Summer of Bud",
+        "description": "In summer 2026, AC Milan’s events were brought together under the “Summer of Bud” brand. The project includes a simple identity and a system of flexible applications designed to fit every occasion. Examples include the Partner Day at Milanello and the San Siro concert season, including Bruno Mars."
       },
       {
-        "title": "Dinners & Hospitality",
-        "description": "Design of the details that shape more intimate occasions, from partner dinners at Casa Milan to hospitality spaces at San Siro. The work includes menus, backdrops and screen graphics, from final artwork preparation to production coordination and on-site setup."
+        "title": "Corporate Event",
+        "description": "Design of visual materials and branded setups for corporate events and partner initiatives, with each application adapted to its setting and brand identity. Examples include business events at Terrazza Martini, Casa Milan and San Siro’s hospitality areas.\n\nThe work covers backdrops, screen graphics and physical branding materials, and follows the whole process from final artwork to production coordination and on-site setup."
       }
     ]
   },
@@ -67,10 +65,6 @@ export default {
       {
         "title": "Brand Activations",
         "description": "Development of concepts, visual assets and branded installations for commercial activations and fan initiatives. Projects include promotional sets, such as the Emirates production featuring Kaká, as well as matchday fan villages, Christmas activities and new kit launches. The work covers mockups, branded desks, arches, player cutouts, interactive games and big-screen content. Each element is designed around the brands involved, the intended experience and the practical requirements of production and installation."
-      },
-      {
-        "title": "Corporate & Partner Events",
-        "description": "Design of visual materials and branded setups for corporate events and partner initiatives, adapting each application to its setting and brand identity. Examples include the transformation of Milanello for Summer of Bud, with training sessions and player meet-and-greets, and business events at Terrazza Martini, Casa Milan and San Siro's hospitality areas. The work includes backdrops, screen graphics and physical branding materials, from final artwork preparation to production coordination and on-site setup."
       },
       {
         "title": "Matchday & Sport Production",

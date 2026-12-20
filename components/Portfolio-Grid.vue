@@ -65,7 +65,7 @@ export default {
           pill1: projectContent.acmilan3.pill1, pill2: projectContent.acmilan3.pill2, pill3: projectContent.acmilan3.pill3,
           thumbnail: '/images/covers/milan/stadium-matchday.jpg',
           coverRatio: '631 / 437',
-          to: 'acmilan3#section-2',
+          to: 'acmilan3#section-1',
         },
         'commercial-presentation': {
           projectname: 'Commercial Presentation',
@@ -81,12 +81,12 @@ export default {
           pill1: 'Branding', pill2: 'Activations',
           thumbnail: '/images/covers/milan/hall-of-fame.jpg',
           coverRatio: '631 / 579',
-          to: 'acmilan3#section-2',
+          to: 'acmilan3#section-1',
         },
         'branded-events': {
           projectname: 'Branded Events',
           bio: projectContent['acm-branded-events'].bio,
-          pill1: projectContent['acm-branded-events'].pill1, pill2: projectContent['acm-branded-events'].pill2, pill3: projectContent['acm-branded-events'].pill3,
+          pill1: projectContent['acm-branded-events'].pill1, pill2: projectContent['acm-branded-events'].pill2,
           thumbnail: '/images/covers/milan/branded-events.jpg',
           coverRatio: '631 / 448',
           to: 'acm-branded-events',
