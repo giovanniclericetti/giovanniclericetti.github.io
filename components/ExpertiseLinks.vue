@@ -120,7 +120,7 @@ export default {
 
 <style scoped>
 .expertise-links {
-  --ink: #3a383d;
+  --ink: #29272b;
   --spring: cubic-bezier(.27, 1.52, .48, 1);
   display: grid;
   grid-template-columns: repeat(3, minmax(max-content, 1fr));
