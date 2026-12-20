@@ -131,7 +131,6 @@ export default {
   overflow: hidden;
 }
 .partner-visibility {
-  --page-background: #fff;
   background: var(--page-background);
 }
 .partner-visibility ::v-deep .subtitle {

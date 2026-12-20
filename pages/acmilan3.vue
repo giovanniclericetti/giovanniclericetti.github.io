@@ -143,7 +143,6 @@ export default {
   overflow: hidden;
 }
 .events-matchday {
-  --page-background: #fff;
   background: var(--page-background);
 }
 .events-matchday ::v-deep .subtitle {
