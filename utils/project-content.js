@@ -5,8 +5,9 @@ export default {
     "title": "ACM Commercial Decks",
     "bio": "Presentation design, commercial storytelling and visual mockups supporting AC Milan's partnerships.",
     "overview": "Design and development of sponsorship presentations, commercial proposals and supporting visual materials for AC Milan's partnership activities. Working with the Commercial, Marketing and Strategy teams, I help structure complex information and partnership opportunities into clear, engaging presentations that reflect the Club's visual identity. The work also includes mockups and visual simulations showing how potential partnerships could take shape across physical spaces and communication channels. Each presentation is tailored to its audience and commercial objectives, with particular attention to narrative structure, information hierarchy and graphic consistency. Only a limited selection of this work can be shown due to confidentiality requirements.",
-    "pill1": "Presentation",
-    "pill2": "Mockup"
+    "pill1": "NDA",
+    "pill2": "Presentation",
+    "pill3": "Mockup"
   },
   "acm-partner-visibility": {
     "projectType": "Work Project",
