@@ -8,9 +8,9 @@
 
   <div class="homepage-intro">
 
-    <h1 v-if="$locale.state.language === 'en'" class="titleindex">
-      <span>Hey! I'm Giovanni, a <strong class="name gradient">Visual Designer</strong></span><br>
-      <span>working in the Sports Industry, focusing on Brand<br>Communication and Commercial Partnerships.</span>
+    <h1 v-if="$locale.state.language === 'en'" class="titleindex english-intro">
+      <span><span class="intro-row">Hey! I'm Giovanni,</span> <span class="intro-row">a <strong class="name gradient">Visual Designer</strong></span></span><br class="d-none d-md-inline">
+      <span><span class="intro-row">working in the Sports</span> <span class="intro-row">Industry, focusing on</span> <span class="intro-row">Brand<br class="d-none d-md-inline"> Communication</span> <span class="intro-row">and Commercial</span> <span class="intro-row">Partnerships.</span></span>
     </h1>
     <h1 v-else class="titleindex italian-intro">
       <span class="d-lg-none">Ciao! Sono Giovanni, <span class="name gradient">Visual</span><br><span class="intro-link-word"><span class="name gradient">Designer</span> nel Mondo dello Sport.</span></span>
@@ -172,6 +172,17 @@ a:hover {
 }
 
 
+
+/* Phones: always the same seven lines; the type scales to the width so no line wraps. */
+@media (max-width: 767.98px) {
+  .index .homepage-intro { container-type: inline-size; }
+  .portfolio-shell main .index .homepage-intro .titleindex.english-intro {
+    width: 100%;
+    font-size: min(calc(100cqi / 11.1), 36px);
+    line-height: 1.35;
+  }
+  .index .english-intro .intro-row { display: block; white-space: nowrap; }
+}
 
 @media (max-width: 359.98px) {
   .index .italian-intro > span > .intro-link-word { white-space: normal; }
