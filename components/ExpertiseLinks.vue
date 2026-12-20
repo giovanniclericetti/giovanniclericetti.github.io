@@ -65,7 +65,7 @@
       <g transform="translate(84 0)" stroke-width="2.7">
         <path fill="#ff6171" d="M54 31Q60 39 66 31L76 35L83 46L74 51L72 47V65H48V47L46 51L37 46L44 35Z"/>
         <path class="line" d="M54 33Q60 44 66 33"/>
-        <path stroke-width="2.03" d="M51 46H69V54H51Z"/>
+        <path fill="#ffd23f" stroke-width="2.03" d="M51 46H69V54H51Z"/>
       </g>
     </g>
   </g>
