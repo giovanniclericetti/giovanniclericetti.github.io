@@ -184,6 +184,11 @@ p2 {
   --color-success: #3f6109;
 }
 
+.acm-clivet {
+  --color-primary: #348cb4;
+  --color-success: #348cb4;
+}
+
 .branded-event {
   --color-primary: #90223a;
   --color-success: #90223a;

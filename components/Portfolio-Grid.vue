@@ -52,12 +52,12 @@ export default {
           to: 'acm-partner-visibility',
         },
         'clivet': {
-          projectname: 'Clivet Case Study',
-          bio: 'Co-branded communication materials for partner initiatives.',
-          pill1: 'Partnership Marketing', pill2: 'Case Study', pillContext: 'clivet',
+          projectname: 'Clivet Fan Contest',
+          bio: projectContent['acm-clivet'].bio,
+          pill1: projectContent['acm-clivet'].pill1, pill2: projectContent['acm-clivet'].pill2,
           thumbnail: '/images/covers/milan/clivet.png',
           coverRatio: '580 / 368',
-          to: 'acm-partner-visibility#section-2',
+          to: 'acm-clivet',
         },
         'stadium-matchday': {
           projectname: 'Stadium Experience',

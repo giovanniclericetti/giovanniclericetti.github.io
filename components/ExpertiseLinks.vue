@@ -15,7 +15,7 @@
 </g></g></g></svg>
       <span class="gradient">Visual &amp; Branding</span>
     </a>
-    <NuxtLink to="/acm-partner-visibility#section-2" class="pi">
+    <NuxtLink to="/acm-clivet" class="pi">
 <svg viewBox="0 0 120 120" aria-hidden="true"><g filter="url(#pi-sticker)"><g class="art"><g transform="rotate(4 60 60)">
 <g class="star"><path class="k ac" d="M60 30 L64.5 40 L75 41 L67 48 L69.5 58 L60 52.5 L50.5 58 L53 48 L45 41 L55.5 40 Z"/></g>
 <rect class="k f1" x="24" y="56" width="72" height="44" rx="5"/>

@@ -14,7 +14,7 @@
       </div>
       <section class="project-section" aria-labelledby="section-0">
         <div class="section-copy">
-          <h4 aria-level="2" id="section-0">{{ $t("The start: cards and poll", "acm-hall-of-fame.sections.0.title") }}</h4>
+          <h4 aria-level="2" id="section-0">{{ $t("The Start: Cards and Contest", "acm-hall-of-fame.sections.0.title") }}</h4>
           <p><RichText :text="project.sections[0].description" /></p>
         </div>
         <div class="gallery-row" style="--columns: 1.262fr 1.422fr">
@@ -24,7 +24,7 @@
       </section>
       <section class="project-section" aria-labelledby="section-1">
         <div class="section-copy">
-          <h4 aria-level="2" id="section-1">{{ $t("The development: stadium materials", "acm-hall-of-fame.sections.1.title") }}</h4>
+          <h4 aria-level="2" id="section-1">{{ $t("The Development: Stadium Materials", "acm-hall-of-fame.sections.1.title") }}</h4>
           <p><RichText :text="project.sections[1].description" /></p>
         </div>
         <div class="gallery-row" style="--columns: 1.75fr 1.23fr">
@@ -39,7 +39,7 @@
       </section>
       <section class="project-section" aria-labelledby="section-2">
         <div class="section-copy">
-          <h4 aria-level="2" id="section-2">{{ $t("The grand finale: the celebration", "acm-hall-of-fame.sections.2.title") }}</h4>
+          <h4 aria-level="2" id="section-2">{{ $t("The Grand Finale: The Celebration", "acm-hall-of-fame.sections.2.title") }}</h4>
           <p><RichText :text="project.sections[2].description" /></p>
         </div>
         <div class="video-frame">

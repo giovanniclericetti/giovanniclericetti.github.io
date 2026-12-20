@@ -85,16 +85,34 @@ export default {
     "pill2": "Case Study",
     "sections": [
       {
-        "title": "The start: cards and poll",
+        "title": "The Start: Cards and Contest",
         "description": "The **Hall of Fame** is a contest by partner **Emirates** that, over four years, selects one player per role to enter **Rossoneri history**. The graphics are designed **in continuity with previous editions** to celebrate AC Milan’s legends. It all starts with the **cards** and the graphics for the **website** and **social media**, where the inductee is chosen among all the candidates."
       },
       {
-        "title": "The development: stadium materials",
+        "title": "The Development: Stadium Materials",
         "description": "At the stadium, materials are branded for every phase: the **contest**, inviting fans to vote, the **predictor** on the winner and the **award ceremony**. Here too, the identity is adapted across the **big screen**, **indoor LEDs**, **tunnel**, outdoor areas and **pitchside LED boards**."
       },
       {
-        "title": "The grand finale: the celebration",
+        "title": "The Grand Finale: The Celebration",
         "description": "The final step is the **award ceremony**, featuring **projected graphics** in a **laser show**. The work also includes preparing the **production** and the **ceremony set**, made up of a **pedestal**, an **arch** and a **carpet**."
+      }
+    ]
+  },
+  "acm-clivet": {
+    "projectType": "Work Project",
+    "title": "Clivet Fan Contest",
+    "bio": "Design of the Clivet match sponsorship for the last game before Christmas, with a prize contest built around postcards and communication.",
+    "intro": "Design of the **Clivet match sponsorship** for the last game before Christmas, with a **prize contest** built around **postcards** and communication.",
+    "pill1": "Partnership Marketing",
+    "pill2": "Case Study",
+    "sections": [
+      {
+        "title": "The Postcards and the Contest",
+        "description": "Working with the sponsor, a set of **postcards** was designed: the front featured **AC Milan’s Christmas campaign**, the back the partner’s information and the **contest** to win **prizes as Christmas gifts**. On matchday, the postcards were placed on **every seat in the stadium** and handed out in **AC Milan stores**, directing fans to the **sign-up page** to enter the contest."
+      },
+      {
+        "title": "Cross-Media Communication",
+        "description": "The contest’s communication was then rolled out across **every output**, as with all fan contests run at the stadium. The result was a **coordinated campaign** across **stadium screens**, **hospitality lounges**, **DEMs**, the **big screen** and **digital social campaigns**."
       }
     ]
   },

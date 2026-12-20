@@ -808,6 +808,14 @@
     "sha256": "8113d22273db0fac4df836bad3e617b894084cfeebef6bf4af7b88f01f7e978d"
   },
   {
+    "src": "/images/acm-clivet/led-cube-match-sponsor.jpg",
+    "bytes": 332593,
+    "width": 1800,
+    "height": 1309,
+    "format": "jpeg",
+    "sha256": "deeec4faeb3d3cc0fda15f9b4ef5c79ca5657d318b44fa7031d950544abf8a13"
+  },
+  {
     "src": "/images/previewpretest/pretest12.jpg",
     "bytes": 327699,
     "width": 2240,
@@ -1184,6 +1192,14 @@
     "sha256": "c52981e30ec83e167467d88b613f001fefdd2a25dccddacb79b686cdec3a7e12"
   },
   {
+    "src": "/images/acm-clivet/social-posts.jpg",
+    "bytes": 217085,
+    "width": 1264,
+    "height": 1131,
+    "format": "jpeg",
+    "sha256": "8607f6a1b8228a2ff8591433306ab0e7e7e31ff78d382662db2d4603bda8edb8"
+  },
+  {
     "src": "/images/covers/ACM2/acm2-next.png",
     "bytes": 209441,
     "width": 650,
@@ -1240,12 +1256,28 @@
     "sha256": "eaa6fff2e19d31cb7b87eeefd9d32696c72aefb463876f465f811e78e38146c9"
   },
   {
+    "src": "/images/acm-clivet/pitchside-led.jpg",
+    "bytes": 191937,
+    "width": 1800,
+    "height": 1104,
+    "format": "jpeg",
+    "sha256": "4b73fddff965029bf1255b163bb3d1985c99bbd007ca0656f7dd6e0453f8c999"
+  },
+  {
     "src": "/images/covers/university/bottleneck.png",
     "bytes": 191002,
     "width": 580,
     "height": 523,
     "format": "png",
     "sha256": "462de0eb1733eb211c2fc9d1ce0efea88529f1d7014d219042202460367a949b"
+  },
+  {
+    "src": "/images/acm-clivet/postcard-hand.jpg",
+    "bytes": 190712,
+    "width": 1800,
+    "height": 1200,
+    "format": "jpeg",
+    "sha256": "789695c4778d487467fd363a7626b053a3d171056b5932def065f234b1d3df7e"
   },
   {
     "src": "/images/covers/cards/milan-card.jpg",
@@ -1270,6 +1302,14 @@
     "height": 944,
     "format": "jpeg",
     "sha256": "0499ee50ba110ffd7b8b48e17ce47c95684e4886eb8a2f163b547a5fef44dc62"
+  },
+  {
+    "src": "/images/acm-clivet/cover.jpg",
+    "bytes": 179939,
+    "width": 1996,
+    "height": 798,
+    "format": "jpeg",
+    "sha256": "a0b5d6434103b89d227334130f1c39c9b3c7f67bf6b08796774acd3be3c2ee7f"
   },
   {
     "src": "/images/carachioggia/carachioggia12.jpg",
@@ -1360,6 +1400,14 @@
     "sha256": "48e9ed36ad92fc2debb2df94f455867d7f7c62730f151958a38f9266eb3f563b"
   },
   {
+    "src": "/images/acm-clivet/postcards-seats.jpg",
+    "bytes": 159907,
+    "width": 1800,
+    "height": 1200,
+    "format": "jpeg",
+    "sha256": "0ae2ea862ac3e0a8b79a80d175c9ae1fbbd5d2108a27f2dbbb18b2f24ffb1261"
+  },
+  {
     "src": "/images/disruptive/disruptive10.jpg",
     "bytes": 158171,
     "width": 1420,
@@ -1392,12 +1440,36 @@
     "sha256": "9ddd5fa766dc126b6ef564ebc592375b5d3cbc761252647900be5804cb2694a8"
   },
   {
+    "src": "/images/acm-clivet/led-cube-contest.jpg",
+    "bytes": 153415,
+    "width": 1800,
+    "height": 1040,
+    "format": "jpeg",
+    "sha256": "0e4433743f4a435a342a200f7a0a0a7696b3454bf4819bc68d433966033210ce"
+  },
+  {
+    "src": "/images/acm-clivet/big-screen-campaign.jpg",
+    "bytes": 150505,
+    "width": 1800,
+    "height": 1139,
+    "format": "jpeg",
+    "sha256": "ee6d119419b6e4871b8ed556af6456bcd309e7f3486cebecbfe3c21a0a784bd2"
+  },
+  {
     "src": "/images/acm-branded-events/christmas-parking-ledwall.jpg",
     "bytes": 149697,
     "width": 1800,
     "height": 890,
     "format": "jpeg",
     "sha256": "df55b89e2088c67e43a3f33a0f1bf6fcdd4f7d8371e5c59457985157bcba4ceb"
+  },
+  {
+    "src": "/images/acm-clivet/video-tower-qr.jpg",
+    "bytes": 148168,
+    "width": 1800,
+    "height": 957,
+    "format": "jpeg",
+    "sha256": "1e0ccba8b9d96d2cb98a2e264063c308682efba099ec6553f6bd9b49c0b11506"
   },
   {
     "src": "/images/covers/ACM2/preview_acm2.png",
@@ -1846,6 +1918,14 @@
     "height": 450,
     "format": "svg",
     "sha256": "66a1fb1fd59fbd3c2fdfcac84f9244217d9e6b292a4ed2f246fdd81f2a98a0bb"
+  },
+  {
+    "src": "/images/covers/next/hof-ceremony-next.jpg",
+    "bytes": 49483,
+    "width": 1300,
+    "height": 400,
+    "format": "jpeg",
+    "sha256": "e64ff9df116e81c018014bcc23a1cdfcc10bf2fc4176fafdab17facca9ccb85b"
   },
   {
     "src": "/images/previewpretest/preview4.jpg",
