@@ -656,6 +656,14 @@
     "sha256": "68750238a42b43c183900d82fdcc6574a378ca7ce628427f7c1ee81b8eae68c0"
   },
   {
+    "src": "/images/acm-events-matchday/hall-of-fame-ceremony.jpg",
+    "bytes": 371264,
+    "width": 1720,
+    "height": 917,
+    "format": "jpeg",
+    "sha256": "e862ca436990e57d5ca7ca9ecb4a5593ae6d2bef94c2fdda9af01d3e198c053a"
+  },
+  {
     "src": "/images/covers/milan/stadium-matchday.jpg",
     "bytes": 370835,
     "width": 1600,
@@ -990,6 +998,14 @@
     "height": 1100,
     "format": "jpeg",
     "sha256": "550de97cd6cb1829dfed186e2125c5898408e208a57affe1c4c7c4574f134b59"
+  },
+  {
+    "src": "/images/acm-events-matchday/kaka-newspaper.jpg",
+    "bytes": 247110,
+    "width": 1034,
+    "height": 1564,
+    "format": "jpeg",
+    "sha256": "f8878a4394272be250b4fed136c800eee5bc9a7910efb4425e4d8d7b060a9903"
   },
   {
     "src": "/images/covers/ACM2/acm2_sm.png",

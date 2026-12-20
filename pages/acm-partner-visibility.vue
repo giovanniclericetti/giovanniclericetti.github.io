@@ -79,7 +79,7 @@
         thumbnail="/images/acm-partner-visibility/acm3.png"
         class="column card-large biowhite acmilan3"
         to="/acmilan3"
-        nextproject="ACM Events &amp; Matchday"
+        nextproject="Stadium &amp; Matchday"
       :pill1="projectContent.acmilan3.pill1" :pill2="projectContent.acmilan3.pill2" :pill3="projectContent.acmilan3.pill3" :bionext="projectContent.acmilan3.bio" />
     </div>
     <PortfolioFooter />

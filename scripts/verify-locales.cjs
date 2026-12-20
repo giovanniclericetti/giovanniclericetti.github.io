@@ -21,9 +21,9 @@ async function main() {
   assert.equal(translate('AC Milan', 'it'), 'AC Milan')
   assert.equal(translate('project', 'it'), '.')
   assert.equal(translate('Branding', 'it', 'previewpretest.pill1'), 'Branding')
-  assert.equal(translate('Branding', 'it', 'acmilan3.pill1'), 'Branding')
+  assert.equal(translate('Branding', 'it', 'referto.pill3'), 'Branding')
   assert.equal(translate('Presentation', 'it', 'audiovisualidentity.sections.2.title'), 'Presentazione')
-  assert.equal(translate('Branding', 'en', 'acmilan3.pill1'), 'Branding')
+  assert.equal(translate('Branding', 'en', 'referto.pill3'), 'Branding')
 
   const source = compiler.parseComponent(read('components/ProjectCopy.vue')).script.content
   const copyOptions = vm.runInNewContext(`(${source.replace('export default', '')})`)

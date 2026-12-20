@@ -172,17 +172,21 @@ p2 {
 
 }
 
-.acmilan {
-  --color-primary: #e0071b;
-  --color-success: #e0071b;
-}
-
+/* AC Milan pages share the colour of their home card title. */
+.acmilan,
 .acmilan2 {
-  --color-primary: #e0071b;
+  --color-primary: #d92121;
+  --color-success: #d92121;
 }
 
 .acmilan3 {
-  --color-primary: #e0071b;
+  --color-primary: #3f6109;
+  --color-success: #3f6109;
+}
+
+.branded-event {
+  --color-primary: #90223a;
+  --color-success: #90223a;
 }
 
 

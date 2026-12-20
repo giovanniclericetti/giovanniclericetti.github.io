@@ -1,11 +1,11 @@
 <template>
-  <div class="acmilan branded-events-page">
+  <div class="acmilan branded-event branded-events-page">
     <div class="container pt-4">
       <ProjectHeader />
       <ProjectIntro
         title="Branded Event"
         :subtitle="project.intro" :project-type="project.projectType"
-      :pill1="project.pill1" :pill2="project.pill2" />
+      :pill1="project.pill1" :pill2="project.pill2" :pill3="project.pill3" />
       <div class="pt-md-3 d-none d-md-block">
         <div v-responsive-background="'/images/acm-branded-events/cover.jpg'" data-image-src="/images/acm-branded-events/cover.jpg" class="cover-parallax" :aria-label="$t(&quot;Summer of Bud branded installation&quot;)" data-parallax-image v-parallax role="img"></div>
       </div>
@@ -77,7 +77,7 @@
         thumbnail="/images/covers/next/ev-next.jpg"
         class="column card-large biowhite acmilan3"
         to="/acmilan3"
-        nextproject="ACM Events &amp; Matchday"
+        nextproject="Stadium &amp; Matchday"
       :pill1="projectContent.acmilan3.pill1" :pill2="projectContent.acmilan3.pill2" :pill3="projectContent.acmilan3.pill3" :bionext="projectContent.acmilan3.bio" />
     </div>
     <PortfolioFooter />

@@ -10,6 +10,8 @@ export default function ({ app }) {
     if (slug === 'index' || slug === 'about') return gradient
     const probe = document.createElement('div')
     probe.className = slug.startsWith('acm') ? 'acmilan' : slug
+    if (slug === 'acmilan3') probe.className = 'acmilan3'
+    if (slug === 'acm-branded-events') probe.className = 'branded-event'
     if (slug === 'audiovisualidentity') probe.className = 'avi'
     probe.hidden = true
     document.body.appendChild(probe)

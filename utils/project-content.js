@@ -14,9 +14,9 @@ export default {
     "title": "ACM Partner Visibility",
     "bio": "Partner visibility for AC Milan across venues, media environments and co-branded communications.",
     "overview": "AC Milan's commercial partnerships appear in many settings, from training facilities and stadium spaces to media environments, digital channels and communication materials. My work involves designing and adapting partner branding applications so that visibility reflects each agreement while remaining consistent with the Club's identity. Alongside the individual assets, the work involves updating layouts, applying brand guidelines, preparing production files and checking the quality of final materials. The aim is to maintain visual continuity across very different formats while responding to the specific requirements of each partnership and environment.",
-    "pill1": "Branding",
-    "pill2": "Partnerships",
-    "pill3": "Venue Branding",
+    "pill1": "Venue Branding",
+    "pill2": "Media Visibility",
+    "pill3": "Co-branding",
     "sections": [
       {
         "title": "Venue Branding",
@@ -37,8 +37,8 @@ export default {
     "title": "Branded Event",
     "bio": "Designing and adapting event identities for AC Milan and its partners across different venues.",
     "intro": "Designing and adapting **event identities** for AC Milan and its partners across different **venues**.",
-    "pill1": "Branding",
-    "pill2": "Activations",
+    "pill1": "Event Identity",
+    "pill2": "Branded Setups",
     "sections": [
       {
         "title": "Christmas Party 2026",
@@ -52,26 +52,31 @@ export default {
         "title": "Corporate Event",
         "description": "Design of **visual materials** and **branded setups** for corporate events and partner initiatives, with each application adapted to its setting and brand identity. Examples include business events at **Terrazza Martini**, **Casa Milan** and **San Siro’s hospitality areas**. The work covers backdrops, screen graphics and physical branding materials, and follows the whole process from **final artwork** to **production coordination** and **on-site setup**."
       }
-    ]
+    ],
+    "pill3": "Screen Graphics"
   },
   "acmilan3": {
     "projectType": "Work Project",
-    "title": "ACM Events & Matchday",
-    "bio": "Brand experiences, event design and live visual production for AC Milan.",
-    "overview": "Design of visual communication for AC Milan events, commercial partner activations and matchday initiatives. Projects range from branded installations and corporate events to on-pitch ceremonies and stadium screen content, combining graphic design, production preparation and on-site execution. Each project must respond to its communication goals while adapting to the audience, venue and technical requirements. Alongside design work, my role includes live visual operations during matches at San Siro, coordinating content across the stadium's main screens, LED boards and video towers.",
-    "pill1": "Branding",
-    "pill2": "Activations",
-    "pill3": "Live Production",
+    "title": "Stadium & Matchday",
+    "bio": "Brand experiences, physical fan activations, match-by-match content design, supervision of hospitality areas and live visual production for AC Milan.",
+    "intro": "**Brand experiences**, **physical fan activations**, **match-by-match content** design, supervision of **hospitality areas** and **live visual production** for AC Milan.",
     "sections": [
       {
-        "title": "Brand Activations",
-        "description": "Development of concepts, visual assets and branded installations for commercial activations and fan initiatives. Projects include promotional sets, such as the Emirates production featuring Kaká, as well as matchday fan villages, Christmas activities and new kit launches. The work covers mockups, branded desks, arches, player cutouts, interactive games and big-screen content. Each element is designed around the brands involved, the intended experience and the practical requirements of production and installation."
+        "title": "Kaká HoF Unveiling",
+        "description": "To announce **Kaká**’s presence at the stadium, the DJ booth was turned into an **Emirates lounge**, fitted with **real Emirates aircraft seats**. Kaká sat there reading a newspaper and, as he lowered it, **revealed his presence** to the stadium. The work included **supervising the Emirates set**, **producing the newspaper** and **rehearsing the live direction** of the moment, broadcast live inside the stadium."
       },
       {
-        "title": "Matchday & Sport Production",
-        "description": "Design of visual assets and installations for on-pitch ceremonies and activities, where sporting communication and commercial branding need to work together. Projects include the giant shirt tribute to Baresi, Emirates activations and Hall of Fame ceremony setups. The work also covers branded areas in the stadium's hospitality spaces, including the Generali Lounge and Bud Corner, with dedicated installations and screen content. During AC Milan matches at San Siro, I support the live visual direction of stadium content, coordinating dedicated camera operators, incoming television feeds and the selection of footage displayed across the main screens, pitchside LED boards and video towers. This includes pre-match, in-match and post-match programming, from video sequences and goal celebrations to partner activations. The focus is on keeping content, timing and visual execution coordinated throughout the event."
+        "title": "Brand Stadium Activations",
+        "description": "Development of **concepts**, **visual assets** and **branded installations** for commercial activations and fan initiatives. Projects include promotional sets, such as the **Emirates production featuring Kaká**, as well as matchday **fan villages**, **Christmas activities** and **new kit launches**. The work covers mockups, branded desks, arches, player cutouts, interactive games and **big-screen content**. Each element is designed around the brands involved, the intended experience and the **practical requirements of production and installation**."
+      },
+      {
+        "title": "Sport Production Support",
+        "description": "Design of **visual assets** and **installations** for on-pitch ceremonies and activities, where **sporting communication** and **commercial branding** need to work together. Projects include the **giant shirt tribute to Baresi**, Emirates activations and **Hall of Fame ceremony** setups. The work also covers branded areas in the stadium’s hospitality spaces, including the **Generali Lounge** and **Bud Corner**, with dedicated installations and screen content. During AC Milan matches at San Siro, the work supports the **live visual direction** of stadium content: coordinating dedicated camera operators, incoming TV feeds and the selection of footage shown on the **main screens**, **pitchside LED boards** and **video towers**. This includes **pre-match, in-match and post-match** programming, from video sequences and goal celebrations to partner activations. The focus is on keeping **content, timing and visual execution** coordinated throughout the event."
       }
-    ]
+    ],
+    "pill1": "Fan Activations",
+    "pill2": "Hospitality",
+    "pill3": "Live Production"
   },
   "audiovisualidentity": {
     "projectType": "Polimi Master Thesis",

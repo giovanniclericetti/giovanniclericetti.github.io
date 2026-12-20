@@ -141,15 +141,15 @@ export default {
 }
 
 .custom-outline-btn {
-  border: 2px solid #e0071b;
-  color: #e0071b;
+  border: 2px solid var(--color-primary);
+  color: var(--color-primary);
   background-color: transparent;
   transition: all 0.2s ease;
 }
 
 .custom-outline-btn:hover {
-  border: 2px solid #e0071b;
-  background-color: #e0071b;
+  border: 2px solid var(--color-primary);
+  background-color: var(--color-primary);
   color: #fff;
 }
 
@@ -157,7 +157,7 @@ export default {
 .custom-outline-btn:focus,
 .custom-outline-btn:visited {
   background-color: transparent;
-  color: #e0071b;
+  color: var(--color-primary);
   box-shadow: none;
   outline: none;
 }

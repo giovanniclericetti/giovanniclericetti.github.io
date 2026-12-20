@@ -1,66 +1,66 @@
 <template>
-  <div class="acmilan events-matchday">
+  <div class="acmilan acmilan3 events-matchday">
     <div class="container pt-4">
       <ProjectHeader />
-      <ProjectIntro title="ACM Events &amp; Matchday"
-        :subtitle="project.bio" :project-type="project.projectType" :pill1="project.pill1" :pill2="project.pill2" :pill3="project.pill3" />
+      <ProjectIntro title="Stadium &amp; Matchday"
+        :subtitle="project.intro" :project-type="project.projectType" :pill1="project.pill1" :pill2="project.pill2" :pill3="project.pill3" />
       <div class="pt-md-3 d-none d-md-block">
         <div v-responsive-background="{ src: '/images/acm-events-matchday/GCR24765_0PQcufMC_20261102113848 2.png', fullResolution: true }" data-image-src="/images/acm-events-matchday/GCR24765_0PQcufMC_20261102113848 2.png" class="cover-parallax" :aria-label="$t(&quot;Hall of Fame ceremony at San Siro&quot;)" data-parallax-image v-parallax role="img"></div>
       </div>
       <div class="cover-mobile d-block d-md-none">
         <PortfolioImage src="/images/mobile/events-cover.webp" :width="1280" :height="853" :alt="$t(&quot;Hall of Fame ceremony at San Siro&quot;)" loading="eager" fetchpriority="high" />
       </div>
-      <section class="project-section" aria-labelledby="project-overview">
-        <div class="section-copy">
-          <h4 aria-level="2" id="project-overview">{{ $t("Project Overview", "acmilan3.overviewTitle") }}</h4>
-          <p>{{ $t(project.overview) }}</p>
-        </div>
-        <div class="gallery-row" style="--columns: 49fr 22fr 25fr">
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/GCR33836_K5K03rLd_20261102114032 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/GCR33836_K5K03rLd_20261102114032 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Kaká during the Emirates content production&quot;)" style="--image-ratio: 1.5"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/GCR33756_N5DDzeUa_20261102114055 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/GCR33756_N5DDzeUa_20261102114055 3.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Emirates branded editorial content&quot;)" style="--image-ratio: 0.673469387755102"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/DSC00778 2.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/DSC00778 2.png" class="gallery-image" role="img" :aria-label="$t(&quot;AC Milan and Bud branded beer dispenser&quot;)" style="--image-ratio: 0.7653061224489796"></div>
-        </div>
-      </section>
       <section class="project-section" aria-labelledby="section-0">
         <div class="section-copy">
-          <h4 aria-level="2" id="section-0">{{ $t("Brand Activations", "acmilan3.sections.0.title") }}</h4>
-          <p>{{ $t(project.sections[0].description) }}</p>
+          <h4 aria-level="2" id="section-0">{{ $t("Kaká HoF Unveiling", "acmilan3.sections.0.title") }}</h4>
+          <p><RichText :text="project.sections[0].description" /></p>
         </div>
-        <div class="gallery-row" style="--columns: 59fr 39fr">
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/ANLA9173_ee359df5-348b-4611-98aa-78fd4e3a7c79_20260525121411 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/ANLA9173_ee359df5-348b-4611-98aa-78fd4e3a7c79_20260525121411 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Matchday fan village for the new kit launch&quot;)" style="--image-ratio: 1.85"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/ANLA9131_de0c2bb8-f572-4bbc-94ea-a80ca99e705f_20260525121404 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/ANLA9131_de0c2bb8-f572-4bbc-94ea-a80ca99e705f_20260525121404 3.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Player cutouts and prize wheel at the fan village&quot;)" style="--image-ratio: 1.2228813559322036"></div>
-        </div>
-        <div class="gallery-row" style="--columns: 1fr 1fr 1fr">
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/ANLA8907_d5a56d55-e9df-48f2-9f05-cf74fb75cd8f_20260525120430 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/ANLA8907_d5a56d55-e9df-48f2-9f05-cf74fb75cd8f_20260525120430 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;PUMA and AC Milan fan village barriers&quot;)" style="--image-ratio: 1.5"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/SA1_0756_P8o4lNmh_20260525092006 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/SA1_0756_P8o4lNmh_20260525092006 3.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;New kit launch billboard outside San Siro&quot;)" style="--image-ratio: 1.5"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/0T3A1455_QutsUzwU 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/0T3A1455_QutsUzwU 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Christmas Village entrance billboard&quot;)" style="--image-ratio: 1.5"></div>
-        </div>
-        <div class="gallery-row" style="--columns: 1fr 1fr">
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/SRC_3770_XsFjWIcN_20251214112707 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/SRC_3770_XsFjWIcN_20251214112707 3.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Branded arch at the Christmas Village&quot;)" style="--image-ratio: 1.5"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/SRC_3968_wts7OfYI_20251214112648 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/SRC_3968_wts7OfYI_20251214112648 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Christmas Village activation desk&quot;)" style="--image-ratio: 1.5"></div>
+        <div class="gallery-row" style="--columns: 1.5fr 0.67fr">
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/GCR33836_K5K03rLd_20261102114032 3.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/GCR33836_K5K03rLd_20261102114032 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Kaká during the Emirates content production&quot;)" style="--image-ratio: 1.5"></div>
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/kaka-newspaper.jpg', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/kaka-newspaper.jpg" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Emirates branded editorial content&quot;)" style="--image-ratio: 0.67"></div>
         </div>
         <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
       <section class="project-section" aria-labelledby="section-1">
         <div class="section-copy">
-          <h4 aria-level="2" id="section-1">{{ $t("Matchday & Sport Production", "acmilan3.sections.1.title") }}</h4>
-          <p>{{ $t(project.sections[1].description) }}</p>
+          <h4 aria-level="2" id="section-1">{{ $t("Brand Stadium Activations", "acmilan3.sections.1.title") }}</h4>
+          <p><RichText :text="project.sections[1].description" /></p>
         </div>
-        <div class="gallery-row" style="--columns: 1fr 1fr">
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/MM3_1888_6ASwckrp_20260829052529 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/MM3_1888_6ASwckrp_20260829052529 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Giant shirt tribute to Franco Baresi&quot;)" style="--image-ratio: 1.5"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/SA2_9674_MReuHTb9_20260427101930 2.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/SA2_9674_MReuHTb9_20260427101930 2.png" class="gallery-image" role="img" :aria-label="$t(&quot;Emirates activation on the San Siro big screen&quot;)" style="--image-ratio: 1.5"></div>
+        <div class="gallery-row" style="--columns: 1.5fr 1.5fr">
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/ANLA9173_ee359df5-348b-4611-98aa-78fd4e3a7c79_20260525121411 3.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/ANLA9173_ee359df5-348b-4611-98aa-78fd4e3a7c79_20260525121411 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Matchday fan village for the new kit launch&quot;)" style="--image-ratio: 1.5"></div>
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/ANLA9131_de0c2bb8-f572-4bbc-94ea-a80ca99e705f_20260525121404 3.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/ANLA9131_de0c2bb8-f572-4bbc-94ea-a80ca99e705f_20260525121404 3.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Player cutouts and prize wheel at the fan village&quot;)" style="--image-ratio: 1.5"></div>
         </div>
-        <div class="gallery-row mobile-hidden" style="--columns: 40fr 58fr">
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/GCR34093_gKctbQWP_20261102113919 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/GCR34093_gKctbQWP_20261102113919 3.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Hall of Fame ceremony award presentation&quot;)" style="--image-ratio: 1.5"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/GCR24765_0PQcufMC_20261102113848 2.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/GCR24765_0PQcufMC_20261102113848 2.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Hall of Fame on-pitch ceremony setup&quot;)" style="--image-ratio: 2.175"></div>
+        <div class="gallery-row" style="--columns: 1.5fr 1.5fr 1.5fr">
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/ANLA8907_d5a56d55-e9df-48f2-9f05-cf74fb75cd8f_20260525120430 3.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/ANLA8907_d5a56d55-e9df-48f2-9f05-cf74fb75cd8f_20260525120430 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;PUMA and AC Milan fan village barriers&quot;)" style="--image-ratio: 1.5"></div>
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/SA1_0756_P8o4lNmh_20260525092006 3.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/SA1_0756_P8o4lNmh_20260525092006 3.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;New kit launch billboard outside San Siro&quot;)" style="--image-ratio: 1.5"></div>
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/0T3A1455_QutsUzwU 3.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/0T3A1455_QutsUzwU 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Christmas Village entrance billboard&quot;)" style="--image-ratio: 1.5"></div>
         </div>
-        <div class="gallery-row" style="--columns: 62fr 37fr">
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/SA1_4663_VxJtEMSd_20261019095155 2.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/SA1_4663_VxJtEMSd_20261019095155 2.png" class="gallery-image" role="img" :aria-label="$t(&quot;Bud Corner hospitality branding&quot;)" style="--image-ratio: 1.5"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/MM3_1320_IDAj5sQn_20261101095721 3.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/MM3_1320_IDAj5sQn_20261101095721 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Generali Lounge entrance branding&quot;)" style="--image-ratio: 0.8951612903225806"></div>
+        <div class="gallery-row" style="--columns: 1.5fr 1.5fr">
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/SRC_3770_XsFjWIcN_20251214112707 3.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/SRC_3770_XsFjWIcN_20251214112707 3.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Branded arch at the Christmas Village&quot;)" style="--image-ratio: 1.5"></div>
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/SRC_3968_wts7OfYI_20251214112648 3.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/SRC_3968_wts7OfYI_20251214112648 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Christmas Village activation desk&quot;)" style="--image-ratio: 1.5"></div>
         </div>
-        <div class="gallery-row" style="--columns: 1fr 1fr">
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/MM3_5117_0a36dvTx_20261019071035 2.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/MM3_5117_0a36dvTx_20261019071035 2.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Live match programming on the stadium screen&quot;)" style="--image-ratio: 1.5"></div>
-          <div v-responsive-background="{ src: '/images/acm-events-matchday/MM1_1219_iHKGKyhq_20251215105709 2.png', fullResolution: true }" v-parallax data-parallax-image data-image-src="/images/acm-events-matchday/MM1_1219_iHKGKyhq_20251215105709 2.png" class="gallery-image" role="img" :aria-label="$t(&quot;Bud activation on the San Siro big screen&quot;)" style="--image-ratio: 1.5"></div>
+        <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
+      </section>
+      <section class="project-section" aria-labelledby="section-2">
+        <div class="section-copy">
+          <h4 aria-level="2" id="section-2">{{ $t("Sport Production Support", "acmilan3.sections.2.title") }}</h4>
+          <p><RichText :text="project.sections[2].description" /></p>
+        </div>
+        <div class="gallery-row" style="--columns: 1.5fr 1.5fr">
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/MM3_1888_6ASwckrp_20260829052529 3.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/MM3_1888_6ASwckrp_20260829052529 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Giant shirt tribute to Franco Baresi&quot;)" style="--image-ratio: 1.5"></div>
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/SA2_9674_MReuHTb9_20260427101930 2.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/SA2_9674_MReuHTb9_20260427101930 2.png" class="gallery-image" role="img" :aria-label="$t(&quot;Emirates activation on the San Siro big screen&quot;)" style="--image-ratio: 1.5"></div>
+        </div>
+        <div class="gallery-row" style="--columns: 1.5fr 2.1fr">
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/GCR34093_gKctbQWP_20261102113919 3.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/GCR34093_gKctbQWP_20261102113919 3.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Hall of Fame ceremony award presentation&quot;)" style="--image-ratio: 1.5"></div>
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/hall-of-fame-ceremony.jpg', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/hall-of-fame-ceremony.jpg" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Hall of Fame on-pitch ceremony setup&quot;)" style="--image-ratio: 2.1"></div>
+        </div>
+        <div class="gallery-row" style="--columns: 1.5fr 0.91fr">
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/SA1_4663_VxJtEMSd_20261019095155 2.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/SA1_4663_VxJtEMSd_20261019095155 2.png" class="gallery-image" role="img" :aria-label="$t(&quot;Bud Corner hospitality branding&quot;)" style="--image-ratio: 1.5"></div>
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/MM3_1320_IDAj5sQn_20261101095721 3.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/MM3_1320_IDAj5sQn_20261101095721 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Generali Lounge entrance branding&quot;)" style="--image-ratio: 0.91"></div>
+        </div>
+        <div class="gallery-row" style="--columns: 1.5fr 1.5fr">
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/MM3_5117_0a36dvTx_20261019071035 2.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/MM3_5117_0a36dvTx_20261019071035 2.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Live match programming on the stadium screen&quot;)" style="--image-ratio: 1.5"></div>
+          <div v-responsive-background="{ src: '/images/acm-events-matchday/MM1_1219_iHKGKyhq_20251215105709 2.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/MM1_1219_iHKGKyhq_20251215105709 2.png" class="gallery-image" role="img" :aria-label="$t(&quot;Bud activation on the San Siro big screen&quot;)" style="--image-ratio: 1.5"></div>
         </div>
         <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>

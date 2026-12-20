@@ -10,7 +10,7 @@
         <h3>{{ $t(project.projectname) }}</h3>
         <p>{{ $t(project.bio) }}</p>
         <ul class="university-tags" :aria-label="$locale.state.language === 'it' ? 'Ambiti del progetto' : 'Project disciplines'">
-          <li v-for="(pill, index) in pills" :key="index">{{ $t(pill, `${project.to.split('#')[0]}.pill${index + 1}`) }}</li>
+          <li v-for="(pill, index) in pills" :key="index">{{ $t(pill, `${project.pillContext || project.to.split('#')[0]}.pill${index + 1}`) }}</li>
         </ul>
       </div>
     </NuxtLink>

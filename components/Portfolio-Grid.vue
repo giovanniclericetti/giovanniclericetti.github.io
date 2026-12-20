@@ -54,7 +54,7 @@ export default {
         'clivet': {
           projectname: 'Clivet Case Study',
           bio: 'Co-branded communication materials for partner initiatives.',
-          pill1: 'Branding', pill2: 'Partnerships',
+          pill1: 'Co-branding', pill2: 'Partnerships', pillContext: 'clivet',
           thumbnail: '/images/covers/milan/clivet.png',
           coverRatio: '580 / 368',
           to: 'acm-partner-visibility#section-2',
@@ -65,7 +65,7 @@ export default {
           pill1: projectContent.acmilan3.pill1, pill2: projectContent.acmilan3.pill2, pill3: projectContent.acmilan3.pill3,
           thumbnail: '/images/covers/milan/stadium-matchday.jpg',
           coverRatio: '631 / 437',
-          to: 'acmilan3#section-1',
+          to: 'acmilan3',
         },
         'commercial-presentation': {
           projectname: 'Commercial Presentation',
@@ -78,15 +78,15 @@ export default {
         'hall-of-fame': {
           projectname: 'Emirates Hall of Fame',
           bio: 'Visual assets and installations for ceremonies and Emirates activations.',
-          pill1: 'Branding', pill2: 'Activations',
+          pill1: 'Ceremonies', pill2: 'Activations', pillContext: 'hall-of-fame',
           thumbnail: '/images/covers/milan/hall-of-fame.jpg',
           coverRatio: '631 / 579',
-          to: 'acmilan3#section-1',
+          to: 'acmilan3#section-0',
         },
         'branded-events': {
           projectname: 'Branded Events',
           bio: projectContent['acm-branded-events'].bio,
-          pill1: projectContent['acm-branded-events'].pill1, pill2: projectContent['acm-branded-events'].pill2,
+          pill1: projectContent['acm-branded-events'].pill1, pill2: projectContent['acm-branded-events'].pill2, pill3: projectContent['acm-branded-events'].pill3,
           thumbnail: '/images/covers/milan/branded-events.jpg',
           coverRatio: '631 / 448',
           to: 'acm-branded-events',
