@@ -60,6 +60,9 @@
           <h4 aria-level="2" id="section-2">{{ $t("Corporate Event", "acm-branded-events.sections.2.title") }}</h4>
           <p><RichText :text="project.sections[2].description" /></p>
         </div>
+        <div class="linkedin-frame">
+          <iframe :title="$t(&quot;Corporate Event — video&quot;)" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7462461063725502464?compact=1" loading="lazy" allowfullscreen></iframe>
+        </div>
         <div class="gallery-row" style="--columns: 1.06fr 1.25fr 0.67fr">
           <div v-responsive-background="'/images/acm-branded-events/corporate-game-changers.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/corporate-game-changers.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Game Changers corporate event materials&quot;)" style="--image-ratio: 1.06"></div>
           <div v-responsive-background="'/images/acm-branded-events/corporate-terrazza-martini.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/corporate-terrazza-martini.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;The Art of Collaboration event at Terrazza Martini&quot;)" style="--image-ratio: 1.25"></div>
