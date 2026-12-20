@@ -72,24 +72,24 @@ export default { name: 'ExpertiseLinks' }
 .expertise-links {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 30px;
-  max-width: 800px;
+  gap: 48px;
+  max-width: 920px;
   margin: 64px auto 24px;
 }
-.pi { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; font-size: 16px; font-weight: 700; }
+.pi { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; font-size: 16px; font-weight: 700; }
 .pi:focus-visible { outline: 3px solid #ff4466; outline-offset: 6px; border-radius: 13px; }
-.pi svg { width: 124px; height: 124px; overflow: visible; }
+.pi svg { width: 96px; height: 96px; overflow: visible; }
 @media (max-width: 767.98px) {
-  .expertise-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; margin: 32px auto 8px; }
+  .expertise-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 20px; margin: 32px auto 8px; }
   .pi { font-size: 14px; }
-  .pi svg { width: 100px; height: 100px; }
+  .pi svg { width: 80px; height: 80px; }
 }
 
 /* Supplied sticker icons: grey at rest, coloured and animated on hover. */
-.pi .art{transition:transform .45s cubic-bezier(.34,1.56,.64,1);transform-origin:60px 60px}
-.pi .k{stroke:#A8A8A8;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round;transition:stroke .3s}
-.pi .f0{fill:#F7F7F7}.pi .f1{fill:#E6E6E6}.pi .f2{fill:#D2D2D2}.pi .ac{fill:#C4C4C4}.pi .tx{fill:#A8A8A8}
-.pi .f0,.pi .f1,.pi .f2,.pi .tx{transition:fill .3s}
+.pi .art{transition:transform 0.81s cubic-bezier(.34,1.56,.64,1);transform-origin:60px 60px}
+.pi .k{stroke:#666;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round;transition:stroke 0.54s}
+.pi .f0{fill:#FFF}.pi .f1{fill:#D4D4D4}.pi .f2{fill:#B2B2B2}.pi .ac{fill:#8E8E8E}.pi .tx{fill:#666}
+.pi .f0,.pi .f1,.pi .f2,.pi .tx{transition:fill 0.54s}
 .pi:is(:hover,:focus-visible) .k{stroke:#1E1E1E}
 .pi:is(:hover,:focus-visible) .f0{fill:#fff}
 .pi:is(:hover,:focus-visible) .f1{fill:#FFF1E8}
@@ -98,15 +98,15 @@ export default { name: 'ExpertiseLinks' }
 .pi:is(:hover,:focus-visible) .tx{fill:#1E1E1E}
 .pi:is(:hover,:focus-visible) .art{transform:translateY(-5px) rotate(-3deg) scale(1.04)}
 
-.pi .mv{transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
+.pi .mv{transition:transform 0.90s cubic-bezier(.34,1.56,.64,1)}
 /* 1 Branding: fan opens, nib wiggles */
 .pi .fan-l{transform-origin:54px 90px}.pi .fan-r{transform-origin:54px 90px}
 .pi:is(:hover,:focus-visible) .fan-l{transform:rotate(-12deg)}
 .pi:is(:hover,:focus-visible) .fan-r{transform:rotate(12deg)}
-.pi:is(:hover,:focus-visible) .nib{animation:pi-nib .7s ease-in-out}
+.pi:is(:hover,:focus-visible) .nib{animation:pi-nib 1.26s ease-in-out}
 @keyframes pi-nib{0%,100%{transform:none}30%{transform:translate(-4px,4px) rotate(-8deg)}60%{transform:translate(3px,-2px) rotate(5deg)}}
 /* 2 Presentation: slide changes, dot moves */
-.pi .sl{transition:transform .5s cubic-bezier(.65,0,.35,1)}
+.pi .sl{transition:transform 0.90s cubic-bezier(.65,0,.35,1)}
 .pi .sl-b{transform:translateX(74px)}
 .pi:is(:hover,:focus-visible) .sl-a{transform:translateX(-74px)}
 .pi:is(:hover,:focus-visible) .sl-b{transform:translateX(0)}
@@ -114,15 +114,15 @@ export default { name: 'ExpertiseLinks' }
 /* 3 Partnership: lid flies, star pops */
 .pi .lid{transform-origin:24px 54px}
 .pi:is(:hover,:focus-visible) .lid{transform:translate(-6px,-14px) rotate(-16deg)}
-.pi .star{transform-origin:60px 46px;transition:transform .5s cubic-bezier(.34,1.8,.64,1) .05s}
+.pi .star{transform-origin:60px 46px;transition:transform 0.90s cubic-bezier(.34,1.8,.64,1) 0.09s}
 .pi:is(:hover,:focus-visible) .star{transform:translateY(-14px) rotate(14deg) scale(1.2)}
 /* 4 Digital: cursor clicks, blocks pop in */
-.pi:is(:hover,:focus-visible) .cur{animation:pi-click .6s ease-out forwards}
+.pi:is(:hover,:focus-visible) .cur{animation:pi-click 1.08s ease-out forwards}
 @keyframes pi-click{0%{transform:none}60%{transform:translate(-10px,-12px)}75%{transform:translate(-10px,-12px) scale(.88)}100%{transform:translate(-10px,-12px)}}
-.pi .blk{transform-box:fill-box;transform-origin:center;transition:transform .4s cubic-bezier(.34,1.8,.64,1)}
+.pi .blk{transform-box:fill-box;transform-origin:center;transition:transform 0.72s cubic-bezier(.34,1.8,.64,1)}
 .pi:is(:hover,:focus-visible) .blk{transform:scale(1.08)}
-.pi:is(:hover,:focus-visible) .b2{transition-delay:.1s}
-.pi:is(:hover,:focus-visible) .b3{transition-delay:.2s}
+.pi:is(:hover,:focus-visible) .b2{transition-delay:0.18s}
+.pi:is(:hover,:focus-visible) .b3{transition-delay:0.36s}
 
 @media (prefers-reduced-motion:reduce){.pi *{animation:none!important;transition:none!important}}
 </style>
