@@ -10,7 +10,7 @@
 
     <h1 v-if="$locale.state.language === 'en'" class="titleindex">
       <span>Hey! I'm Giovanni, a <strong class="name gradient">Visual Designer</strong></span><br>
-      <span>working in the Sports Industry, focusing on Brand Communication and Commercial Partnerships.</span>
+      <span>working in the Sports Industry, focusing on Brand<br>Communication and Commercial Partnerships.</span>
     </h1>
     <h1 v-else class="titleindex italian-intro">
       <span class="d-lg-none">Ciao! Sono Giovanni, <span class="name gradient">Visual</span><br><span class="intro-link-word"><span class="name gradient">Designer</span> nel Mondo dello Sport.</span></span>
