@@ -111,7 +111,7 @@ export default {
     bend() {
       const half = this.viewWidth / 2
       if (!half || !this.cards) return
-      const radius = half / 0.55 // a wide, gentle curve: the box edges sit about 33° around
+      const radius = half / 0.7 // a wide curve: the box edges sit about 40° around
       for (const card of this.cards) {
         const x = card.center + this.offset - half
         const angle = x / radius
