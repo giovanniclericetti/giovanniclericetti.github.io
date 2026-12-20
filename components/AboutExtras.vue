@@ -72,6 +72,12 @@ export default {
     measure() {
       const group = this.$refs.track && this.$refs.track.firstElementChild
       this.groupWidth = group ? group.getBoundingClientRect().width : 0
+      const track = this.$refs.track
+      this.cards = track ? [...track.querySelectorAll('.photo-card')].map((el) => ({
+        el,
+        center: el.offsetLeft + el.offsetWidth / 2,
+      })) : []
+      this.viewWidth = this.$refs.viewport ? this.$refs.viewport.clientWidth : 0
     },
     tick(now) {
       const dt = Math.min(0.05, (now - this.last) / 1000)
@@ -92,6 +98,25 @@ export default {
       // Keep the visible position inside the middle copy so both directions loop seamlessly.
       this.offset = ((this.offset % w) + w) % w - w
       this.$refs.track.style.transform = `translate3d(${this.offset}px,0,0)`
+      this.bend()
+    },
+    // Wrap the strip around a vertical cylinder: photos turn away and shrink towards the edges.
+    bend() {
+      const half = this.viewWidth / 2
+      if (!half || !this.cards) return
+      const radius = half / 1.05 // the box edges sit about 60° around the cylinder
+      for (const card of this.cards) {
+        const x = card.center + this.offset - half
+        const angle = x / radius
+        if (Math.abs(angle) > 1.5) {
+          if (card.hidden !== true) { card.el.style.visibility = 'hidden'; card.hidden = true }
+          continue
+        }
+        if (card.hidden !== false) { card.el.style.visibility = ''; card.hidden = false }
+        const shiftX = radius * Math.sin(angle) - x
+        const depth = radius * (Math.cos(angle) - 1)
+        card.el.style.transform = `translate3d(${shiftX.toFixed(1)}px,0,${depth.toFixed(1)}px) rotateY(${angle.toFixed(4)}rad)`
+      }
     },
     onDown(event) {
       if (event.button !== 0) return
@@ -196,6 +221,7 @@ export default {
 
 /* Photos */
 .photos-box {
+  perspective: 900px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -206,11 +232,14 @@ export default {
 }
 .photos-box.dragging { cursor: grabbing; }
 .photos-track {
+  position: relative;
+  transform-style: preserve-3d;
   display: flex;
   width: max-content;
   will-change: transform;
 }
 .photos-group {
+  transform-style: preserve-3d;
   display: flex;
   gap: 14px;
   padding-right: 14px;
@@ -231,6 +260,8 @@ export default {
   font-weight: 700;
   text-align: center;
   pointer-events: none;
+  backface-visibility: hidden;
+  will-change: transform;
 }
 .photo-card img {
   display: block;
