@@ -66,9 +66,7 @@ export default {
   border: 1px solid #dedede;
   border-radius: 32px;
   text-decoration: none;
-  transition: border-color 0.3s ease;
 }
-.nextcard:hover { border-color: var(--color-primary); }
 
 /* Same proportions as the desktop page cover. */
 .nextcard-media {
@@ -128,7 +126,7 @@ export default {
   .nextcard-text { font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .nextcard, .nextcard-image { transition: none; }
+  .nextcard-image { transition: none; }
   .nextcard:hover .nextcard-image { transform: scale(1.01); }
 }
 </style>
