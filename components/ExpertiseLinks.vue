@@ -19,13 +19,13 @@
   <g class="drawing" transform="rotate(-7 60 60)">
     <path class="color" d="M21 27Q49 25 83 27L82 75Q49 77 21 75Z"/>
     <g stroke-width="3.38">
-      <path d="M15 21H27V33H15Z M77 21H89V33H77Z M15 69H27V81H15Z M76 69H88V81H76Z"/>
+      <path class="corners" d="M15 21H27V33H15Z M77 21H89V33H77Z M15 69H27V81H15Z M76 69H88V81H76Z"/>
     </g>
     <rect class="shape" x="39" y="44" width="0" height="0" rx="3" fill="#ff5971" stroke-width="3.38"/>
     <path class="handles" stroke-width="3.04" d="M34 39H44V49H34Z M78 39H88V49H86Z M34 71H44V81H34Z M78 71H88V81H78Z"/>
     <g class="pointer">
       <path stroke="white" stroke-width="8.11" d="M39 44L47 91L57 79L69 96L80 88L67 72L84 69Z"/>
-      <path fill="white" stroke-width="3.78" d="M39 44L47 91L57 79L69 96L80 88L67 72L84 69Z"/>
+      <path stroke-width="3.78" d="M39 44L47 91L57 79L69 96L80 88L67 72L84 69Z"/>
     </g>
   </g>
 </g></g></svg>
@@ -145,6 +145,7 @@ export default {
   filter: drop-shadow(0 3px 2px #32151c17); }
 .pi .ink { fill: var(--ink); stroke: none; }
 .pi .line { fill: none; }
+.pi .corners { fill: var(--ink); }
 .pi .color { fill: url(#pi-tint); transition: fill .26s; }
 .pi .dark { fill: var(--ink); transition: fill .26s; }
 .pi:is(:hover, :focus-visible, :active) .color { fill: #ffbb83; }
