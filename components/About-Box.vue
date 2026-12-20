@@ -31,7 +31,7 @@
                       </div>
                       <b-row class="mx-4 pb-3 mb-4 d-block" style="bottom:0px; position: absolute">
                         <p2 style="color: #3CCC76; font-size: 15px">{{ $t(" Always listening...") }}</p2>
-                        <h4 style="font-size: 25px; line-height: 1.05; margin-bottom: 6px" id="song">{{ $t(randomOption.song) }}</h4>
+                        <h4 style="font-size: 25px; line-height: 26px; margin-top: 2px; margin-bottom: 10px" id="song">{{ $t(randomOption.song) }}</h4>
                         <p style="font-size: 18px; line-height: 5px" id="singer">{{ $t(randomOption.singer) }}</p>
                       </b-row>
                     </a>
