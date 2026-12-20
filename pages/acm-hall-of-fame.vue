@@ -17,11 +17,9 @@
           <h4 aria-level="2" id="section-0">{{ $t("The start: cards and poll", "acm-hall-of-fame.sections.0.title") }}</h4>
           <p><RichText :text="project.sections[0].description" /></p>
         </div>
-        <div class="gallery-row" style="--columns: 2.37fr">
-          <div v-responsive-background="'/images/acm-hall-of-fame/cards-collection.jpg'" v-parallax data-parallax-image data-parallax-mode="frame" data-image-src="/images/acm-hall-of-fame/cards-collection.jpg" class="gallery-image no-credit" role="img" :aria-label="$t(&quot;Hall of Fame candidate cards&quot;)" style="--image-ratio: 2.37"></div>
-        </div>
-        <div class="gallery-row" style="--columns: 1.95fr">
-          <div v-responsive-background="'/images/acm-hall-of-fame/website-members.jpg'" v-parallax data-parallax-image data-parallax-mode="frame" data-image-src="/images/acm-hall-of-fame/website-members.jpg" class="gallery-image no-credit" role="img" :aria-label="$t(&quot;Hall of Fame members page on the AC Milan website&quot;)" style="--image-ratio: 1.95"></div>
+        <div class="gallery-row" style="--columns: 1.262fr 1.422fr">
+          <div v-responsive-background="'/images/acm-hall-of-fame/cards-collection.jpg'" v-parallax data-parallax-image data-parallax-mode="frame" data-image-src="/images/acm-hall-of-fame/cards-collection.jpg" class="gallery-image no-credit" role="img" :aria-label="$t(&quot;Hall of Fame candidate cards&quot;)" style="--image-ratio: 1.262"></div>
+          <div v-responsive-background="'/images/acm-hall-of-fame/website-members.jpg'" v-parallax data-parallax-image data-parallax-mode="frame" data-image-src="/images/acm-hall-of-fame/website-members.jpg" class="gallery-image no-credit" role="img" :aria-label="$t(&quot;Hall of Fame members page on the AC Milan website&quot;)" style="--image-ratio: 1.422"></div>
         </div>
       </section>
       <section class="project-section" aria-labelledby="section-1">

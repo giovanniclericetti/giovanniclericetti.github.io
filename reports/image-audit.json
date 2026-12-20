@@ -360,6 +360,14 @@
     "sha256": "7904a8e7cc0e41ab6e47cec2d4930e2d33ca96e667bf7a05e56d331e65c76521"
   },
   {
+    "src": "/images/acm-hall-of-fame/cards-collection.jpg",
+    "bytes": 1050764,
+    "width": 2400,
+    "height": 1902,
+    "format": "jpeg",
+    "sha256": "90e7b6a220ff90dd32308afe32c4b3afa2ffe2c301a3c6e086064b4403f64882"
+  },
+  {
     "src": "/images/acm-partner-visibility/acm3.png",
     "bytes": 1041429,
     "width": 647,
@@ -398,14 +406,6 @@
     "height": 1080,
     "format": "jpeg",
     "sha256": "7377fdcdbab9b4afb156a7aead2d279ec2acefc0fadf919dd7a0722b125c8b19"
-  },
-  {
-    "src": "/images/acm-hall-of-fame/cards-collection.jpg",
-    "bytes": 804687,
-    "width": 2800,
-    "height": 1181,
-    "format": "jpeg",
-    "sha256": "ab8472c2ddf8b02820a4cb6d991e1e01939f99377adfe562d8e4697ebf48562c"
   },
   {
     "src": "/images/acm-partner-visibility/5cea1f75d1d9ee93.jpg",
@@ -600,6 +600,14 @@
     "sha256": "58dabf54463064a9b8ae6822921de2cf4a2017d0e02d56e7e6b488c1b8d8b411"
   },
   {
+    "src": "/images/acm-hall-of-fame/website-members.jpg",
+    "bytes": 429589,
+    "width": 2400,
+    "height": 1688,
+    "format": "jpeg",
+    "sha256": "7154c7034951c10811a05dda54cedf77e3929e4859af5803210553250b28d3ad"
+  },
+  {
     "src": "/images/acm-branded-events/cover.jpg",
     "bytes": 429021,
     "width": 1920,
@@ -670,14 +678,6 @@
     "height": 1326,
     "format": "jpeg",
     "sha256": "d93f78cc650d15ee52904cb8aa1d89e9d0aba29f0004ccf0f7e67f6abfea1935"
-  },
-  {
-    "src": "/images/acm-hall-of-fame/website-members.jpg",
-    "bytes": 389132,
-    "width": 2800,
-    "height": 1434,
-    "format": "jpeg",
-    "sha256": "cea12114644ae426995fbd10f8425e3a511d593d225564b50bbea8f77c8f20a2"
   },
   {
     "src": "/images/acm-branded-events/summer-of-bud-san-siro-lounge.jpg",
