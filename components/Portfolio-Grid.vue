@@ -25,7 +25,7 @@
         <div v-for="(column, index) in universityColumns" :key="index" class="university-column">
           <UniversityCard v-for="key in column" :key="key" :project="projects[key]" :class="key" />
           <button v-if="index === 1" type="button" class="random-card" @click="openRandomProject">
-            <span class="random-cover"><img src="/images/covers/university/random.png" alt="" width="584" height="640" loading="lazy"></span>
+            <RandomDice class="random-cover" />
             <span class="random-copy">
               <span class="random-title gradient">{{ italian ? 'Un progetto a caso…' : 'Random Project…' }}</span>
               <span class="random-description">{{ italian ? 'Feeling curious? Fai scegliere il dado per te.' : 'Feeling curious? Let the dice choose for you.' }}</span>
@@ -265,19 +265,11 @@ export default {
   width: 100%;
   flex-shrink: 0;
 }
-.random-cover { display: block; width: 25%; overflow: hidden; border-radius: 22px; }
-.random-card img { display: block; width: 100%; height: auto; transition: transform 0.25s ease-out; }
+.random-cover { flex-shrink: 0; width: 25%; border-radius: 22px; }
 .random-copy { flex: 1; min-width: 0; font-size: 15px; line-height: 1.4; }
 .random-title { display: block; font-size: 22px; font-weight: 700; line-height: 1.2; margin-bottom: 5px; text-wrap: balance; }
 .random-description { display: block; text-wrap: balance; }
 .random-card:focus-visible { outline: 3px solid #ff4466; outline-offset: 4px; }
-@media (hover: hover) and (pointer: fine) {
-  .random-card:hover img { transform: scale(1.02); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .random-card img { transition: none; }
-  .random-card:hover img { transform: none; }
-}
 .biowhite { --color-secondary: white; }
 .biodark { --color-secondary: #222; }
 @media (max-width: 991.98px) {
