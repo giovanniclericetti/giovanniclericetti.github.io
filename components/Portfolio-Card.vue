@@ -2,8 +2,6 @@
 
     <div class=" projectcard" >
 
-      <span v-if="projectType !== 'Work Experience'" class="card-category-pill d-none d-md-block">{{ $t(projectType) }}</span>
-
       <NuxtLink :to="to" class="projectcard-link">
 
         <div class="card-background">
@@ -275,35 +273,6 @@ h6{
 }
 
 
-
-.card-category-pill {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  z-index: 3;
-  padding: 4px 14px;
-  border: 1.5px solid #f6f2f2;
-  border-radius: var(--radius-pill, 999px);
-  background: var(--category-pill-color, var(--color-primary));
-  color: #fff;
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 1.2;
-  white-space: nowrap;
-  pointer-events: none;
-}
-
-.acmilan2 .card-category-pill {
-  --category-pill-color: #000;
-}
-.acmilan3 .card-category-pill {
-  --category-pill-color: #8B0015;
-}
-.sourdata .card-category-pill {
-  --category-pill-color: #3741DC;
-}
 
 .projectcard-link {
   position: relative;

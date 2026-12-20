@@ -237,7 +237,7 @@ export default {
   max-width: 760px;
 }
 .section-heading h2 {
-  font-size: clamp(28px, 2.4vw, 32px);
+  font-size: clamp(25px, 2.1vw, 28px);
   font-weight: 700;
   margin-bottom: 20px;
   margin-inline: auto;
