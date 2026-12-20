@@ -28,7 +28,7 @@
       <span class="gradient">Partnership Marketing</span>
     </NuxtLink>
     <NuxtLink to="/acmilan" class="pi">
-<svg viewBox="0 0 120 120" aria-hidden="true"><g filter="url(#pi-sticker)"><g class="art"><g transform="rotate(5 60 60)">
+<svg viewBox="0 0 120 120" aria-hidden="true"><g filter="url(#pi-sticker)"><g class="art"><g transform="rotate(-5 60 60)">
 <path class="k f2" d="M42 86 L78 86 L84 100 L36 100 Z"/>
 <rect class="k f1" x="16" y="18" width="88" height="68" rx="10"/>
 <rect class="k f0" x="25" y="26" width="70" height="46" rx="4"/>
