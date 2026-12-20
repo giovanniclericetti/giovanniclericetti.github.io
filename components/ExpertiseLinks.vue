@@ -76,7 +76,7 @@ export default { name: 'ExpertiseLinks' }
   max-width: 760px;
   margin: 64px auto 24px;
 }
-.pi { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; font-size: 16px; font-weight: 700; }
+.pi { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; font-size: 16px; font-weight: 700; }
 .pi:focus-visible { outline: 3px solid #ff4466; outline-offset: 6px; border-radius: 13px; }
 .pi svg { width: 76px; height: 76px; overflow: visible; }
 @media (max-width: 767.98px) {
