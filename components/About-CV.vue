@@ -151,7 +151,7 @@
           </template>
         </AboutCvElement>
 
-    <h4 aria-level="2" class="gradient mt-5 ">   <a href="/documents/giovanniclericetti.pdf" target="_blank" style="text-decoration: none; display: inline-flex; align-items: center;">
+    <h4 aria-level="2" class="gradient mt-5 ">   <a href="/documents/giovanniclericetti.pdf" download="Giovanni-Clericetti-CV.pdf" style="text-decoration: none; display: inline-flex; align-items: center;">
 
 
 
