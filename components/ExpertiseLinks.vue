@@ -72,17 +72,17 @@ export default { name: 'ExpertiseLinks' }
 .expertise-links {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 48px;
-  max-width: 920px;
+  gap: 32px;
+  max-width: 760px;
   margin: 64px auto 24px;
 }
-.pi { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; font-size: 16px; font-weight: 700; }
+.pi { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; font-size: 16px; font-weight: 700; }
 .pi:focus-visible { outline: 3px solid #ff4466; outline-offset: 6px; border-radius: 13px; }
-.pi svg { width: 96px; height: 96px; overflow: visible; }
+.pi svg { width: 76px; height: 76px; overflow: visible; }
 @media (max-width: 767.98px) {
-  .expertise-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 20px; margin: 32px auto 8px; }
+  .expertise-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; margin: 32px auto 8px; }
   .pi { font-size: 14px; }
-  .pi svg { width: 80px; height: 80px; }
+  .pi svg { width: 66px; height: 66px; }
 }
 
 /* Supplied sticker icons: grey at rest, coloured and animated on hover. */
