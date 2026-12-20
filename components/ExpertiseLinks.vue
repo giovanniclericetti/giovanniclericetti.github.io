@@ -38,7 +38,7 @@
 </g></g></g></svg>
       <span class="gradient">Sales Presentation</span>
     </NuxtLink>
-    <NuxtLink to="/acm-partner-visibility" class="pi">
+    <NuxtLink to="/acm-partner-visibility#section-2" class="pi">
 <svg viewBox="0 0 120 120" aria-hidden="true"><g filter="url(#pi-sticker)"><g class="art"><g transform="rotate(4 60 60)">
 <g class="star"><path class="k ac" d="M60 30 L64.5 40 L75 41 L67 48 L69.5 58 L60 52.5 L50.5 58 L53 48 L45 41 L55.5 40 Z"/></g>
 <rect class="k f1" x="24" y="56" width="72" height="44" rx="5"/>
@@ -48,7 +48,7 @@
 <rect class="k ac" x="53" y="44" width="14" height="16"/>
 </g></g>
 </g></g></g></svg>
-      <span class="gradient">Partner Integration</span>
+      <span class="gradient">Partnership Marketing</span>
     </NuxtLink>
     <a href="#university-projects" class="pi">
 <svg viewBox="0 0 120 120" aria-hidden="true"><g filter="url(#pi-sticker)"><g class="art"><g transform="rotate(-6 60 60)">
