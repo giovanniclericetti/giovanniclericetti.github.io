@@ -80,9 +80,7 @@ export default { name: 'ExpertiseLinks' }
 .pi:focus-visible { outline: 3px solid #ff4466; outline-offset: 6px; border-radius: 13px; }
 .pi svg { width: 76px; height: 76px; overflow: visible; }
 @media (max-width: 767.98px) {
-  .expertise-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; margin: 32px auto 8px; }
-  .pi { font-size: 14px; }
-  .pi svg { width: 66px; height: 66px; }
+  .expertise-links { display: none; }
 }
 
 /* Supplied sticker icons: soft colours at rest, vivid and animated on hover. */
