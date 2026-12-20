@@ -38,15 +38,8 @@ export default {
     this.pointerMedia.removeEventListener('change', this.hide)
   },
   methods: {
-    updateColor(target) {
+    updateColor() {
       const page = this.$parent.$refs.page
-      const card = this.$route.path === '/' && target instanceof Element
-        ? target.closest('.projectcard, .university-card, .random-card')
-        : null
-      if (card) {
-        this.color = '#FFFFFF'
-        return
-      }
       const root = page && page.$el
       this.color = root && root.nodeType === 1
         ? window.getComputedStyle(root).getPropertyValue('--color-primary').trim() || '#FF6E60'
@@ -56,7 +49,6 @@ export default {
       this.updateTarget(event.target)
     },
     updateTarget(target) {
-      this.updateColor(target)
       if (!(target instanceof Element)) return
       const disabled = target.closest(':disabled, [aria-disabled="true"], [inert]')
       const pointer = window.getComputedStyle(target).cursor === 'pointer'
