@@ -131,7 +131,7 @@ export default {
   grid-template-columns: repeat(3, minmax(max-content, 1fr));
   column-gap: 32px;
   max-width: 720px;
-  margin: 64px auto 24px;
+  margin: 64px auto 34px;
 }
 .pi { display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center; font-size: 16px; font-weight: 700; white-space: nowrap; text-decoration: none; }
 .pi:focus-visible { outline: 2px dashed currentColor; outline-offset: -3px; border-radius: 16px; }

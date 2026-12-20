@@ -192,6 +192,6 @@ a:hover {
   .index .titleindex { font-size: clamp(28px, 2.6vw, 36px); line-height: 1.4; text-wrap: balance; }
   .index .intro-line { display: inline; white-space: normal; }
   .index .italian-intro .intro-line.d-lg-block { display: inline !important; }
-  .index .homepage-intro { padding-bottom: 104px; }
+  .index .homepage-intro { padding-bottom: 51px; }
 }
 </style>
