@@ -48,8 +48,13 @@
         </div>
       <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
         <div class="video-frame">
-          <iframe :title="$t(&quot;Ruud Gullit enters the AC Milan Hall of Fame — video&quot;)" src="https://www.youtube-nocookie.com/embed/Rio97BMeDAw?rel=0&amp;playsinline=1" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <iframe v-if="videoStarted" :title="$t(&quot;Ruud Gullit enters the AC Milan Hall of Fame — video&quot;)" :src="videoSrc" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <button v-else type="button" class="video-poster" :aria-label="$t(&quot;Play video: Ruud Gullit enters the AC Milan Hall of Fame&quot;)" @click="playVideo">
+            <img src="https://i.ytimg.com/vi/Rio97BMeDAw/maxresdefault.jpg" alt="" loading="lazy" decoding="async">
+            <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" /></svg></span>
+          </button>
         </div>
+        <a class="video-link" href="https://www.youtube.com/watch?v=Rio97BMeDAw" target="_blank" rel="noopener">{{ $t("Watch on YouTube") }} ↗</a>
       </section>
       <ProjectNextPrevious
         thumbnail="/images/covers/next/ev-next.jpg"
@@ -66,7 +71,15 @@
 import projectContent from '~/utils/project-content'
 export default {
   name: 'AcmHallOfFame',
-  data() { return { project: projectContent['acm-hall-of-fame'], projectContent } },
+  data() { return { project: projectContent['acm-hall-of-fame'], projectContent, videoStarted: false, videoSrc: '' } },
+  methods: {
+    // Load YouTube only on request; the origin lets the player identify the site.
+    playVideo() {
+      const origin = encodeURIComponent(window.location.origin)
+      this.videoSrc = `https://www.youtube.com/embed/Rio97BMeDAw?autoplay=1&rel=0&playsinline=1&enablejsapi=1&origin=${origin}`
+      this.videoStarted = true
+    },
+  },
 }
 </script>
 
@@ -110,6 +123,62 @@ export default {
   overflow: hidden;
   border-radius: var(--radius-medium, 20px);
   background: #000;
+}
+.video-poster {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #000;
+  cursor: pointer;
+}
+.video-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+.video-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  transform: translate(-50%, -50%);
+  transition: transform 0.25s ease;
+}
+.video-play svg {
+  width: 38px;
+  height: 38px;
+  margin-left: 5px;
+  fill: #fff;
+}
+@media (hover: hover) and (pointer: fine) {
+  .video-poster:hover img { transform: scale(1.02); filter: brightness(0.9); }
+  .video-poster:hover .video-play { transform: translate(-50%, -50%) scale(1.08); }
+}
+.video-poster:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 4px;
+}
+.video-link {
+  display: block;
+  width: fit-content;
+  margin: 12px auto 0;
+  color: var(--color-primary);
+  font-size: 14px;
+  font-weight: 600;
+}
+@media (prefers-reduced-motion: reduce) {
+  .video-poster img, .video-play { transition: none; }
 }
 .video-frame iframe {
   display: block;
@@ -194,6 +263,15 @@ export default {
   .cover-mobile {
     margin-top: 40px;
     margin-bottom: 16px;
+  }
+  .video-play {
+    width: 60px;
+    height: 60px;
+  }
+  .video-play svg {
+    width: 28px;
+    height: 28px;
+    margin-left: 4px;
   }
   .image-credits {
     width: calc(100% - 16px);
