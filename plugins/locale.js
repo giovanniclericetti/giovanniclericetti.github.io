@@ -10,14 +10,16 @@ export default (_, inject) => {
       if (!isLanguage(language)) return
       state.language = language
       if (process.client) {
-        try { window.localStorage.setItem(languageStorageKey, language) } catch (_) {}
+        // Session only: every new visit starts in English.
+        try { window.sessionStorage.setItem(languageStorageKey, language) } catch (_) {}
         Vue.nextTick(() => window.dispatchEvent(new Event('resize')))
       }
     },
     restore() {
       if (!process.client) return
       try {
-        const saved = window.localStorage.getItem(languageStorageKey)
+        window.localStorage.removeItem(languageStorageKey)
+        const saved = window.sessionStorage.getItem(languageStorageKey)
         if (isLanguage(saved)) locale.setLanguage(saved)
       } catch (_) {}
     },
