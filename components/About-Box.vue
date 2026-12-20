@@ -91,7 +91,7 @@ export default {
         { song: "Rockstar", singer: "Sfera Ebbasta", href: "https://open.spotify.com/intl-it/track/3js3wKPw8VxBWtcXtwyUnA?si=59de8edffe524d5b" },
         { song: "Mi Sento Vivo", singer: "Gianni Bismark", href: "https://open.spotify.com/intl-it/track/1c1OvbTdYjo1MJ3DhYn8P5?si=8c955201e1d4472f" },
         { song: "Vetri Neri", singer: "Capo Plaza, Anna", href: "https://open.spotify.com/intl-it/track/1K9qAxGT4cWUicf2OezSen?si=9902d4f64016412b" },
-        { song: "Nord sud ovest est", singer: "883", href: "https://open.spotify.com/intl-it/track/7F54orEV7IMKtKG5X9Ig9y?si=23e1797278a84091" }
+        { song: "Nord Sud Ovest Est", singer: "883", href: "https://open.spotify.com/intl-it/track/7F54orEV7IMKtKG5X9Ig9y?si=23e1797278a84091" }
       ]
     };
   },
