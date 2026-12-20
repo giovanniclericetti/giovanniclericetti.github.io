@@ -13,14 +13,14 @@
 <g filter="url(#pi-outline)"><g class="art">
   <g class="drawing" transform="rotate(-7 60 60)">
     <path class="color" d="M21 27Q49 25 83 27L82 75Q49 77 21 75Z"/>
-    <g stroke-width="4.0">
+    <g stroke-width="3.38">
       <path d="M15 21H27V33H15Z M77 21H89V33H77Z M15 69H27V81H15Z M76 69H88V81H76Z"/>
     </g>
-    <rect class="shape" x="39" y="44" width="0" height="0" rx="3" fill="#ff5971" stroke-width="4.0"/>
-    <path class="handles" stroke-width="3.6" d="M34 39H44V49H34Z M78 39H88V49H86Z M34 71H44V81H34Z M78 71H88V81H78Z"/>
+    <rect class="shape" x="39" y="44" width="0" height="0" rx="3" fill="#ff5971" stroke-width="3.38"/>
+    <path class="handles" stroke-width="3.04" d="M34 39H44V49H34Z M78 39H88V49H86Z M34 71H44V81H34Z M78 71H88V81H78Z"/>
     <g class="pointer">
-      <path stroke="white" stroke-width="9.6" d="M39 44L47 91L57 79L69 96L80 88L67 72L84 69Z"/>
-      <path fill="white" stroke-width="4.48" d="M39 44L47 91L57 79L69 96L80 88L67 72L84 69Z"/>
+      <path stroke="white" stroke-width="8.11" d="M39 44L47 91L57 79L69 96L80 88L67 72L84 69Z"/>
+      <path fill="white" stroke-width="3.78" d="M39 44L47 91L57 79L69 96L80 88L67 72L84 69Z"/>
     </g>
   </g>
 </g></g></svg>
@@ -31,9 +31,9 @@
 <g filter="url(#pi-outline)"><g class="art"><g transform="rotate(5 60 60)">
   <g class="postcard">
     <g transform="rotate(-5 60 45)">
-      <rect x="36" y="29" width="48" height="34" rx="3.5" stroke-width="3.68"/>
-      <path d="M44 39L59 39M44 46L55 46" stroke-width="2.96"/>
-      <rect x="67" y="35" width="10" height="11" rx="1.5" fill="#ffb24e" stroke-width="2.4"/>
+      <rect x="36" y="29" width="48" height="34" rx="3.5" stroke-width="3.11"/>
+      <path d="M44 39L59 39M44 46L55 46" stroke-width="2.5"/>
+      <rect x="67" y="35" width="10" height="11" rx="1.5" fill="#ffb24e" stroke-width="2.03"/>
     </g>
   </g>
   <path d="M25 57H95V95Q95 101 89 101H31Q25 101 25 95Z"/>
@@ -57,14 +57,14 @@
     <g class="deck">
       <path d="M34 64V53H44V64Z M55 64V45H65V64Z"/>
       <path class="dark" d="M76 64V35H86V64Z"/>
-      <g transform="translate(84 0)" stroke-width="3.2">
+      <g transform="translate(84 0)" stroke-width="2.7">
         <path fill="#ff6171" d="M54 31Q60 39 66 31L76 35L83 46L74 51L72 47V65H48V47L46 51L37 46L44 35Z"/>
         <path class="line" d="M54 33Q60 44 66 33"/>
-        <path stroke-width="2.4" d="M51 46H69V54H51Z"/>
+        <path stroke-width="2.03" d="M51 46H69V54H51Z"/>
       </g>
     </g>
   </g>
-  <path class="spark line" stroke-width="4.0" d="M91 11L93 3M103 14L110 6M111 24L119 22"/>
+  <path class="spark line" stroke-width="3.38" d="M91 11L93 3M103 14L110 6M111 24L119 22"/>
 </g></g></g></svg>
       <span class="gradient">Sales Presentation</span>
     </NuxtLink>
@@ -135,8 +135,8 @@ export default {
 }
 
 /* Supplied icons: white sticker outline, ink strokes, colour and motion on hover. */
-.pi svg { width: 76px; height: 76px; overflow: visible; fill: white; stroke: var(--ink);
-  stroke-width: 4.6; stroke-linecap: round; stroke-linejoin: round;
+.pi svg { width: 90px; height: 90px; overflow: visible; fill: white; stroke: var(--ink);
+  stroke-width: 3.88; stroke-linecap: round; stroke-linejoin: round;
   filter: drop-shadow(0 3px 2px #32151c17); }
 .pi .ink { fill: var(--ink); stroke: none; }
 .pi .line { fill: none; }
