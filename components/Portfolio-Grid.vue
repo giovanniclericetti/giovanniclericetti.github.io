@@ -317,7 +317,7 @@ export default {
   flex-shrink: 0;
 }
 .random-card img { width: 25%; height: auto; border-radius: 22px; transition: transform 0.25s ease-out; }
-.random-copy { flex: 1; min-width: 0; font-size: 14px; line-height: 1.4; }
+.random-copy { flex: 1; min-width: 0; font-size: 15px; line-height: 1.4; }
 .random-title { display: block; font-size: 22px; font-weight: 700; line-height: 1.2; margin-bottom: 5px; text-wrap: balance; }
 .random-description { display: block; text-wrap: balance; }
 .random-card:focus-visible { outline: 3px solid #ff4466; outline-offset: 4px; }
@@ -336,6 +336,9 @@ export default {
   .university-column { gap: 18px; }
   .random-card { flex-direction: column; align-items: flex-start; }
   .random-card img { width: 64px; }
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .random-copy { font-size: 14px; }
 }
 @media (max-width: 767.98px) {
   .section-heading { margin-bottom: 28px; }
