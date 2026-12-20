@@ -11,9 +11,6 @@
           <div v-responsive-background="thumbnail" :data-image-src="thumbnail" class="nextcard-image" aria-hidden="true"></div>
         </div>
         <div class="nextcard-body">
-          <span class="nextcard-arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
-          </span>
           <p class="nextcard-text">{{ $t(bionext) }}</p>
         </div>
       </NuxtLink>
@@ -88,21 +85,7 @@ export default {
 .nextcard:hover .nextcard-image { transform: scale(1.05); }
 
 .nextcard-body {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 16px 8px 6px;
-}
-.nextcard-arrow {
-  flex-shrink: 0;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background: var(--color-primary);
-  color: #fff;
+  padding: 16px 10px 6px;
 }
 .nextcard-text {
   margin: 0;
@@ -110,7 +93,8 @@ export default {
   font-size: 17px;
   line-height: 1.4;
   text-align: left;
-  text-wrap: balance;
+  /* Two or three lines of similar width. */
+  text-wrap: balance !important;
 }
 
 @media (max-width: 991.98px) {
@@ -121,8 +105,7 @@ export default {
   .next-project-title h4 { font-size: 22px; line-height: 1.25; margin: 6px 0 16px; }
   .nextcard { width: 100%; padding: 11px; border-radius: 32px; }
   .nextcard-media { aspect-ratio: 16 / 9; border-radius: 23px; }
-  .nextcard-body { gap: 12px; padding: 14px 4px 4px; }
-  .nextcard-arrow { width: 36px; height: 36px; }
+  .nextcard-body { padding: 14px 6px 4px; }
   .nextcard-text { font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) {
