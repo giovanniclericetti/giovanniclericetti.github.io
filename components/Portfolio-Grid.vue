@@ -54,7 +54,7 @@ export default {
         'clivet': {
           projectname: 'Clivet Case Study',
           bio: 'Co-branded communication materials for partner initiatives.',
-          pill1: 'Partnership Marketing', pill2: 'Matchday', pillContext: 'clivet',
+          pill1: 'Partnership Marketing', pill2: 'Case Study', pillContext: 'clivet',
           thumbnail: '/images/covers/milan/clivet.png',
           coverRatio: '580 / 368',
           to: 'acm-partner-visibility#section-2',

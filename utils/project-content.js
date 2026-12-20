@@ -82,7 +82,7 @@ export default {
     "bio": "A case study of a partner activation: from the poll on the AC Milan website to the live celebration at the stadium.",
     "intro": "A case study of a partner activation: from the **poll on the AC Milan website** to the **live celebration at the stadium**.",
     "pill1": "Partnership Marketing",
-    "pill2": "Activations",
+    "pill2": "Case Study",
     "sections": [
       {
         "title": "The start: cards and poll",
