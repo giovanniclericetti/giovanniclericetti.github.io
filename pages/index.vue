@@ -20,6 +20,25 @@
       <span class="intro-line">di <strong>Comunicazione Visiva</strong> e <strong>Partnership Commerciali</strong>.</span>
     </h1>
 
+    <nav class="expertise-links" aria-label="Design expertise">
+      <a href="#university-projects" class="expertise-link">
+        <span class="expertise-tile" aria-hidden="true"></span>
+        <span class="gradient">Visual &amp; Branding</span>
+      </a>
+      <NuxtLink to="/acmilan" class="expertise-link">
+        <span class="expertise-tile" aria-hidden="true"></span>
+        <span class="gradient">Sales Presentation</span>
+      </NuxtLink>
+      <NuxtLink to="/acm-partner-visibility" class="expertise-link">
+        <span class="expertise-tile" aria-hidden="true"></span>
+        <span class="gradient">Partner Integration</span>
+      </NuxtLink>
+      <a href="#university-projects" class="expertise-link">
+        <span class="expertise-tile" aria-hidden="true"></span>
+        <span class="gradient">Digital Design</span>
+      </a>
+    </nav>
+
   </div>
 
 <PortfolioGrid class="mb-5"/>
@@ -173,5 +192,34 @@ a:hover {
 
 @media (max-width: 359.98px) {
   .index .italian-intro > span > .intro-link-word { white-space: normal; }
+}
+
+.expertise-links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  max-width: 800px;
+  margin: 64px auto 24px;
+}
+.expertise-link { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; font-size: 16px; font-weight: 700; }
+.expertise-tile { width: 90px; height: 72px; border-radius: 13px; background: #e2e2e2; transition: transform 0.3s ease; }
+.expertise-link:focus-visible { outline: 3px solid #ff4466; outline-offset: 6px; border-radius: 13px; }
+@media (hover: hover) and (pointer: fine) {
+  .expertise-link:hover .expertise-tile { transform: scale(1.05); }
+}
+@media (min-width: 992px) {
+  .index .titleindex { font-size: clamp(30px, 2.85vw, 40px); line-height: 1.4; text-wrap: balance; }
+  .index .intro-line { display: inline; white-space: normal; }
+  .index .italian-intro .intro-line.d-lg-block { display: inline !important; }
+  .index .homepage-intro { padding-bottom: 104px; }
+}
+@media (max-width: 767.98px) {
+  .expertise-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; margin: 32px auto 8px; }
+  .expertise-link { font-size: 14px; }
+  .expertise-tile { width: 76px; height: 60px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .expertise-tile { transition: none; }
+  .expertise-link:hover .expertise-tile { transform: none; }
 }
 </style>

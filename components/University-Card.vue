@@ -3,7 +3,7 @@
     <NuxtLink :to="'/' + project.to" class="university-link">
       <div class="university-cover" :style="{ aspectRatio: coverRatio }">
         <div v-responsive-background="project.thumbnail" v-parallax
-             :data-image-src="project.thumbnail" data-parallax-image
+             :data-image-src="project.thumbnail" data-parallax-image data-parallax-travel="32"
              class="university-image" aria-hidden="true"></div>
       </div>
       <div class="university-copy">
@@ -44,21 +44,23 @@ export default {
   border-radius: 32px;
   padding: 11px;
   min-width: 0;
+  flex: 1 0 auto;
 }
-.university-link { display: block; color: #222; border-radius: 23px; }
+.university-link { display: flex; flex-direction: column; height: 100%; color: #222; border-radius: 23px; }
 .university-link:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 5px; }
-.university-cover { position: relative; overflow: hidden; border-radius: 23px; }
+.university-cover { position: relative; overflow: hidden; border-radius: 23px; flex: 1 0 auto; }
 .university-image {
   position: absolute;
   inset: 0;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  transition: transform 0.5s ease-in-out;
 }
 .university-copy { padding: 22px 8px 12px; }
 .university-copy h3 {
   color: var(--color-primary);
-  font-size: clamp(20px, 2vw, 26px);
+  font-size: clamp(20px, 1.8vw, 24px);
   font-weight: 700;
   line-height: 1.15;
   margin: 0 0 6px;
@@ -73,6 +75,13 @@ export default {
   line-height: 1.2;
   border-radius: 999px;
   padding: 5px 10px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .university-link:hover .university-image { transform: scale(1.04); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .university-image { transition: none; }
+  .university-link:hover .university-image { transform: none; }
 }
 @media (min-width: 768px) and (max-width: 991.98px) {
   .university-card { padding: 8px; border-radius: 24px; }

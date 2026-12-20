@@ -29,7 +29,7 @@ function update(el) {
     window.innerWidth >= 992 &&
     window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
     !window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      ? 64
+      ? Number(el.dataset.parallaxTravel || 64)
       : 0
   // Supersample desktop artwork so small lettering and cover details stay crisp.
   const pixelRatio = Math.max(

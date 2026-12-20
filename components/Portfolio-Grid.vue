@@ -1,6 +1,6 @@
 <template>
   <div class="portfolio-sections">
-    <section class="milan-section" aria-labelledby="milan-heading">
+    <section id="milan-projects" class="milan-section" aria-labelledby="milan-heading">
       <header class="section-heading">
         <h2 id="milan-heading">{{ italian ? 'Progetti selezionati AC Milan' : 'AC Milan Selected Projects' }}</h2>
         <p>{{ italian
@@ -9,13 +9,13 @@
       </header>
       <div class="milan-grid">
         <div v-for="(key, index) in ['milan', 'milan2', 'milan3']" :key="key">
-          <PortfolioCard v-bind="projects[key]" :class="['acmilan', 'acmilan2', 'acmilan3'][index]" class="d-none d-lg-block" />
-          <PortfolioCard v-bind="projects[key]" :class="['acmilan', 'acmilan2', 'acmilan3'][index]" class="d-lg-none" mobile-layout />
+          <PortfolioCard v-bind="projects[key]" :class="[projects[key].class, ['acmilan', 'acmilan2', 'acmilan3'][index]]" class="d-none d-lg-block" />
+          <PortfolioCard v-bind="projects[key]" :class="[projects[key].class, ['acmilan', 'acmilan2', 'acmilan3'][index]]" class="d-lg-none" mobile-layout />
         </div>
       </div>
     </section>
 
-    <section class="university-section" aria-labelledby="university-heading">
+    <section id="university-projects" class="university-section" aria-labelledby="university-heading">
       <header class="section-heading">
         <h2 id="university-heading" class="gradient">{{ italian ? 'Progetti universitari e personali' : 'University and Passion Projects' }}</h2>
         <p>{{ italian
@@ -291,7 +291,7 @@ export default {
   max-width: 760px;
 }
 .section-heading h2 {
-  font-size: clamp(28px, 3vw, 36px);
+  font-size: clamp(28px, 2.4vw, 32px);
   font-weight: 700;
   margin-bottom: 20px;
   margin-inline: auto;
@@ -301,6 +301,7 @@ export default {
 .milan-grid { align-items: start; }
 .university-section { margin-top: 80px; padding-bottom: 64px; }
 .university-column { display: flex; flex-direction: column; gap: 26px; min-width: 0; }
+.milan-section, .university-section { scroll-margin-top: 100px; }
 .random-card {
   display: flex;
   align-items: center;
@@ -313,11 +314,19 @@ export default {
   color: #222;
   cursor: pointer;
   width: 100%;
+  flex-shrink: 0;
 }
-.random-card img { width: 25%; height: auto; border-radius: 22px; }
+.random-card img { width: 25%; height: auto; border-radius: 22px; transition: transform 0.5s ease-in-out; }
 .random-copy { flex: 1; min-width: 0; font-size: 14px; line-height: 1.4; }
 .random-title { display: block; font-size: 22px; font-weight: 700; line-height: 1.2; margin-bottom: 5px; }
 .random-card:focus-visible { outline: 3px solid #ff4466; outline-offset: 4px; }
+@media (hover: hover) and (pointer: fine) {
+  .random-card:hover img { transform: scale(1.04); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .random-card img { transition: none; }
+  .random-card:hover img { transform: none; }
+}
 .biowhite { --color-secondary: white; }
 .biodark { --color-secondary: #222; }
 @media (max-width: 991.98px) {

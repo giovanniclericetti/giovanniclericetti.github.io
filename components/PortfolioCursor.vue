@@ -41,7 +41,7 @@ export default {
     updateColor(target) {
       const page = this.$parent.$refs.page
       const card = this.$route.path === '/' && target instanceof Element
-        ? target.closest('.projectcard')
+        ? target.closest('.projectcard, .university-card, .random-card')
         : null
       if (card) {
         this.color = '#FFFFFF'

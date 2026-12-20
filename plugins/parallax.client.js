@@ -1,7 +1,7 @@
 import Vue from 'vue'
 import { imageInfo } from '~/utils/portfolio-images'
 
-// Every image travels 64px while crossing the viewport, regardless of its crop.
+// Images can opt into a gentler movement; existing projects keep 64px travel.
 const TRAVEL = 64
 const entries = new Map()
 let frame = 0
@@ -40,7 +40,7 @@ function render() {
     const original = imageInfo(el.dataset.imageSrc)
     const naturalWidth = original ? original.width : entry.image.naturalWidth
     const naturalHeight = original ? original.height : entry.image.naturalHeight
-    const travel = enabled ? TRAVEL : 0
+    const travel = enabled ? Number(el.dataset.parallaxTravel || TRAVEL) : 0
     // Reserve enough image above and below the frame even for wide photographs.
     const scale = Math.max(
       width / naturalWidth,
