@@ -17,6 +17,9 @@
           <h4 aria-level="2" id="section-0">{{ $t("Christmas Party 2026", "acm-branded-events.sections.0.title") }}</h4>
           <p><RichText :text="project.sections[0].description" /></p>
         </div>
+        <div class="linkedin-frame">
+          <iframe :title="$t(&quot;Christmas Party 2026 — video&quot;)" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7539668787382534144?compact=1" loading="lazy" allowfullscreen></iframe>
+        </div>
         <div class="gallery-row" style="--columns: 0.92fr 1.32fr 0.7fr">
           <div v-responsive-background="'/images/acm-branded-events/christmas-entrance.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/christmas-entrance.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Branded screens at the Christmas party entrance&quot;)" style="--image-ratio: 0.92"></div>
           <div v-responsive-background="'/images/acm-branded-events/christmas-welcome-portal.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/christmas-welcome-portal.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Welcome portal at the Partner Christmas Gathering&quot;)" style="--image-ratio: 1.32"></div>
@@ -115,6 +118,22 @@ export default {
   pointer-events: none;
 }
 
+.linkedin-frame {
+  width: 100%;
+  max-width: 504px;
+  aspect-ratio: 504 / 399;
+  margin: 0 auto 48px;
+  overflow: hidden;
+  border-radius: var(--radius-medium, 20px);
+  background: #fff;
+}
+.linkedin-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 .image-credits {
   text-align: center;
   margin-top: 16px;
@@ -201,6 +220,9 @@ export default {
   }
   .gallery-image.mobile-hidden {
     display: none;
+  }
+  .linkedin-frame {
+    margin-bottom: 16px;
   }
   .branded-events-page ::v-deep .subtitle,
   .section-copy {
