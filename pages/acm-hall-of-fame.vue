@@ -55,7 +55,7 @@
         thumbnail="/images/covers/next/ev-next.jpg"
         class="column card-large biowhite acmilan3"
         to="/acmilan3"
-        nextproject="Stadium &amp; Matchday"
+        nextproject="Stadium Experience"
       :pill1="projectContent.acmilan3.pill1" :pill2="projectContent.acmilan3.pill2" :pill3="projectContent.acmilan3.pill3" :bionext="projectContent.acmilan3.bio" />
     </div>
     <PortfolioFooter />
