@@ -9,9 +9,8 @@
   <div class="homepage-intro">
 
     <h1 v-if="$locale.state.language === 'en'" class="titleindex">
-      <span class="intro-line">{{ $t("Hey! I'm Giovanni, a ") }}<span class="name gradient">{{ $t("Visual Designer") }}</span>{{ $t(" working in the") }}</span>
-      <span class="intro-line">{{ $t("sports industry. I currently work with ") }}<a class="hover-a-underline-animation" href="https://www.acmilan.com/">AC Milan</a>{{ $t(", focusing") }}</span>
-      <span class="intro-line">on <strong>brand communication</strong> and <strong>commercial partnerships</strong>.</span>
+      <span>Hey! I'm Giovanni, a <strong class="name gradient">Visual Designer</strong></span><br>
+      <span>working in the Sports Industry, focusing on Brand Communication and Commercial Partnerships.</span>
     </h1>
     <h1 v-else class="titleindex italian-intro">
       <span class="d-lg-none">Ciao! Sono Giovanni, <span class="name gradient">Visual</span><br><span class="intro-link-word"><span class="name gradient">Designer</span> nel Mondo dello Sport.</span></span>
@@ -208,7 +207,7 @@ a:hover {
   .expertise-link:hover .expertise-tile { transform: scale(1.05); }
 }
 @media (min-width: 992px) {
-  .index .titleindex { font-size: clamp(30px, 2.85vw, 40px); line-height: 1.4; text-wrap: balance; }
+  .index .titleindex { font-size: clamp(28px, 2.6vw, 36px); line-height: 1.4; text-wrap: balance; }
   .index .intro-line { display: inline; white-space: normal; }
   .index .italian-intro .intro-line.d-lg-block { display: inline !important; }
   .index .homepage-intro { padding-bottom: 104px; }

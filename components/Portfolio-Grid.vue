@@ -296,7 +296,7 @@ export default {
   margin-bottom: 20px;
   margin-inline: auto;
 }
-#main-content .section-heading p { font-size: 16px; line-height: 1.5; margin: 0; text-wrap: balance; }
+#main-content .section-heading p { font-size: 16px; line-height: 1.4; margin: 0; text-wrap: balance; }
 .milan-grid, .university-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
 .milan-grid { align-items: start; }
 .university-section { margin-top: 80px; padding-bottom: 64px; }
