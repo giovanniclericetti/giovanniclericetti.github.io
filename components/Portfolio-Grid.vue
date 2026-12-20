@@ -316,7 +316,7 @@ export default {
   width: 100%;
   flex-shrink: 0;
 }
-.random-card img { width: 25%; height: auto; border-radius: 22px; transition: transform 0.5s ease-in-out; }
+.random-card img { width: 25%; height: auto; border-radius: 22px; transition: transform 0.25s ease-out; }
 .random-copy { flex: 1; min-width: 0; font-size: 14px; line-height: 1.4; }
 .random-title { display: block; font-size: 22px; font-weight: 700; line-height: 1.2; margin-bottom: 5px; }
 .random-card:focus-visible { outline: 3px solid #ff4466; outline-offset: 4px; }

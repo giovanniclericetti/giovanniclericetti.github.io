@@ -55,7 +55,7 @@ export default {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  transition: transform 0.5s ease-in-out;
+  transition: transform 0.25s ease-out;
 }
 .university-copy { padding: 22px 8px 12px; }
 .university-copy h3 {
