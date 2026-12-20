@@ -2,9 +2,9 @@
   <div class="portfolio-sections">
     <section id="milan-projects" class="milan-section" aria-labelledby="milan-heading">
       <header class="section-heading">
-        <h2 id="milan-heading">{{ italian ? 'Progetti selezionati AC Milan' : 'AC Milan Selected Projects' }}</h2>
+        <h2 id="milan-heading">AC Milan — Selected Projects</h2>
         <p>{{ italian
-          ? 'Lavorare per un club come AC Milan mi ha portato a esplorare diverse aree del design sportivo, dal branding per i partner alle presentazioni commerciali, agli eventi e al matchday. Ecco una selezione dei miei lavori.'
+          ? "Lavorare per un club come l'AC Milan mi ha portato a progettare su tanti fronti: dal branding per i partner alle presentazioni commerciali, fino agli eventi e al matchday. Ecco una selezione dei progetti che ho seguito."
           : "Working for a club like AC Milan has taken me across many areas of sports design, from partner branding and commercial decks to events and matchday. Here's a selection of the work I've done." }}</p>
       </header>
       <div class="milan-grid">
@@ -18,7 +18,7 @@
       <header class="section-heading">
         <h2 id="university-heading" class="gradient">{{ italian ? 'Progetti universitari e personali' : 'University and Passion Projects' }}</h2>
         <p>{{ italian
-          ? 'All’università ho allenato lo sguardo alla struttura, alla composizione e al dettaglio grafico, attraverso progetti per i corsi del Politecnico di Milano e altri nati per pura passione. Eccone alcuni.'
+          ? "All'università ho allenato l'occhio per l'ordine, la composizione e la grafica, tra progetti per i corsi del Politecnico di Milano e lavori nati per passione. Eccone alcuni."
           : 'At university I trained my eye for structure, composition and graphic detail, through projects for Politecnico di Milano courses and others born out of pure passion. Here are a few.' }}</p>
       </header>
       <div class="university-grid">
