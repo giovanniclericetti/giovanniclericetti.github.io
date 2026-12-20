@@ -4,7 +4,7 @@
       <div class="extras-box tools-box">
         <h4 class="tools-title">{{ $t("Tools I use everyday") }}</h4>
         <ul class="tools-stack">
-          <li v-for="(app, index) in apps" :key="app.name" class="tool" :style="{ '--i': index - (apps.length - 1) / 2, '--r': app.rotate + 'deg' }">
+          <li v-for="(app, index) in apps" :key="app.name" class="tool" :style="{ '--i': index - (apps.length - 1) / 2, '--r': app.rotate + 'deg', zIndex: app.z }">
             <img :src="app.src" :alt="app.name" width="120" height="120" draggable="false" />
           </li>
         </ul>
@@ -29,7 +29,7 @@
             </div>
           </div>
         </div>
-        <p class="photos-caption">{{ $t("A few memories from uni and AC Milan") }}</p>
+        <p class="photos-caption">{{ $t("A few Memories from Uni and AC Milan") }}</p>
       </div>
     </div>
   </div>
@@ -44,10 +44,10 @@ export default {
   data() {
     return {
       apps: [
-        { name: 'Keynote', src: '/images/aboutme/apps/keynote.png', rotate: -10 },
-        { name: 'Figma', src: '/images/aboutme/apps/figma.png', rotate: -4 },
-        { name: 'Adobe Illustrator', src: '/images/aboutme/apps/illustrator.png', rotate: 5 },
-        { name: 'ChatGPT', src: '/images/aboutme/apps/chatgpt.png', rotate: 11 },
+        { name: 'Keynote', src: '/images/aboutme/apps/keynote.png', rotate: -10, z: 2 },
+        { name: 'Figma', src: '/images/aboutme/apps/figma.png', rotate: -4, z: 4 },
+        { name: 'Adobe Illustrator', src: '/images/aboutme/apps/illustrator.png', rotate: 5, z: 3 },
+        { name: 'ChatGPT', src: '/images/aboutme/apps/chatgpt.png', rotate: 11, z: 1 },
       ],
       photos: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/images/aboutme/photos/${n}.png`),
       dragging: false,
@@ -57,6 +57,7 @@ export default {
   mounted() {
     this.offset = 0
     this.velocity = -AUTO_SPEED
+    this.direction = -1 // -1 drifts left, 1 drifts right; a drag sets it
     this.reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     this.measure()
     window.addEventListener('resize', this.measure)
@@ -78,7 +79,7 @@ export default {
       if (!this.groupWidth) this.measure()
       if (!this.dragging) {
         // Ease back to the automatic drift (slower while hovered) after a fling.
-        const target = this.reduced ? 0 : this.hover ? -AUTO_SPEED * 0.35 : -AUTO_SPEED
+        const target = this.reduced ? 0 : this.direction * AUTO_SPEED * (this.hover ? 0.35 : 1)
         this.velocity += (target - this.velocity) * Math.min(1, FRICTION * dt)
         this.offset += this.velocity * dt
       }
@@ -98,6 +99,7 @@ export default {
       this.pointerX = event.clientX
       this.pointerT = performance.now()
       this.dragVelocity = 0
+      this.dragDistance = 0
       this.$refs.viewport.setPointerCapture(event.pointerId)
     },
     onMove(event) {
@@ -106,6 +108,7 @@ export default {
       const dx = event.clientX - this.pointerX
       const dt = Math.max(1, now - this.pointerT) / 1000
       this.offset += dx
+      this.dragDistance += dx
       this.dragVelocity = this.dragVelocity * 0.6 + (dx / dt) * 0.4
       this.pointerX = event.clientX
       this.pointerT = now
@@ -117,16 +120,21 @@ export default {
       // Throw: the release speed carries on and decays back to the drift.
       const stale = performance.now() - this.pointerT > 80
       this.velocity = stale ? 0 : Math.max(-3000, Math.min(3000, this.dragVelocity))
+      // Keep drifting the way the photos were last pushed.
+      if (!stale && Math.abs(this.dragVelocity) > 20) this.direction = Math.sign(this.dragVelocity)
+      else if (Math.abs(this.dragDistance) > 4) this.direction = Math.sign(this.dragDistance)
     },
   },
 }
 </script>
 
 <style scoped>
-.about-extras-wrap { padding: 0; margin-top: 20px; }
+/* The About sections are spaced by a flex gap: pull these boxes up so they sit
+   at the same 20px (16px on smaller screens) as the tiles of the block above. */
+.about-extras-wrap { padding: 0; margin-top: -60px; }
 .about-extras {
   display: grid;
-  grid-template-columns: 41.666667% minmax(0, 1fr);
+  grid-template-columns: 31.7% minmax(0, 1fr);
   gap: 20px;
 }
 .extras-box {
@@ -160,9 +168,10 @@ export default {
   list-style: none;
 }
 .tool {
-  width: 80px;
-  height: 80px;
-  margin: 0 -14px;
+  position: relative;
+  width: 72px;
+  height: 72px;
+  margin: 0 -12px;
   transform: rotate(var(--r));
   transition: transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1), margin 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
@@ -177,12 +186,12 @@ export default {
 }
 /* Hover: the stack fans out, straightens and grows; the icon under the cursor pops a little more. */
 .tools-box:hover .tool {
-  margin: 0 8px;
-  transform: rotate(calc(var(--r) * 0.3)) translateY(-6px) scale(1.12);
+  margin: 0 3px;
+  transform: rotate(calc(var(--r) * 0.3)) translateY(-6px) scale(1.1);
 }
 .tools-box:hover .tool:hover {
-  transform: rotate(0deg) translateY(-12px) scale(1.25);
-  z-index: 1;
+  transform: rotate(0deg) translateY(-12px) scale(1.2);
+  z-index: 5 !important;
 }
 
 /* Photos */
@@ -208,7 +217,7 @@ export default {
 }
 .photo-card {
   flex: none;
-  height: 170px;
+  height: 150px;
   aspect-ratio: 343 / 258;
   border-radius: 22px;
   overflow: hidden;
@@ -218,8 +227,8 @@ export default {
   margin: 0;
   color: #666;
   font-family: 'Bricolage Grotesque', sans-serif;
-  font-size: 16px;
-  font-weight: 600;
+  font-size: 18px;
+  font-weight: 700;
   text-align: center;
   pointer-events: none;
 }
@@ -233,14 +242,15 @@ export default {
 
 @media (max-width: 767.98px) {
   .tools-title { font-size: 20px; text-align: center; }
+  .photos-caption { font-size: 16px; }
   .tool { width: 64px; height: 64px; margin: 0 -10px; }
   .tools-box:hover .tool { margin: 0 6px; }
 }
 @media (max-width: 991.98px) {
-  .about-extras-wrap { margin-top: 16px; }
+  .about-extras-wrap { margin-top: -32px; }
   .about-extras { grid-template-columns: 1fr; gap: 16px; }
   .extras-box { height: 210px; border-radius: var(--radius-medium, 23px); }
-  .photo-card { height: 140px; border-radius: 18px; }
+  .photo-card { height: 125px; border-radius: 18px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .tool { transition: none; }
