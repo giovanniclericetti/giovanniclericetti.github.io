@@ -552,6 +552,14 @@
     "sha256": "68750238a42b43c183900d82fdcc6574a378ca7ce628427f7c1ee81b8eae68c0"
   },
   {
+    "src": "/images/covers/milan/stadium-matchday.jpg",
+    "bytes": 370835,
+    "width": 1600,
+    "height": 1108,
+    "format": "jpeg",
+    "sha256": "722ab0e82169be0c2f9075d209412055df76ef872b0688cdf00842650d7defec"
+  },
+  {
     "src": "/images/covers/sm/acm_sm.svg",
     "bytes": 369769,
     "width": 565,
@@ -574,6 +582,14 @@
     "height": 1934,
     "format": "png",
     "sha256": "17b4730a2dd984b0f7f439dd61a3ee2f4925034e5d6b99e48709d6049b45e8d3"
+  },
+  {
+    "src": "/images/covers/milan/hall-of-fame.jpg",
+    "bytes": 350834,
+    "width": 1600,
+    "height": 1468,
+    "format": "jpeg",
+    "sha256": "4ccafddadd617799e646bc0d3e72094c0f3a47c21e868664ef70151d3c90266c"
   },
   {
     "src": "/images/aboutme/ribbon/4.png",
@@ -656,6 +672,14 @@
     "sha256": "b05eec65a0b102df6b3757ff2b25a72d7eda2d908fdebc53b11ce4a9a9a024fb"
   },
   {
+    "src": "/images/covers/milan/clivet.png",
+    "bytes": 313933,
+    "width": 580,
+    "height": 368,
+    "format": "png",
+    "sha256": "744089be2f6de7db246c0851351e2821f74a7e1157a26e9b46eec67f82410bbe"
+  },
+  {
     "src": "/images/sourdata/sourdata_11.png",
     "bytes": 310302,
     "width": 1090,
@@ -694,6 +718,14 @@
     "height": 1397,
     "format": "jpeg",
     "sha256": "b21bc71332e066ba34846aaab61d71cc3dec101fc57b98b9485498f052daa03c"
+  },
+  {
+    "src": "/images/covers/milan/branded-events.jpg",
+    "bytes": 295136,
+    "width": 1247,
+    "height": 885,
+    "format": "jpeg",
+    "sha256": "04cb423abe8766ffa9c56edf7e41ebd3d30306f45bb9a8674dedcf04d9702325"
   },
   {
     "src": "/images/avi/avi2.jpg",
@@ -758,6 +790,14 @@
     "height": 2109,
     "format": "jpeg",
     "sha256": "9b186eec572167be2b3cf7122111b944634b3422e25f9e2d3484eeaf3d5e68ab"
+  },
+  {
+    "src": "/images/covers/milan/commercial-presentation.png",
+    "bytes": 263260,
+    "width": 580,
+    "height": 530,
+    "format": "png",
+    "sha256": "e6ff7eb48501165e859fef7f34ed1da5d7321dcd961e1048b0993051e9bab29e"
   },
   {
     "src": "/images/disruptive/disruptive7.jpg",
@@ -838,6 +878,14 @@
     "height": 1260,
     "format": "jpeg",
     "sha256": "ecd2e0f6e5cf74eeb04ea1e9c3a4afb2a0c5a031051b9cfcee36838451f1d312"
+  },
+  {
+    "src": "/images/covers/milan/partner-visibility.jpg",
+    "bytes": 238940,
+    "width": 1600,
+    "height": 1559,
+    "format": "jpeg",
+    "sha256": "ac6cd37368fe3073e656f775e50f9b60a4fff31d9bb865e2139669bb17da7711"
   },
   {
     "src": "/images/carachioggia/carachioggia15.jpg",

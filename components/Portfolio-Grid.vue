@@ -8,9 +8,8 @@
           : "Working for a club like AC Milan has taken me across many areas of sports design, from partner branding and commercial decks to events and matchday. Here's a selection of the work I've done." }}</p>
       </header>
       <div class="milan-grid">
-        <div v-for="(key, index) in ['milan', 'milan2', 'milan3']" :key="key">
-          <PortfolioCard v-bind="projects[key]" :class="[projects[key].class, ['acmilan', 'acmilan2', 'acmilan3'][index]]" class="d-none d-lg-block" />
-          <PortfolioCard v-bind="projects[key]" :class="[projects[key].class, ['acmilan', 'acmilan2', 'acmilan3'][index]]" class="d-lg-none" mobile-layout />
+        <div v-for="(column, index) in milanColumns" :key="index" class="milan-column">
+          <UniversityCard v-for="key in column" :key="key" :project="milanProjects[key]" :class="key" />
         </div>
       </div>
     </section>
@@ -43,41 +42,57 @@ export default {
   name: "PortfolioGrid",
   data() {
     return {
-      projects: {
-
-        milan3: {
-          bio: projectContent.acmilan3.bio,
-          pill1: projectContent.acmilan3.pill1,
-          pill2: projectContent.acmilan3.pill2,
-          pill3: projectContent.acmilan3.pill3,
-          projectType: 'Work Experience',
-          fullResolution: true,
-          title: 'ACM Events & Matchday',
-          projectname: 'ACM Events & Matchday',
-          thumbnail: '/images/acm-partner-visibility/acm3.png',
-          mobileThumbnail: '/images/mobile/events-card.webp',
-          class: 'column card-extralarge biowhite',
-          to: "acmilan3",
-          workInProgress: false,
-        },
-
-
-        milan2: {
+      milanProjects: {
+        'partner-visibility': {
+          projectname: 'Partner Visibility',
           bio: projectContent['acm-partner-visibility'].bio,
-          pill1: projectContent['acm-partner-visibility'].pill1,
-          pill2: projectContent['acm-partner-visibility'].pill2,
-          pill3: projectContent['acm-partner-visibility'].pill3,
-          projectType: 'Work Experience',
-          fullResolution: true,
-          title: 'ACM Partner Visibility',
-          projectname: 'ACM Partner Visibility',
-          thumbnail: '/images/acm-partner-visibility/acm2-card.png',
-          mobileThumbnail: '/images/acm-partner-visibility/acm2_sm.png',
-          class: 'column card-medium biowhite',
-          to: "acm-partner-visibility",
-          workInProgress: false,
+          pill1: projectContent['acm-partner-visibility'].pill1, pill2: projectContent['acm-partner-visibility'].pill2, pill3: projectContent['acm-partner-visibility'].pill3,
+          thumbnail: '/images/covers/milan/partner-visibility.jpg',
+          coverRatio: '631 / 615',
+          to: 'acm-partner-visibility',
         },
-
+        'clivet': {
+          projectname: 'Clivet Case Study',
+          bio: 'Co-branded communication materials for partner initiatives.',
+          pill1: 'Branding', pill2: 'Partnerships',
+          thumbnail: '/images/covers/milan/clivet.png',
+          coverRatio: '580 / 368',
+          to: 'acm-partner-visibility#section-2',
+        },
+        'stadium-matchday': {
+          projectname: 'Stadium & Matchday',
+          bio: projectContent.acmilan3.bio,
+          pill1: projectContent.acmilan3.pill1, pill2: projectContent.acmilan3.pill2, pill3: projectContent.acmilan3.pill3,
+          thumbnail: '/images/covers/milan/stadium-matchday.jpg',
+          coverRatio: '631 / 437',
+          to: 'acmilan3#section-2',
+        },
+        'commercial-presentation': {
+          projectname: 'Commercial Presentation',
+          bio: projectContent.acmilan.bio,
+          pill1: projectContent.acmilan.pill1, pill2: projectContent.acmilan.pill2, pill3: projectContent.acmilan.pill3,
+          thumbnail: '/images/covers/milan/commercial-presentation.png',
+          coverRatio: '580 / 530',
+          to: 'acmilan',
+        },
+        'hall-of-fame': {
+          projectname: 'Emirates Hall of Fame',
+          bio: 'Visual assets and installations for ceremonies and Emirates activations.',
+          pill1: 'Branding', pill2: 'Activations',
+          thumbnail: '/images/covers/milan/hall-of-fame.jpg',
+          coverRatio: '631 / 579',
+          to: 'acmilan3#section-2',
+        },
+        'branded-events': {
+          projectname: 'Branded Events',
+          bio: 'Visual materials and branded setups for corporate events and partner initiatives.',
+          pill1: 'Branding', pill2: 'Activations',
+          thumbnail: '/images/covers/milan/branded-events.jpg',
+          coverRatio: '631 / 448',
+          to: 'acmilan3#section-1',
+        },
+      },
+      projects: {
 
         avi: {
           bio: projectContent.audiovisualidentity.bio,
@@ -92,22 +107,6 @@ export default {
           category: ['coding', 'ux-ui', 'branding', 'graphic'],
           class: 'column card-small biowhite',
           to: "audiovisualidentity",
-        },
-
-        milan: {
-          bio: projectContent.acmilan.bio,
-          pill1: projectContent.acmilan.pill1,
-          pill2: projectContent.acmilan.pill2,
-          pill3: projectContent.acmilan.pill3,
-          projectType: 'Work Experience',
-          fullResolution: true,
-          title: 'ACM Commercial Decks',
-          projectname: 'ACM Commercial Decks',
-          thumbnail: '/images/covers/cards/milan-card.jpg',
-          mobileThumbnail: '/images/covers/cards/milan-card.jpg',
-          category: ['confidential', 'visual', 'branding', 'graphic'],
-          class: 'column card-medium biowhite',
-          to: "acmilan",
         },
 
         disruptive: {
@@ -206,75 +205,22 @@ export default {
   },
   computed: {
     italian() { return this.$locale.state.language === 'it' },
+    milanColumns() {
+      return [
+        ['partner-visibility', 'clivet'],
+        ['stadium-matchday', 'commercial-presentation'],
+        ['hall-of-fame', 'branded-events'],
+      ]
+    },
     universityColumns() {
       return [['sourdata', 'bottleneck'], ['avi', 'previewpretest'], ['referto', 'disruptive']]
     },
-  },
-  watch: {
-    italian() { this.$nextTick(this.scheduleCardTextFit) },
-  },
-  mounted() {
-    this.fitObserver = new ResizeObserver(this.scheduleCardTextFit)
-    this.fitObserver.observe(this.$el)
-    window.addEventListener('resize', this.scheduleCardTextFit)
-    document.fonts.ready.then(() => {
-      if (!this._isDestroyed) this.scheduleCardTextFit()
-    })
-    this.scheduleCardTextFit()
-  },
-  beforeDestroy() {
-    this.fitObserver.disconnect()
-    window.removeEventListener('resize', this.scheduleCardTextFit)
-    cancelAnimationFrame(this.fitFrame)
   },
   methods: {
     openRandomProject() {
       const keys = ['sourdata', 'avi', 'referto', 'bottleneck', 'previewpretest', 'disruptive', 'carachioggia']
       const key = keys[Math.floor(Math.random() * keys.length)]
       this.$router.push('/' + this.projects[key].to)
-    },
-    scheduleCardTextFit() {
-      cancelAnimationFrame(this.fitFrame)
-      this.fitFrame = requestAnimationFrame(this.fitCardText)
-    },
-    fitCardText() {
-      const mobile = window.innerWidth < 992
-      const italian = this.$locale.state.language === 'it'
-      let titleSize = mobile ? 18 : 20
-      // Keep tags readable; omit the designated tag only when the full row cannot fit.
-      this.$el.style.setProperty('--card-pill-size', mobile ? '12px' : '14px')
-      const textWidth = (element) => {
-        const range = document.createRange()
-        range.selectNodeContents(element)
-        return range.getBoundingClientRect().width
-      }
-      this.$el.querySelectorAll('.titlemob').forEach((title) => {
-        if (mobile || italian || !title.getClientRects().length) return
-        const width = textWidth(title)
-        const size = parseFloat(getComputedStyle(title).fontSize)
-        if (width) titleSize = Math.min(titleSize, size * (title.clientWidth - 2) / width)
-      })
-      this.$el.querySelectorAll('.card-tags').forEach((row) => {
-        if (!row.getClientRects().length) return
-        const style = getComputedStyle(row)
-        const available = row.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight) - 2
-        const gap = parseFloat(style.columnGap) || 0
-        const pills = Array.from(row.querySelectorAll('.pillshome'))
-        pills.forEach((pill) => pill.classList.remove('is-overflow-hidden'))
-        const required = pills.reduce((width, pill) => {
-          const pillStyle = getComputedStyle(pill)
-          return width + pill.getBoundingClientRect().width +
-            (parseFloat(pillStyle.marginLeft) || 0) + (parseFloat(pillStyle.marginRight) || 0)
-        }, gap * Math.max(0, pills.length - 1))
-        if (required > available) {
-          const removable = pills[Number(row.dataset.overflowRemove)]
-          if (removable) removable.classList.add('is-overflow-hidden')
-        }
-      })
-      for (const [property, size] of [['--card-title-size', titleSize]]) {
-        const value = `${Math.max(1, Math.floor(size * 10) / 10)}px`
-        if (this.$el.style.getPropertyValue(property) !== value) this.$el.style.setProperty(property, value)
-      }
     },
   },
 
@@ -298,9 +244,12 @@ export default {
 }
 #main-content .section-heading p { font-size: 16px; line-height: 1.4; margin: 0; text-wrap: balance; }
 .milan-grid, .university-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
-.milan-grid { align-items: start; }
 .university-section { margin-top: 80px; padding-bottom: 64px; }
-.university-column { display: flex; flex-direction: column; gap: 26px; min-width: 0; }
+.milan-column, .university-column { display: flex; flex-direction: column; gap: 26px; min-width: 0; }
+.partner-visibility, .hall-of-fame, .commercial-presentation { --color-primary: #d92121; }
+.stadium-matchday { --color-primary: #3f6109; }
+.clivet { --color-primary: #348cb4; }
+.branded-events { --color-primary: #90223a; }
 .milan-section, .university-section { scroll-margin-top: 100px; }
 .random-card {
   display: flex;
@@ -332,9 +281,8 @@ export default {
 .biowhite { --color-secondary: white; }
 .biodark { --color-secondary: #222; }
 @media (max-width: 991.98px) {
-  .milan-grid { gap: 20px; }
-  .university-grid { gap: 18px; }
-  .university-column { gap: 18px; }
+  .milan-grid, .university-grid { gap: 18px; }
+  .milan-column, .university-column { gap: 18px; }
   .random-card { flex-direction: column; align-items: flex-start; }
   .random-cover { width: 64px; }
 }
@@ -345,7 +293,12 @@ export default {
   .section-heading { margin-bottom: 28px; }
   #main-content .section-heading p { font-size: 14px; }
   .milan-grid, .university-grid { grid-template-columns: 1fr; gap: 24px; }
-  .university-column { display: contents; }
+  .milan-column, .university-column { display: contents; }
+  .stadium-matchday { order: 1; }
+  .hall-of-fame { order: 2; }
+  .clivet { order: 3; }
+  .commercial-presentation { order: 4; }
+  .branded-events { order: 5; }
   .university-grid > .university-column > .sourdata { order: 0; }
   .university-grid > .university-column > .avi { order: 1; }
   .university-grid > .university-column > .referto { order: 2; }

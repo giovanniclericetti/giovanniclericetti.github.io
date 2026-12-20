@@ -10,7 +10,7 @@
         <h3>{{ $t(project.projectname) }}</h3>
         <p>{{ $t(project.bio) }}</p>
         <ul class="university-tags" :aria-label="$locale.state.language === 'it' ? 'Ambiti del progetto' : 'Project disciplines'">
-          <li v-for="(pill, index) in pills" :key="index">{{ $t(pill, `${project.to}.pill${index + 1}`) }}</li>
+          <li v-for="(pill, index) in pills" :key="index">{{ $t(pill, `${project.to.split('#')[0]}.pill${index + 1}`) }}</li>
         </ul>
       </div>
     </NuxtLink>
@@ -24,7 +24,7 @@ export default {
   computed: {
     pills() { return [this.project.pill1, this.project.pill2, this.project.pill3].filter(Boolean) },
     coverRatio() {
-      return {
+      return this.project.coverRatio || {
         sourdata: '580 / 815',
         audiovisualidentity: '580 / 512',
         referto: '580 / 746',
