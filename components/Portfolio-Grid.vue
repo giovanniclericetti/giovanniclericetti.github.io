@@ -85,11 +85,11 @@ export default {
         },
         'branded-events': {
           projectname: 'Branded Events',
-          bio: 'Visual materials and branded setups for corporate events and partner initiatives.',
-          pill1: 'Branding', pill2: 'Activations',
+          bio: projectContent['acm-branded-events'].bio,
+          pill1: projectContent['acm-branded-events'].pill1, pill2: projectContent['acm-branded-events'].pill2, pill3: projectContent['acm-branded-events'].pill3,
           thumbnail: '/images/covers/milan/branded-events.jpg',
           coverRatio: '631 / 448',
-          to: 'acmilan3#section-1',
+          to: 'acm-branded-events',
         },
       },
       projects: {

@@ -15,6 +15,7 @@ export function portfolioSeo(path, language = 'en') {
   const isPortfolioBanner = route === '/' || route === '/about'
   const imagePath = isPortfolioBanner ? '/images/social/giovanni-clericetti.jpg' : route === '/acmilan' ? '/images/covers/cards/milan-card.jpg' : route === '/acm-partner-visibility'
     ? '/images/acm-partner-visibility/preview_acm2.png'
+    : route === '/acm-branded-events' ? '/images/covers/milan/branded-events.jpg'
     : (heroes[route] || [])[0]?.src || '/images/covers/cards/milan-card.jpg'
   const image = new URL(imagePath, origin).href
   const url = `${origin}${route}`

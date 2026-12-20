@@ -400,6 +400,14 @@
     "sha256": "7377fdcdbab9b4afb156a7aead2d279ec2acefc0fadf919dd7a0722b125c8b19"
   },
   {
+    "src": "/images/acm-events-matchday/branded-events-hero.jpg",
+    "bytes": 767514,
+    "width": 1920,
+    "height": 800,
+    "format": "jpeg",
+    "sha256": "979c3dc77c6a879b15265c50ca7b1778e843c416427908afdf869b6a06d367ef"
+  },
+  {
     "src": "/images/acm-partner-visibility/5cea1f75d1d9ee93.jpg",
     "bytes": 754853,
     "width": 1826,
@@ -1446,6 +1454,14 @@
     "height": 1000,
     "format": "png",
     "sha256": "1457e9c640c90b0e18217795e3b19ad3c88753d6d3bf3e8a009ae80774fb0978"
+  },
+  {
+    "src": "/images/covers/next/ev-next.jpg",
+    "bytes": 76175,
+    "width": 1300,
+    "height": 400,
+    "format": "jpeg",
+    "sha256": "511cbdff5d75798fa7d4e3a42d278e5e89642946fe18646aaa37eb737a1d5b98"
   },
   {
     "src": "/images/covers/hero/disruptive.jpg",

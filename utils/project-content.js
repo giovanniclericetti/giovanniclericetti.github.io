@@ -32,6 +32,29 @@ export default {
       }
     ]
   },
+  "acm-branded-events": {
+    "projectType": "Work Project",
+    "title": "ACM Branded Events",
+    "bio": "Visual materials and branded setups for corporate events and partner initiatives.",
+    "overview": "AC Milan hosts corporate events, partner initiatives and private occasions in venues that differ widely in scale and character. My work involves designing the visual materials and branded setups for these events, adapting each application to its setting and to the identities involved. It covers backdrops, screen graphics and printed materials, from the first mockups to final artwork, production coordination and on-site setup.",
+    "pill1": "Branding",
+    "pill2": "Activations",
+    "pill3": "Event Design",
+    "sections": [
+      {
+        "title": "Partner Experiences",
+        "description": "Visual materials and branded settings created around a partner's identity and the venue hosting the event. For Summer of Bud, the spaces at Milanello were transformed with branded installations, alongside training sessions and player meet-and-greets. The same approach extends to co-branded objects and displays, bringing the partner and the Club together in a consistent visual language."
+      },
+      {
+        "title": "Business Events",
+        "description": "Visual communication for corporate and business events hosted in venues such as Terrazza Martini, Casa Milan and San Siro's hospitality areas. Each event has its own graphic direction, applied across backdrops, screens and printed materials, so that guests find the same identity from the entrance to the stage."
+      },
+      {
+        "title": "Dinners & Hospitality",
+        "description": "Design of the details that shape more intimate occasions, from partner dinners at Casa Milan to hospitality spaces at San Siro. The work includes menus, backdrops and screen graphics, from final artwork preparation to production coordination and on-site setup."
+      }
+    ]
+  },
   "acmilan3": {
     "projectType": "Work Project",
     "title": "ACM Events & Matchday",
