@@ -56,7 +56,7 @@
         <a class="video-link" href="https://www.youtube.com/watch?v=Rio97BMeDAw" target="_blank" rel="noopener">{{ $t("Watch on YouTube") }} ↗</a>
       </section>
       <ProjectNextPrevious
-        thumbnail="/images/covers/next/ev-next.jpg"
+        thumbnail="/images/acm-events-matchday/GCR24765_0PQcufMC_20261102113848 2.png"
         class="column card-large biowhite acmilan3"
         to="/acmilan3"
         nextproject="Stadium Experience"

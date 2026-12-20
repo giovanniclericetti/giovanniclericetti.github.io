@@ -173,7 +173,7 @@
       </b-row>
 
       <ProjectNextPrevious
-        thumbnail="/images/covers/next/rf-next.jpg"
+        thumbnail="/images/covers/hero/referto.jpg"
         class="column card-large biowhite referto"
         to="/referto"
         nextproject="Referto Magazine"

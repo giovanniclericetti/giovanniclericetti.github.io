@@ -84,7 +84,7 @@
 
 
       <ProjectNextPrevious
-        thumbnail="/images/acm-partner-visibility/acm2-next.png"
+        thumbnail="/images/acm-partner-visibility/9d3325330553433f.jpg"
         class="column card-large biowhite acmilan2"
         to="/acm-partner-visibility"
         nextproject="ACM Partner Visibility"

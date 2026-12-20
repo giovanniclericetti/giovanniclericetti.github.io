@@ -65,7 +65,7 @@
         <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
       <ProjectNextPrevious
-        thumbnail="/images/covers/next/avi-next.jpg"
+        thumbnail="/images/covers/hero/avi.jpg"
         class="column card-large biowhite avi"
         to="/audiovisualidentity"
         nextproject="Audiovisual Identity"

@@ -141,7 +141,7 @@
       </b-row>
 
       <ProjectNextPrevious
-        thumbnail="/images/covers/next/bn-next.jpg"
+        thumbnail="/images/covers/hero/bottleneck.jpg"
         class="column card-large biowhite bottleneck"
         to="/bottleneck"
         nextproject="Bottleneck"

@@ -172,7 +172,7 @@
       </b-row>
 
       <ProjectNextPrevious
-        thumbnail="/images/covers/cards/milan-card-v2.jpg"
+        thumbnail="/images/covers/hero/acm.svg"
         class="column card-large biowhite acmilan"
         to="/acmilan"
         nextproject="ACM Commercial Decks"

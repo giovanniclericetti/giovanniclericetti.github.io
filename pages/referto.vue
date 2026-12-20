@@ -159,7 +159,7 @@
       </b-row>
 
       <ProjectNextPrevious
-        thumbnail="/images/covers/next/sd-next.jpg"
+        thumbnail="/images/covers/hero/sourdata.jpg"
         class="column card-large biowhite sourdata"
         to="/sourdata"
         nextproject="SourData"

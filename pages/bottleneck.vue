@@ -165,7 +165,7 @@
       </b-row>
 
       <ProjectNextPrevious
-        thumbnail="/images/covers/next/pr-next.jpg"
+        thumbnail="/images/covers/hero/preview_cover.jpg"
         class="column card-large biowhite previewpretest"
         to="/previewpretest"
         nextproject="Preview & Pretest"

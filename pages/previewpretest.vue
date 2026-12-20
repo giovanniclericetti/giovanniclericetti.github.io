@@ -151,7 +151,7 @@
       </b-row>
 
       <ProjectNextPrevious
-        thumbnail="/images/covers/next/avi-next.svg"
+        thumbnail="/images/covers/hero/avi.jpg"
         class="column card-large biowhite avi"
         to="/audiovisualidentity"
         nextproject="Audiovisual Identity"
