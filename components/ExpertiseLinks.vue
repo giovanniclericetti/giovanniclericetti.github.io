@@ -15,6 +15,18 @@
 </g></g></g></svg>
       <span class="gradient">Visual &amp; Branding</span>
     </a>
+    <NuxtLink to="/acm-partner-visibility#section-2" class="pi">
+<svg viewBox="0 0 120 120" aria-hidden="true"><g filter="url(#pi-sticker)"><g class="art"><g transform="rotate(4 60 60)">
+<g class="star"><path class="k ac" d="M60 30 L64.5 40 L75 41 L67 48 L69.5 58 L60 52.5 L50.5 58 L53 48 L45 41 L55.5 40 Z"/></g>
+<rect class="k f1" x="24" y="56" width="72" height="44" rx="5"/>
+<rect class="k ac" x="53" y="56" width="14" height="44"/>
+<g class="mv lid"><g transform="rotate(-12 30 52)">
+<rect class="k f2" x="18" y="44" width="84" height="16" rx="4"/>
+<rect class="k ac" x="53" y="44" width="14" height="16"/>
+</g></g>
+</g></g></g></svg>
+      <span class="gradient">Partnership Marketing</span>
+    </NuxtLink>
     <NuxtLink to="/acmilan" class="pi">
 <svg viewBox="0 0 120 120" aria-hidden="true"><g filter="url(#pi-sticker)"><g class="art"><g transform="rotate(5 60 60)">
 <path class="k f2" d="M42 86 L78 86 L84 100 L36 100 Z"/>
@@ -38,29 +50,6 @@
 </g></g></g></svg>
       <span class="gradient">Sales Presentation</span>
     </NuxtLink>
-    <NuxtLink to="/acm-partner-visibility#section-2" class="pi">
-<svg viewBox="0 0 120 120" aria-hidden="true"><g filter="url(#pi-sticker)"><g class="art"><g transform="rotate(4 60 60)">
-<g class="star"><path class="k ac" d="M60 30 L64.5 40 L75 41 L67 48 L69.5 58 L60 52.5 L50.5 58 L53 48 L45 41 L55.5 40 Z"/></g>
-<rect class="k f1" x="24" y="56" width="72" height="44" rx="5"/>
-<rect class="k ac" x="53" y="56" width="14" height="44"/>
-<g class="mv lid"><g transform="rotate(-12 30 52)">
-<rect class="k f2" x="18" y="44" width="84" height="16" rx="4"/>
-<rect class="k ac" x="53" y="44" width="14" height="16"/>
-</g></g>
-</g></g></g></svg>
-      <span class="gradient">Partnership Marketing</span>
-    </NuxtLink>
-    <a href="#university-projects" class="pi">
-<svg viewBox="0 0 120 120" aria-hidden="true"><g filter="url(#pi-sticker)"><g class="art"><g transform="rotate(-6 60 60)">
-<rect class="k f1" x="14" y="20" width="86" height="74" rx="10"/>
-<path class="k f2" d="M14 38 L100 38 L100 30 Q100 20 90 20 L24 20 Q14 20 14 30 Z"/>
-<circle class="tx" cx="25" cy="29" r="3"/><circle class="tx" cx="34" cy="29" r="3"/><circle class="ac" cx="43" cy="29" r="3"/>
-<rect class="k ac blk b1" x="24" y="46" width="66" height="13" rx="4"/>
-<rect class="k f0 blk b2" x="24" y="65" width="30" height="21" rx="4"/><rect class="k f0 blk b3" x="60" y="65" width="30" height="21" rx="4"/>
-<g class="cur"><g transform="rotate(6 90 88)"><path class="k f0" d="M80 70 L80 102 L88 94 L93 106 L99 103 L94 92 L104 92 Z"/></g></g>
-</g></g></g></svg>
-      <span class="gradient">Digital Design</span>
-    </a>
   </nav>
 </template>
 
@@ -71,12 +60,12 @@ export default { name: 'ExpertiseLinks' }
 <style scoped>
 .expertise-links {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 32px;
-  max-width: 760px;
+  grid-template-columns: repeat(3, minmax(max-content, 1fr));
+  column-gap: 32px;
+  max-width: 720px;
   margin: 64px auto 24px;
 }
-.pi { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; font-size: 16px; font-weight: 700; }
+.pi { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; font-size: 16px; font-weight: 700; white-space: nowrap; }
 .pi:focus-visible { outline: 3px solid #ff4466; outline-offset: 6px; border-radius: 13px; }
 .pi svg { width: 76px; height: 76px; overflow: visible; }
 @media (max-width: 767.98px) {
@@ -114,13 +103,6 @@ export default { name: 'ExpertiseLinks' }
 .pi:is(:hover,:focus-visible) .lid{transform:translate(-6px,-14px) rotate(-16deg)}
 .pi .star{transform-origin:60px 46px;transition:transform 0.90s cubic-bezier(.34,1.8,.64,1) 0.09s}
 .pi:is(:hover,:focus-visible) .star{transform:translateY(-14px) rotate(14deg) scale(1.2)}
-/* 4 Digital: cursor clicks, blocks pop in */
-.pi:is(:hover,:focus-visible) .cur{animation:pi-click 1.08s ease-out forwards}
-@keyframes pi-click{0%{transform:none}60%{transform:translate(-10px,-12px)}75%{transform:translate(-10px,-12px) scale(.88)}100%{transform:translate(-10px,-12px)}}
-.pi .blk{transform-box:fill-box;transform-origin:center;transition:transform 0.72s cubic-bezier(.34,1.8,.64,1)}
-.pi:is(:hover,:focus-visible) .blk{transform:scale(1.08)}
-.pi:is(:hover,:focus-visible) .b2{transition-delay:0.18s}
-.pi:is(:hover,:focus-visible) .b3{transition-delay:0.36s}
 
 @media (prefers-reduced-motion:reduce){.pi *{animation:none!important;transition:none!important}}
 </style>
