@@ -65,7 +65,7 @@ export default {
   line-height: 1.15;
   margin: 0 0 6px;
 }
-.university-copy p { font-size: 15px; line-height: 1.4; margin: 0 0 12px; text-wrap: pretty; }
+#main-content .university-copy p { font-size: 15px; line-height: 1.4; margin: 0 0 12px; text-wrap: balance; }
 .university-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; }
 .university-tags li {
   background: var(--color-primary);
@@ -88,6 +88,6 @@ export default {
   .university-cover { border-radius: 17px; }
   .university-copy { padding: 16px 3px 8px; }
   .university-copy h3 { font-size: 20px; }
-  .university-copy p { font-size: 14px; }
+  #main-content .university-copy p { font-size: 14px; }
 }
 </style>

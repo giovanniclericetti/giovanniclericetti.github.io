@@ -1,5 +1,7 @@
 # Preferenze di lavoro sul portfolio
 
+- Nei blocchi di testo brevi, sottotitoli e descrizioni delle card, bilanciare gli a capo per ottenere righe di larghezza simile, evitando ultime righe molto corte. Preferire `text-wrap: balance` adattivo alla larghezza e alla lingua, senza giustificare il testo con spazi dilatati.
+
 - L'utente autorizza la pubblicazione su GitHub e Vercel senza richiedere conferma, ma preferisce raggruppare più modifiche: non pubblicare dopo ogni piccolo intervento. Le prove e i ritocchi restano locali; pubblicare al termine di un gruppo di modifiche o quando richiesto.
 - Eseguire controlli proporzionati alla modifica e salvare il lavoro in commit locali. Fare push solo quando si pubblica il gruppo di modifiche: il push avvia il deploy Vercel. Non usare force push e non sovrascrivere lavoro altrui.
 - Verificare che il deploy di produzione Vercel dello stesso commit sia completato e controllare il sito online prima di dichiarare la pubblicazione riuscita. Il push può già avviare automaticamente il deploy: evitare duplicati.

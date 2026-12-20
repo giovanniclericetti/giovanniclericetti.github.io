@@ -29,7 +29,7 @@
             <img src="/images/covers/university/random.png" alt="" width="584" height="640" loading="lazy">
             <span class="random-copy">
               <span class="random-title gradient">{{ italian ? 'Un progetto a caso…' : 'Random Project…' }}</span>
-              <span>{{ italian ? 'Lasciati sorprendere: scopri un progetto a caso.' : 'Feeling curious? Discover a project at random.' }}</span>
+              <span class="random-description">{{ italian ? 'Feeling curious? Fai scegliere il dado per te.' : 'Feeling curious? Let the dice choose for you.' }}</span>
             </span>
           </button>
         </div>
@@ -296,7 +296,7 @@ export default {
   margin-bottom: 20px;
   margin-inline: auto;
 }
-.section-heading p { font-size: 16px; line-height: 1.5; margin: 0; text-wrap: pretty; }
+#main-content .section-heading p { font-size: 16px; line-height: 1.5; margin: 0; text-wrap: balance; }
 .milan-grid, .university-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
 .milan-grid { align-items: start; }
 .university-section { margin-top: 80px; padding-bottom: 64px; }
@@ -318,7 +318,8 @@ export default {
 }
 .random-card img { width: 25%; height: auto; border-radius: 22px; transition: transform 0.25s ease-out; }
 .random-copy { flex: 1; min-width: 0; font-size: 14px; line-height: 1.4; }
-.random-title { display: block; font-size: 22px; font-weight: 700; line-height: 1.2; margin-bottom: 5px; }
+.random-title { display: block; font-size: 22px; font-weight: 700; line-height: 1.2; margin-bottom: 5px; text-wrap: balance; }
+.random-description { display: block; text-wrap: balance; }
 .random-card:focus-visible { outline: 3px solid #ff4466; outline-offset: 4px; }
 @media (hover: hover) and (pointer: fine) {
   .random-card:hover img { transform: scale(1.02); }
@@ -338,7 +339,7 @@ export default {
 }
 @media (max-width: 767.98px) {
   .section-heading { margin-bottom: 28px; }
-  .section-heading p { font-size: 14px; }
+  #main-content .section-heading p { font-size: 14px; }
   .milan-grid, .university-grid { grid-template-columns: 1fr; gap: 24px; }
   .university-column { display: contents; }
   .university-grid > .university-column > .sourdata { order: 0; }
