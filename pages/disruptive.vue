@@ -18,8 +18,7 @@
 
 
 
-
-             data-parallax-image v-parallax>
+>
       </div>
 
 
@@ -66,32 +65,27 @@
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Disruptive digital exhibition homepage&quot;)" v-responsive-background="'/images/disruptive/disruptive1.jpg'" data-image-src="/images/disruptive/disruptive1.jpg" class="img-parallax imgproject h600"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Disruptive digital exhibition homepage&quot;)" v-responsive-background="'/images/disruptive/disruptive1.jpg'" data-image-src="/images/disruptive/disruptive1.jpg" class="img-parallax imgproject h600"></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" d-md-block py-md-3 py-2 px-3">
         <div class="imgbox">
-          <img alt="" role="img" :aria-label="$t(&quot;Wireframes of the exhibition story cards&quot;)" v-responsive-background="'/images/disruptive/disruptive2.jpg'" data-image-src="/images/disruptive/disruptive2.jpg" class="img-parallax imgproject h400"
-               data-parallax-image v-parallax></div>
+          <img alt="" role="img" :aria-label="$t(&quot;Wireframes of the exhibition story cards&quot;)" v-responsive-background="'/images/disruptive/disruptive2.jpg'" data-image-src="/images/disruptive/disruptive2.jpg" class="img-parallax imgproject h400"></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Visual design of blue and pink mobile story cards&quot;)" v-responsive-background="'/images/disruptive/disruptive3.jpg'" data-image-src="/images/disruptive/disruptive3.jpg" class="img-parallax imgproject h500"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Visual design of blue and pink mobile story cards&quot;)" v-responsive-background="'/images/disruptive/disruptive3.jpg'" data-image-src="/images/disruptive/disruptive3.jpg" class="img-parallax imgproject h500"></div>
         </b-col>
 
         <b-col cols="12" md="6" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Exhibition story page with an illustrated silhouette&quot;)" v-responsive-background="'/images/disruptive/disruptive4.jpg'" data-image-src="/images/disruptive/disruptive4.jpg" class="img-parallax imgproject h400 small-dis"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Exhibition story page with an illustrated silhouette&quot;)" v-responsive-background="'/images/disruptive/disruptive4.jpg'" data-image-src="/images/disruptive/disruptive4.jpg" class="img-parallax imgproject h400 small-dis"></div>
         </b-col>
 
         <b-col cols="12" md="6" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Long-form article and related stories in the exhibition&quot;)" v-responsive-background="'/images/disruptive/disruptive5.jpg'" data-image-src="/images/disruptive/disruptive5.jpg" class="img-parallax imgproject h400 small-dis"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Long-form article and related stories in the exhibition&quot;)" v-responsive-background="'/images/disruptive/disruptive5.jpg'" data-image-src="/images/disruptive/disruptive5.jpg" class="img-parallax imgproject h400 small-dis"></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
@@ -103,14 +97,12 @@
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Three colour-coded exhibition section cards&quot;)" v-responsive-background="'/images/disruptive/disruptive6.jpg'" data-image-src="/images/disruptive/disruptive6.jpg" class="img-parallax imgproject h400"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Three colour-coded exhibition section cards&quot;)" v-responsive-background="'/images/disruptive/disruptive6.jpg'" data-image-src="/images/disruptive/disruptive6.jpg" class="img-parallax imgproject h400"></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Collection of illustrated Disruptive web pages&quot;)" v-responsive-background="'/images/disruptive/disruptive7.jpg'" data-image-src="/images/disruptive/disruptive7.jpg" class="img-parallax imgproject h600"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Collection of illustrated Disruptive web pages&quot;)" v-responsive-background="'/images/disruptive/disruptive7.jpg'" data-image-src="/images/disruptive/disruptive7.jpg" class="img-parallax imgproject h600"></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
@@ -122,20 +114,17 @@
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Audience watching a presentation at the physical exhibition&quot;)" v-responsive-background="'/images/disruptive/disruptive8.jpg'" data-image-src="/images/disruptive/disruptive8.jpg" class="img-parallax imgproject h600"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Audience watching a presentation at the physical exhibition&quot;)" v-responsive-background="'/images/disruptive/disruptive8.jpg'" data-image-src="/images/disruptive/disruptive8.jpg" class="img-parallax imgproject h600"></div>
         </b-col>
 
         <b-col cols="12" md="7" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Exhibition presenter speaking to visitors&quot;)" v-responsive-background="'/images/disruptive/disruptive10.jpg'" data-image-src="/images/disruptive/disruptive10.jpg" class="img-parallax imgproject h500"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Exhibition presenter speaking to visitors&quot;)" v-responsive-background="'/images/disruptive/disruptive10.jpg'" data-image-src="/images/disruptive/disruptive10.jpg" class="img-parallax imgproject h500"></div>
         </b-col>
 
         <b-col cols="12" md="5" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Disruptive exhibition poster and wayfinding&quot;)" v-responsive-background="'/images/disruptive/disruptive9.jpg'" data-image-src="/images/disruptive/disruptive9.jpg" class="img-parallax imgproject h500"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Disruptive exhibition poster and wayfinding&quot;)" v-responsive-background="'/images/disruptive/disruptive9.jpg'" data-image-src="/images/disruptive/disruptive9.jpg" class="img-parallax imgproject h500"></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">

@@ -15,8 +15,7 @@
       >
 
         <img alt="" role="img" :aria-label="$t(&quot;Printed letters and illustrated maps for Cara Chioggia ti scrivo&quot;)" v-responsive-background="'/images/covers/hero/carachioggia.jpg'" data-image-src="/images/covers/hero/carachioggia.jpg" class="cover-parallax"
-
-             data-parallax-image v-parallax>
+>
       </div>
 
 
@@ -55,22 +54,19 @@
 
         <b-col cols="12" md="5" class="d-none d-md-block py-md-3 py-2 px-3">
           <div class="imgbox bg-primary">
-            <img alt="" role="img" :aria-label="$t(&quot;Cara Chioggia ti scrivo wordmark&quot;)" v-responsive-background="'/images/carachioggia/carachioggia1b.svg'" data-image-src="/images/carachioggia/carachioggia1b.svg" class="imgproject h400 "
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Cara Chioggia ti scrivo wordmark&quot;)" v-responsive-background="'/images/carachioggia/carachioggia1b.svg'" data-image-src="/images/carachioggia/carachioggia1b.svg" class="imgproject h400 "></div>
         </b-col>
 
         <b-col cols="12" md="7" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Framework connecting personal letters, an illustrated map and narrative podcasts&quot;)" v-responsive-background="'/images/carachioggia/carachioggia1.svg'" data-image-src="/images/carachioggia/carachioggia1.svg" class="img-parallax imgproject h400 small-quattriny"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Framework connecting personal letters, an illustrated map and narrative podcasts&quot;)" v-responsive-background="'/images/carachioggia/carachioggia1.svg'" data-image-src="/images/carachioggia/carachioggia1.svg" class="img-parallax imgproject h400 small-quattriny"></div>
         </b-col>
 
 
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Illustrated Chioggia map on the website, displayed on a laptop&quot;)" v-responsive-background="'/images/carachioggia/carachioggia2.jpg'" data-image-src="/images/carachioggia/carachioggia2.jpg" class="img-parallax imgproject h600 small-quattriny" id="cc-fotopc"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Illustrated Chioggia map on the website, displayed on a laptop&quot;)" v-responsive-background="'/images/carachioggia/carachioggia2.jpg'" data-image-src="/images/carachioggia/carachioggia2.jpg" class="img-parallax imgproject h600 small-quattriny" id="cc-fotopc"></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
@@ -89,26 +85,22 @@
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3 ">
           <div class="imgbox ">
-            <img alt="" role="img" :aria-label="$t(&quot;Five-stage journey through the digital storytelling platform&quot;)" v-responsive-background="'/images/carachioggia/carachioggia5.svg'" data-image-src="/images/carachioggia/carachioggia5.svg" class="small-chioggia img-parallax imgproject h400 "
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Five-stage journey through the digital storytelling platform&quot;)" v-responsive-background="'/images/carachioggia/carachioggia5.svg'" data-image-src="/images/carachioggia/carachioggia5.svg" class="small-chioggia img-parallax imgproject h400 "></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Night-time map interface connecting locations and letters&quot;)" v-responsive-background="'/images/carachioggia/carachioggia6.jpg'" data-image-src="/images/carachioggia/carachioggia6.jpg" class="img-parallax imgproject h600 small-quattriny"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Night-time map interface connecting locations and letters&quot;)" v-responsive-background="'/images/carachioggia/carachioggia6.jpg'" data-image-src="/images/carachioggia/carachioggia6.jpg" class="img-parallax imgproject h600 small-quattriny"></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Website map and letter preview on desktop and mobile&quot;)" v-responsive-background="'/images/carachioggia/carachioggia7.jpg'" data-image-src="/images/carachioggia/carachioggia7.jpg" class="img-parallax imgproject h500 small-quattriny"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Website map and letter preview on desktop and mobile&quot;)" v-responsive-background="'/images/carachioggia/carachioggia7.jpg'" data-image-src="/images/carachioggia/carachioggia7.jpg" class="img-parallax imgproject h500 small-quattriny"></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Illustrated characters, maps and field research photographs&quot;)" v-responsive-background="'/images/carachioggia/carachioggia8.jpg'" data-image-src="/images/carachioggia/carachioggia8.jpg" class="img-parallax imgproject h600 small-quattriny"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Illustrated characters, maps and field research photographs&quot;)" v-responsive-background="'/images/carachioggia/carachioggia8.jpg'" data-image-src="/images/carachioggia/carachioggia8.jpg" class="img-parallax imgproject h600 small-quattriny"></div>
         </b-col>
 
 
@@ -119,39 +111,33 @@
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Narrative structure and story planning cards&quot;)" v-responsive-background="'/images/carachioggia/carachioggia9.jpg'" data-image-src="/images/carachioggia/carachioggia9.jpg" class="small-chioggia img-parallax imgproject h500 small-quattriny"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Narrative structure and story planning cards&quot;)" v-responsive-background="'/images/carachioggia/carachioggia9.jpg'" data-image-src="/images/carachioggia/carachioggia9.jpg" class="small-chioggia img-parallax imgproject h500 small-quattriny"></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Annotated structure of a letter and its illustrated location&quot;)" v-responsive-background="'/images/carachioggia/carachioggia10.jpg'" data-image-src="/images/carachioggia/carachioggia10.jpg" class="small-chioggia img-parallax imgproject h600 small-quattriny"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Annotated structure of a letter and its illustrated location&quot;)" v-responsive-background="'/images/carachioggia/carachioggia10.jpg'" data-image-src="/images/carachioggia/carachioggia10.jpg" class="small-chioggia img-parallax imgproject h600 small-quattriny"></div>
         </b-col>
 
         <b-col cols="12" md="12" class="d-none d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
             <img alt="" role="img" :aria-label="$t(&quot;Illustrated characters from the Chioggia stories&quot;)" v-responsive-background="'/images/carachioggia/carachioggia11.jpg'" data-image-src="/images/carachioggia/carachioggia11.jpg" class="img-parallax imgproject h400 " style="height: 350px;
-     "
-                 data-parallax-image v-parallax></div>
+     "></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Illustrated objects, buildings and characters for the map&quot;)" v-responsive-background="'/images/carachioggia/carachioggia12.jpg'" data-image-src="/images/carachioggia/carachioggia12.jpg" class="small-chioggia img-parallax imgproject h500 "
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Illustrated objects, buildings and characters for the map&quot;)" v-responsive-background="'/images/carachioggia/carachioggia12.jpg'" data-image-src="/images/carachioggia/carachioggia12.jpg" class="small-chioggia img-parallax imgproject h500 "></div>
         </b-col>
 
         <b-col cols="12" md="6" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Detail of the illustrated Chioggia map in daylight&quot;)" v-responsive-background="'/images/carachioggia/carachioggia13.jpg'" data-image-src="/images/carachioggia/carachioggia13.jpg" class="img-parallax imgproject h400 "
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Detail of the illustrated Chioggia map in daylight&quot;)" v-responsive-background="'/images/carachioggia/carachioggia13.jpg'" data-image-src="/images/carachioggia/carachioggia13.jpg" class="img-parallax imgproject h400 "></div>
         </b-col>
 
         <b-col cols="12" md="6" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Detail of the illustrated Chioggia map at night&quot;)" v-responsive-background="'/images/carachioggia/carachioggia14.jpg'" data-image-src="/images/carachioggia/carachioggia14.jpg" class="img-parallax imgproject h400 "
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Detail of the illustrated Chioggia map at night&quot;)" v-responsive-background="'/images/carachioggia/carachioggia14.jpg'" data-image-src="/images/carachioggia/carachioggia14.jpg" class="img-parallax imgproject h400 "></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
@@ -162,20 +148,17 @@
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Three promotional posters featuring the illustrated map&quot;)" v-responsive-background="'/images/carachioggia/carachioggia15.jpg'" data-image-src="/images/carachioggia/carachioggia15.jpg" class="img-parallax imgproject h500 "
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Three promotional posters featuring the illustrated map&quot;)" v-responsive-background="'/images/carachioggia/carachioggia15.jpg'" data-image-src="/images/carachioggia/carachioggia15.jpg" class="img-parallax imgproject h500 "></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Letter collection box and instructions for contributing a story&quot;)" v-responsive-background="'/images/carachioggia/carachioggia17.jpg'" data-image-src="/images/carachioggia/carachioggia17.jpg" class="img-parallax imgproject h600 "
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Letter collection box and instructions for contributing a story&quot;)" v-responsive-background="'/images/carachioggia/carachioggia17.jpg'" data-image-src="/images/carachioggia/carachioggia17.jpg" class="img-parallax imgproject h600 "></div>
         </b-col>
 
         <b-col cols="12" md="12" class="d-none py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Printed story materials and illustrated maps&quot;)" v-responsive-background="'/images/carachioggia/carachioggia18.jpg'" data-image-src="/images/carachioggia/carachioggia18.jpg" class="img-parallax imgproject h600 "
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Printed story materials and illustrated maps&quot;)" v-responsive-background="'/images/carachioggia/carachioggia18.jpg'" data-image-src="/images/carachioggia/carachioggia18.jpg" class="img-parallax imgproject h600 "></div>
         </b-col>
 
       </b-row>

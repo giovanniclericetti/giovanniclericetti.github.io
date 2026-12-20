@@ -21,8 +21,7 @@
 
 
 
-
-             data-parallax-image v-parallax>
+>
       </div>
 
 
@@ -78,8 +77,7 @@
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Thesis spread comparing television brand identities&quot;)" v-responsive-background="'/images/avi/avi4.jpg'" data-image-src="/images/avi/avi4.jpg" class="img-parallax imgproject h600"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Thesis spread comparing television brand identities&quot;)" v-responsive-background="'/images/avi/avi4.jpg'" data-image-src="/images/avi/avi4.jpg" class="img-parallax imgproject h600"></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
@@ -91,38 +89,32 @@
 
         <b-col cols="12" md="6" class=" d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Blue cover of the Audiovisual Identity thesis&quot;)" v-responsive-background="'/images/avi/avi2.jpg'" data-image-src="/images/avi/avi2.jpg" class="img-parallax imgproject h350 ref-pc"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Blue cover of the Audiovisual Identity thesis&quot;)" v-responsive-background="'/images/avi/avi2.jpg'" data-image-src="/images/avi/avi2.jpg" class="img-parallax imgproject h350 ref-pc"></div>
         </b-col>
 
         <b-col cols="12" md="6" class="d-none d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Thesis spread introducing audiovisual identity&quot;)" v-responsive-background="'/images/avi/avi3.jpg'" data-image-src="/images/avi/avi3.jpg" class="img-parallax imgproject h350"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Thesis spread introducing audiovisual identity&quot;)" v-responsive-background="'/images/avi/avi3.jpg'" data-image-src="/images/avi/avi3.jpg" class="img-parallax imgproject h350"></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Research text and diagrams in the thesis&quot;)" v-responsive-background="'/images/avi/avi7.jpg'" data-image-src="/images/avi/avi7.jpg" class="img-parallax imgproject h600"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Research text and diagrams in the thesis&quot;)" v-responsive-background="'/images/avi/avi7.jpg'" data-image-src="/images/avi/avi7.jpg" class="img-parallax imgproject h600"></div>
         </b-col>
         <b-col cols="12" md="6" class=" d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Thesis taxonomy diagram across a double-page spread&quot;)" v-responsive-background="'/images/avi/avi5.jpg'" data-image-src="/images/avi/avi5.jpg" class="img-parallax imgproject h400 ref-pc"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Thesis taxonomy diagram across a double-page spread&quot;)" v-responsive-background="'/images/avi/avi5.jpg'" data-image-src="/images/avi/avi5.jpg" class="img-parallax imgproject h400 ref-pc"></div>
         </b-col>
 
         <b-col cols="12" md="6" class="d-none d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Television identity examples on an orange editorial spread&quot;)" v-responsive-background="'/images/avi/avi6.jpg'" data-image-src="/images/avi/avi6.jpg" class="img-parallax imgproject h400"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Television identity examples on an orange editorial spread&quot;)" v-responsive-background="'/images/avi/avi6.jpg'" data-image-src="/images/avi/avi6.jpg" class="img-parallax imgproject h400"></div>
         </b-col>
 
         <b-col cols="12" md="12" class="d-none d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
             <img alt="" role="img" :aria-label="$t(&quot;Overview of the thesis editorial spreads&quot;)" v-responsive-background="'/images/avi/avi13.jpg'" data-image-src="/images/avi/avi13.jpg" class="img-parallax imgproject h400" style="height: 430px;
-     "
-                 data-parallax-image v-parallax></div>
+     "></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
@@ -134,38 +126,32 @@
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Audiovisual Identity Hub homepage with television logos&quot;)" v-responsive-background="'/images/avi/avi8.jpg'" data-image-src="/images/avi/avi8.jpg" class="img-parallax imgproject h600"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Audiovisual Identity Hub homepage with television logos&quot;)" v-responsive-background="'/images/avi/avi8.jpg'" data-image-src="/images/avi/avi8.jpg" class="img-parallax imgproject h600"></div>
         </b-col>
 
         <b-col cols="12" md="6" class="d-none d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Audiovisual Identity Hub research article&quot;)" v-responsive-background="'/images/avi/avi9.jpg'" data-image-src="/images/avi/avi9.jpg" class="img-parallax imgproject h400"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Audiovisual Identity Hub research article&quot;)" v-responsive-background="'/images/avi/avi9.jpg'" data-image-src="/images/avi/avi9.jpg" class="img-parallax imgproject h400"></div>
         </b-col>
 
         <b-col cols="12" md="6" class="d-none d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Audiovisual Identity Hub taxonomy interface&quot;)" v-responsive-background="'/images/avi/avi10.jpg'" data-image-src="/images/avi/avi10.jpg" class="img-parallax imgproject h400"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Audiovisual Identity Hub taxonomy interface&quot;)" v-responsive-background="'/images/avi/avi10.jpg'" data-image-src="/images/avi/avi10.jpg" class="img-parallax imgproject h400"></div>
         </b-col>
 
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Audiovisual Identity Hub case-study collection&quot;)" v-responsive-background="'/images/avi/avi15.jpg'" data-image-src="/images/avi/avi15.jpg" class="img-parallax imgproject h600"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Audiovisual Identity Hub case-study collection&quot;)" v-responsive-background="'/images/avi/avi15.jpg'" data-image-src="/images/avi/avi15.jpg" class="img-parallax imgproject h600"></div>
         </b-col>
 
         <b-col cols="12" md="6" class="d-none d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Broadcast identity case study on Audiovisual Identity Hub&quot;)" v-responsive-background="'/images/avi/avi12.jpg'" data-image-src="/images/avi/avi12.jpg" class="img-parallax imgproject h400"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Broadcast identity case study on Audiovisual Identity Hub&quot;)" v-responsive-background="'/images/avi/avi12.jpg'" data-image-src="/images/avi/avi12.jpg" class="img-parallax imgproject h400"></div>
         </b-col>
 
         <b-col cols="12" md="6" class="d-none d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
-            <img alt="" role="img" :aria-label="$t(&quot;Audiovisual Identity Hub information page&quot;)" v-responsive-background="'/images/avi/avi16.jpg'" data-image-src="/images/avi/avi16.jpg" class="img-parallax imgproject h400"
-                 data-parallax-image v-parallax></div>
+            <img alt="" role="img" :aria-label="$t(&quot;Audiovisual Identity Hub information page&quot;)" v-responsive-background="'/images/avi/avi16.jpg'" data-image-src="/images/avi/avi16.jpg" class="img-parallax imgproject h400"></div>
         </b-col>
 
 
@@ -178,8 +164,7 @@
         <b-col cols="12" md="12" class="d-none d-md-block py-md-3 py-2 px-3">
           <div class="imgbox">
             <img alt="" role="img" :aria-label="$t(&quot;Overview of presentation slides for the thesis&quot;)" v-responsive-background="'/images/avi/avi14.jpg'" data-image-src="/images/avi/avi14.jpg" class="img-parallax imgproject h600" style="height: 630px;
-     "
-                 data-parallax-image v-parallax></div>
+     "></div>
         </b-col>
 
 
