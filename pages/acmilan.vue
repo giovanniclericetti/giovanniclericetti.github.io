@@ -47,14 +47,17 @@
       <section class="overview">
         <h4 aria-level="2">{{ $t(" Project Overview ", "acmilan.overviewTitle") }}</h4>
         <p>{{ $t(project.overview) }}</p>
-        <p>{{ $t(project.resultsIntro) }}</p>
+        <p class="results-intro">{{ $t(project.resultsIntro) }}</p>
       </section>
 
       <section class="partnership-videos" :aria-label="$t('Partnership results')">
         <figure v-for="video in videos" :key="video.id" class="partnership-video">
-          <figcaption><h4 aria-level="3">{{ video.title }}</h4></figcaption>
+          <figcaption>
+            <h4 aria-level="3">{{ video.partner }}</h4>
+            <p>{{ $t(video.type) }}</p>
+          </figcaption>
           <div class="video-frame">
-            <iframe :title="`${video.title} — video`" :src="`https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:${video.id}?compact=1`" loading="lazy" allowfullscreen></iframe>
+            <iframe :title="`${video.partner} — ${$t(video.type)} — video`" :src="`https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:${video.id}?compact=1`" loading="lazy" allowfullscreen></iframe>
           </div>
         </figure>
       </section>
@@ -85,10 +88,10 @@ export default {
       project: projectContent.acmilan,
       projectContent,
       videos: [
-        { title: 'Generali - Stadium Naming Rights Partner', id: '7521672389727019009' },
-        { title: 'Boggi - Formalwear Partner', id: '7506381198793826304' },
-        { title: 'Clivet - Milanello Naming Rights Partner', id: '7377281439555338240' },
-        { title: 'DHL - Logistics', id: '7487813113761726465' },
+        { partner: 'Generali', type: 'Stadium Naming Rights Partner', id: '7521672389727019009' },
+        { partner: 'Boggi', type: 'Formalwear Partner', id: '7506381198793826304' },
+        { partner: 'Clivet', type: 'Milanello Naming Rights Partner', id: '7377281439555338240' },
+        { partner: 'DHL', type: 'Logistics', id: '7487813113761726465' },
       ],
     }
   },
@@ -166,10 +169,14 @@ export default {
   max-width: 820px;
 }
 
+.results-intro {
+  margin-top: 1.5em;
+}
+
 .partnership-videos {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 30px;
+  grid-template-columns: 1fr;
+  gap: 48px;
   margin-top: 40px;
 }
 
@@ -177,9 +184,18 @@ export default {
   margin: 0;
 }
 
-.partnership-video h4 {
+.partnership-video figcaption {
   margin-bottom: 12px;
-  text-wrap: balance;
+}
+
+.partnership-video h4 {
+  margin-bottom: 0;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.partnership-video figcaption p {
+  margin: 0;
 }
 
 .video-frame {
@@ -198,7 +214,7 @@ export default {
 
 @media (max-width: 767.98px) {
   .partnership-videos {
-    grid-template-columns: 1fr;
+    gap: 30px;
   }
 }
 
