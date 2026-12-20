@@ -3,7 +3,7 @@
     <div class="container pt-4">
       <ProjectHeader />
       <ProjectIntro
-        title="Branded Event"
+        title="Branded Events"
         :subtitle="project.intro" :project-type="project.projectType"
       :pill1="project.pill1" :pill2="project.pill2" :pill3="project.pill3" />
       <div class="pt-md-3 d-none d-md-block">

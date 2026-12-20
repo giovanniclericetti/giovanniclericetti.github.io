@@ -2,16 +2,17 @@
 export default {
   "acmilan": {
     "projectType": "Work Project",
-    "title": "ACM Commercial Decks",
+    "title": "Commercial Decks",
     "bio": "Presentation design, commercial storytelling and visual mockups supporting AC Milan's partnerships.",
     "overview": "Design and development of sponsorship presentations, commercial proposals and supporting visual materials for AC Milan's partnership activities. Working with the Commercial, Marketing and Strategy teams, I help structure complex information and partnership opportunities into clear, engaging presentations that reflect the Club's visual identity. The work also includes mockups and visual simulations showing how potential partnerships could take shape across physical spaces and communication channels. Each presentation is tailored to its audience and commercial objectives, with particular attention to narrative structure, information hierarchy and graphic consistency. Only a limited selection of this work can be shown due to confidentiality requirements.",
     "pill1": "NDA",
     "pill2": "Presentation",
-    "pill3": "Mockup"
+    "pill3": "Mockup",
+    "resultsIntro": "For this very reason, I can't show anything except the results of some of the partnerships I had the chance to help bring to life."
   },
   "acm-partner-visibility": {
     "projectType": "Work Project",
-    "title": "ACM Partner Visibility",
+    "title": "Partner Visibility",
     "bio": "Partner visibility for AC Milan across venues, media environments and co-branded communications.",
     "overview": "AC Milan's commercial partnerships appear in many settings, from training facilities and stadium spaces to media environments, digital channels and communication materials. My work involves designing and adapting partner branding applications so that visibility reflects each agreement while remaining consistent with the Club's identity. Alongside the individual assets, the work involves updating layouts, applying brand guidelines, preparing production files and checking the quality of final materials. The aim is to maintain visual continuity across very different formats while responding to the specific requirements of each partnership and environment.",
     "pill1": "Venue Branding",
@@ -33,7 +34,7 @@ export default {
   },
   "acm-branded-events": {
     "projectType": "Work Project",
-    "title": "Branded Event",
+    "title": "Branded Events",
     "bio": "Designing and adapting event identities for AC Milan and its partners across different venues.",
     "intro": "Designing and adapting **event identities** for AC Milan and its partners across different **venues**.",
     "pill1": "Event Identity",

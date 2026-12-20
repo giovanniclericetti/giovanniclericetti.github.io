@@ -9,7 +9,7 @@
       <ProjectHeader/>
 
       <Project-Intro
-        title="ACM Commercial Decks"
+        title="Commercial Decks"
         :subtitle="project.bio" :project-type="project.projectType"
 
       :pill1="project.pill1" :pill2="project.pill2" :pill3="project.pill3" />
@@ -44,50 +44,26 @@
 
         </div>
 
-      <b-row>
-        <b-col cols="12" md="7">
+      <section class="overview">
+        <h4 aria-level="2">{{ $t(" Project Overview ", "acmilan.overviewTitle") }}</h4>
+        <p>{{ $t(project.overview) }}</p>
+        <p>{{ $t(project.resultsIntro) }}</p>
+      </section>
 
-          <h4 aria-level="2">{{ $t(" Project Overview ", "acmilan.overviewTitle") }}</h4>
-          <p>{{ $t(project.overview) }}</p>
-
-          <slot name="link2">
-          </slot>
-
-
-        </b-col>
-
-        <b-col cols="12" md="5" class="pl-md-5">
-
-
-          <h4 aria-level="2" class="mt-4 mt-md-0">{{ $t(" Tools ") }}</h4>
-          <p> Keynote, PowerPoint, Figma, Figma Slides, Photoshop, Illustrator, Midjourney, OpenAI, Asana </p>
-
-          <div class="mt-md-5 mt-4">
-            <a href="          https://www.linkedin.com/posts/activity-7207066977016754177-HIoz?utm_source=share&utm_medium=member_desktop&rcm=ACoAADGmc5MBRFlV2ZhxOY7sTc3zelk5nsUZlMk
-" target="_blank" rel="noopener noreferrer">
-              <ProjectLink textlink="ACM Brand Design Reel 23/24"></ProjectLink>
-            </a>
+      <section class="partnership-videos" :aria-label="$t('Partnership results')">
+        <figure v-for="video in videos" :key="video.id" class="partnership-video">
+          <figcaption><h4 aria-level="3">{{ video.title }}</h4></figcaption>
+          <div class="video-frame">
+            <iframe :title="`${video.title} — video`" :src="`https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:${video.id}?compact=1`" loading="lazy" allowfullscreen></iframe>
           </div>
-
-
-
-        </b-col>
-      </b-row>
-
-
-
-
-
-      <div>
-
-      </div>
-
+        </figure>
+      </section>
 
       <ProjectNextPrevious
         thumbnail="/images/acm-partner-visibility/9d3325330553433f.jpg"
         class="column card-large biowhite acmilan2"
         to="/acm-partner-visibility"
-        nextproject="ACM Partner Visibility"
+        nextproject="Partner Visibility"
       :pill1="projectContent['acm-partner-visibility'].pill1" :pill2="projectContent['acm-partner-visibility'].pill2" :pill3="projectContent['acm-partner-visibility'].pill3" :bionext="projectContent['acm-partner-visibility'].bio" />
 
 
@@ -104,7 +80,18 @@
 <script>
 import projectContent from '~/utils/project-content'
 export default {
-  data() { return { project: projectContent.acmilan, projectContent } },
+  data() {
+    return {
+      project: projectContent.acmilan,
+      projectContent,
+      videos: [
+        { title: 'Generali - Stadium Naming Rights Partner', id: '7521672389727019009' },
+        { title: 'Boggi - Formalwear Partner', id: '7506381198793826304' },
+        { title: 'Clivet - Milanello Naming Rights Partner', id: '7377281439555338240' },
+        { title: 'DHL - Logistics', id: '7487813113761726465' },
+      ],
+    }
+  },
   name: 'ac-milan',
 
 
@@ -173,6 +160,46 @@ export default {
 
 .ref-video{
   height: 530px;
+}
+
+.overview {
+  max-width: 820px;
+}
+
+.partnership-videos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.partnership-video {
+  margin: 0;
+}
+
+.partnership-video h4 {
+  margin-bottom: 12px;
+  text-wrap: balance;
+}
+
+.video-frame {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: var(--radius-medium, 20px);
+  background: #000;
+
+  iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .partnership-videos {
+    grid-template-columns: 1fr;
+  }
 }
 
 .quartapill {

@@ -68,7 +68,7 @@ export default {
           to: 'acmilan3',
         },
         'commercial-presentation': {
-          projectname: 'Commercial Presentation',
+          projectname: 'Commercial Decks',
           bio: projectContent.acmilan.bio,
           pill1: projectContent.acmilan.pill1, pill2: projectContent.acmilan.pill2, pill3: projectContent.acmilan.pill3,
           thumbnail: '/images/covers/milan/commercial-presentation.png',
