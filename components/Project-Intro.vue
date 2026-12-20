@@ -3,7 +3,7 @@
   <div class="project-intro">
 
     <h1 class="titoloprog"> {{ $t(title) }} </h1>
-    <p class="subtitle"> {{ $t(subtitle) }}</p>
+    <p class="subtitle"><RichText :text="subtitle" /></p>
 
     <div class="project-pills d-md-block d-none">
       <b-badge v-if="projectType" pill class="pills project-type-pill mx-0 mr-2 my-3 p-2 px-3">{{ $t(projectType) }}</b-badge>

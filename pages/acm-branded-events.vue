@@ -4,7 +4,7 @@
       <ProjectHeader />
       <ProjectIntro
         title="Branded Event"
-        :subtitle="project.bio" :project-type="project.projectType"
+        :subtitle="project.intro" :project-type="project.projectType"
       :pill1="project.pill1" :pill2="project.pill2" />
       <div class="pt-md-3 d-none d-md-block">
         <div v-responsive-background="'/images/acm-branded-events/cover.jpg'" data-image-src="/images/acm-branded-events/cover.jpg" class="cover-parallax" :aria-label="$t(&quot;Summer of Bud branded installation&quot;)" data-parallax-image v-parallax role="img"></div>
@@ -15,7 +15,7 @@
       <section class="project-section" aria-labelledby="section-0">
         <div class="section-copy">
           <h4 aria-level="2" id="section-0">{{ $t("Christmas Party 2026", "acm-branded-events.sections.0.title") }}</h4>
-          <p>{{ $t(project.sections[0].description) }}</p>
+          <p><RichText :text="project.sections[0].description" /></p>
         </div>
         <div class="gallery-row" style="--columns: 0.92fr 1.32fr 0.7fr">
           <div v-responsive-background="'/images/acm-branded-events/christmas-entrance.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/christmas-entrance.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Branded screens at the Christmas party entrance&quot;)" style="--image-ratio: 0.92"></div>
@@ -40,7 +40,7 @@
       <section class="project-section" aria-labelledby="section-1">
         <div class="section-copy">
           <h4 aria-level="2" id="section-1">{{ $t("The Summer of Bud", "acm-branded-events.sections.1.title") }}</h4>
-          <p>{{ $t(project.sections[1].description) }}</p>
+          <p><RichText :text="project.sections[1].description" /></p>
         </div>
         <div class="gallery-row" style="--columns: 1.6fr 1.36fr">
           <div v-responsive-background="'/images/acm-branded-events/summer-of-bud-installation.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/summer-of-bud-installation.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Summer of Bud branded installation&quot;)" style="--image-ratio: 1.6"></div>
@@ -55,7 +55,7 @@
       <section class="project-section" aria-labelledby="section-2">
         <div class="section-copy">
           <h4 aria-level="2" id="section-2">{{ $t("Corporate Event", "acm-branded-events.sections.2.title") }}</h4>
-          <p>{{ $t(project.sections[2].description) }}</p>
+          <p><RichText :text="project.sections[2].description" /></p>
         </div>
         <div class="gallery-row" style="--columns: 1.06fr 1.25fr 0.67fr">
           <div v-responsive-background="'/images/acm-branded-events/corporate-game-changers.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/corporate-game-changers.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Game Changers corporate event materials&quot;)" style="--image-ratio: 1.06"></div>
@@ -140,7 +140,6 @@ export default {
   padding: 48px 0;
 }
 .section-copy p {
-  white-space: pre-line;
   text-wrap: pretty;
   margin-bottom: 0;
 }

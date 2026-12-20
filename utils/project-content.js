@@ -36,20 +36,21 @@ export default {
     "projectType": "Work Project",
     "title": "Branded Event",
     "bio": "Designing and adapting event identities for AC Milan and its partners across different venues.",
+    "intro": "Designing and adapting **event identities** for AC Milan and its partners across different **venues**.",
     "pill1": "Branding",
     "pill2": "Activations",
     "sections": [
       {
         "title": "Christmas Party 2026",
-        "description": "For Christmas 2026, the project covered four parties over three days: Partners, press, youth academy and staff. All of them took place at San Siro, so a single master identity was created and adapted to each event.\n\nThe work ranges from the stadium’s digital screens to the setup, from the menu to the letterboxes. It also includes a partner video and a LED wall showing photos of moments shared between AC Milan and its partners."
+        "description": "For Christmas 2026, the project covered **four parties over three days**: Partners, press, youth academy and staff. All of them took place at **San Siro**, so a single **master identity** was created and adapted to each event. The work ranges from the **stadium’s digital screens** to the setup, from the menu to the letterboxes. It also includes a **partner video** and a **LED wall** showing photos of moments shared between AC Milan and its partners."
       },
       {
         "title": "The Summer of Bud",
-        "description": "In summer 2026, AC Milan’s events were brought together under the “Summer of Bud” brand. The project includes a simple identity and a system of flexible applications designed to fit every occasion. Examples include the Partner Day at Milanello and the San Siro concert season, including Bruno Mars."
+        "description": "In summer 2026, AC Milan’s events were brought together under the **“Summer of Bud”** brand. The project includes a **simple identity** and a system of **flexible applications** designed to fit every occasion. Examples include the **Partner Day at Milanello** and the **San Siro concert season**, including **Bruno Mars**."
       },
       {
         "title": "Corporate Event",
-        "description": "Design of visual materials and branded setups for corporate events and partner initiatives, with each application adapted to its setting and brand identity. Examples include business events at Terrazza Martini, Casa Milan and San Siro’s hospitality areas.\n\nThe work covers backdrops, screen graphics and physical branding materials, and follows the whole process from final artwork to production coordination and on-site setup."
+        "description": "Design of **visual materials** and **branded setups** for corporate events and partner initiatives, with each application adapted to its setting and brand identity. Examples include business events at **Terrazza Martini**, **Casa Milan** and **San Siro’s hospitality areas**. The work covers backdrops, screen graphics and physical branding materials, and follows the whole process from **final artwork** to **production coordination** and **on-site setup**."
       }
     ]
   },
