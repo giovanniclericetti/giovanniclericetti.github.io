@@ -31,6 +31,13 @@
           </template>
         </AboutCvElement>
 
+    <h4 aria-level="2" class="gradient mt-5 ">   <a href="/documents/giovanniclericetti.pdf" download="Giovanni-Clericetti-CV.pdf" style="text-decoration: none; display: inline-flex; align-items: center;">
+
+
+
+          <HeaderIcon symbol="down-right" id-suffix="-resume-desktop" class="mr-2" :size="30" style="flex-shrink: 0" />
+          <span class="hover-underline-animation gradient downloadcv">{{ $t(" Download Resume ") }}</span> </a>
+        </h4>
       </b-col>
 
       <b-col cols="12" lg="5">
@@ -161,13 +168,6 @@
           </template>
         </AboutCvElement>
 
-    <h4 aria-level="2" class="gradient mt-5 ">   <a href="/documents/giovanniclericetti.pdf" download="Giovanni-Clericetti-CV.pdf" style="text-decoration: none; display: inline-flex; align-items: center;">
-
-
-
-          <HeaderIcon symbol="down-right" id-suffix="-resume-desktop" class="mr-2" :size="30" style="flex-shrink: 0" />
-          <span class="hover-underline-animation gradient downloadcv">{{ $t(" Download Resume ") }}</span> </a>
-        </h4>
       </b-col>
     </b-row>
 
@@ -216,10 +216,3 @@ a:hover {
 
 </style>
 
-<style scoped>
-@media (min-width: 992px) {
-  .software-tools-entry {
-    width: 70%;
-  }
-}
-</style>
