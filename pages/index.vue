@@ -173,7 +173,7 @@ a:hover {
   .portfolio-shell main .index .homepage-intro .titleindex {
     width: 100%;
     font-size: clamp(30px, 9.2vw, 42px);
-    line-height: 1.16;
+    line-height: 1.3;
     letter-spacing: -0.02em;
     text-wrap: balance;
     overflow-wrap: break-word;
