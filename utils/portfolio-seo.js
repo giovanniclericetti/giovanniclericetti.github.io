@@ -3,14 +3,14 @@ import heroes from './hero-images.json'
 import italianSeo from '../locales/it-seo.json'
 
 const origin = 'https://portfolio-giovanniclericetti.vercel.app'
-export const portfolioTitle = 'Giovanni Clericetti — Visual & Brand Designer | Sports & Commercial Design'
-export const portfolioDescription = 'Portfolio of Giovanni Clericetti, Milan-based Visual & Brand Designer working across sports, commercial partnerships, brand identities, digital experiences and live production.'
+export const portfolioTitle = 'Giovanni Clericetti — Commercial & Brand Designer | Sports & Partnerships'
+export const portfolioDescription = 'Portfolio of Giovanni Clericetti, Milan-based Commercial & Brand Designer working across sports, commercial partnerships, brand identities, digital experiences and live production.'
 
 export function portfolioSeo(path, language = 'en') {
   const route = path.replace(/\/$/, '') || '/'
   const project = projects[route.slice(1)]
   const localized = language === 'it' ? italianSeo[route] : undefined
-  const title = localized ? localized.title : project ? `${project.title} — Giovanni Clericetti` : route === '/about' ? 'About — Giovanni Clericetti | Visual & Brand Designer' : portfolioTitle
+  const title = localized ? localized.title : project ? `${project.title} — Giovanni Clericetti` : route === '/about' ? 'About — Giovanni Clericetti | Commercial & Brand Designer' : portfolioTitle
   const description = localized ? localized.description : project ? project.bio : portfolioDescription
   const isPortfolioBanner = route === '/' || route === '/about'
   const imagePath = isPortfolioBanner ? '/images/social/giovanni-clericetti.jpg' : route === '/acmilan' ? '/images/covers/cards/milan-card.jpg' : route === '/acm-partner-visibility'

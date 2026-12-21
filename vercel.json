@@ -47,5 +47,24 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/:dir(images|optimized)/:path*",
+      "missing": [
+        {
+          "type": "header",
+          "key": "referer",
+          "value": "https://(www\\.)?(giovanniclericetti\\.com|portfolio-giovanniclericetti\\.vercel\\.app|portfolio-[a-z0-9-]+-giovanniclericettis-projects\\.vercel\\.app)(/.*)?"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(WhatsApp|facebookexternalhit|Facebot|Twitterbot|LinkedInBot|Slackbot|TelegramBot|Discordbot|Pinterestbot|SkypeUriPreview|Applebot|redditbot|Iframely|Embedly).*"
+        }
+      ],
+      "destination": "/",
+      "permanent": false
+    }
   ]
 }
