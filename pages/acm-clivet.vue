@@ -115,24 +115,18 @@ export default {
   content: none !important;
 }
 
-/* Scroll entrance: each photo rises, opens from a rounded mask and settles
-   from a slight zoom. Uses translate/scale so the parallax transform is untouched. */
+/* Scroll entrance: a simple fade while the photo rises into place. Uses
+   translate so the parallax transform is untouched. */
 .gallery-image.scroll-reveal {
   opacity: 0;
-  translate: 0 56px;
-  scale: 1.04;
-  clip-path: inset(10% 6% 0 6% round var(--radius-medium, 20px));
+  translate: 0 40px;
   transition:
-    opacity 0.7s ease,
-    translate 1.1s cubic-bezier(0.22, 1, 0.36, 1),
-    scale 1.3s cubic-bezier(0.22, 1, 0.36, 1),
-    clip-path 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 0.8s ease,
+    translate 0.9s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .gallery-image.scroll-reveal.is-visible {
   opacity: 1;
   translate: 0 0;
-  scale: 1;
-  clip-path: inset(0 0 0 0 round var(--radius-medium, 20px));
 }
 @media (min-width: 768px) {
   .gallery-row > .gallery-image.scroll-reveal:nth-child(2) { transition-delay: 0.12s; }
