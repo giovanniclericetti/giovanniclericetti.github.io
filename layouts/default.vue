@@ -4,6 +4,7 @@
     <main id="main-content" tabindex="-1"><Nuxt ref="page"/></main>
     <PortfolioCursor />
     <BackToTop />
+    <CvViewer />
   </div>
 </template>
 
