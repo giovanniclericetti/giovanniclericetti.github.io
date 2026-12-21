@@ -58,7 +58,13 @@ async function main() {
         )
       const photographic =
         src.startsWith('/images/acm-partner-visibility/') && !losslessCover
-      const policy = photographic ? 'photo-webp-responsive-v2' : 'lossless-v1'
+      // Everything else gets visually lossless lossy WebP; flat graphics keep a
+      // lossless file whenever it is barely heavier than the lossy one.
+      const policy = photographic
+        ? 'photo-webp-responsive-v2'
+        : losslessCover
+          ? 'lossless-v1'
+          : 'webp-q85-v3'
       const hash = crypto.createHash('sha256').update(input).digest('hex')
       // Inline tiny recognizable previews: no network request on navigation.
       const preview =
@@ -123,47 +129,68 @@ async function main() {
       const variants = [{ width, url: src, bytes: input.length }]
       // Keep the orientation and colour interpretation of the browser's original.
       if (metadata.orientation && metadata.orientation !== 1) continue
+      const encode = async (name, w, options) => {
+        const dest = path.join(root, 'static/optimized', name)
+        let stat = await fs.stat(dest).catch(() => null)
+        if (!stat) {
+          const temporary = dest + '.tmp'
+          await sharp(input)
+            .resize({ width: w, withoutEnlargement: true })
+            .webp(options)
+            .toFile(temporary)
+          await fs.rename(temporary, dest)
+          stat = await fs.stat(dest)
+        }
+        return { name, dest, bytes: stat.size }
+      }
       for (const w of [
         ...new Set([...widths.filter((w) => w < width), width]),
       ]) {
         const quality = w >= 960 ? 94 : 86
-        const name = `${hash.slice(0, 16)}${
-          photographic ? '-q' + quality : ''
-        }-${w}.webp`
-        if (!pending.has(name))
+        const key = `${hash.slice(0, 16)}-${policy}-${w}`
+        if (!pending.has(key))
           pending.set(
-            name,
+            key,
             (async () => {
-              const dest = path.join(root, 'static/optimized', name)
-              let stat = await fs.stat(dest).catch(() => null)
-              if (!stat) {
-                const temporary = dest + '.tmp'
-                await sharp(input)
-                  .resize({ width: w, withoutEnlargement: true })
-                  .webp(
-                    photographic
-                      ? { quality, effort: 4 }
-                      : { lossless: true, effort: 0 }
-                  )
-                  .toFile(temporary)
-                await fs.rename(temporary, dest)
-                stat = await fs.stat(dest)
+              const base = hash.slice(0, 16)
+              let chosen
+              if (photographic) {
+                chosen = await encode(`${base}-q${quality}-${w}.webp`, w, { quality, effort: 4 })
+                chosen.lossy = true
+              } else if (losslessCover) {
+                chosen = await encode(`${base}-${w}.webp`, w, { lossless: true, effort: 0 })
+              } else {
+                const lossy = await encode(`${base}-l85-${w}.webp`, w, {
+                  quality: 85, alphaQuality: 100, smartSubsample: true, effort: 4,
+                })
+                lossy.lossy = true
+                chosen = lossy
+                if (format === 'png') {
+                  const exact = await encode(`${base}-ll-${w}.webp`, w, { lossless: true, effort: 0 })
+                  if (exact.bytes <= lossy.bytes * 1.2) chosen = exact
+                  await fs.unlink((chosen === exact ? lossy : exact).dest)
+                }
               }
               // Never serve a derivative heavier than the untouched source.
-              if (stat.size >= input.length) {
-                await fs.unlink(dest)
+              if (chosen.bytes >= input.length) {
+                await fs.unlink(chosen.dest)
                 return null
               }
-              return { width: w, url: '/optimized/' + name, bytes: stat.size }
+              return {
+                width: w,
+                url: '/optimized/' + chosen.name,
+                bytes: chosen.bytes,
+                ...(chosen.lossy ? { lossy: true } : {}),
+              }
             })()
           )
-        const variant = await pending.get(name)
+        const variant = await pending.get(key)
         if (variant) variants.push(variant)
       }
       manifest[src] = {
         width,
         height,
-        ...(photographic ? { lossy: true } : {}),
+        ...(variants.some((v) => v.lossy) ? { lossy: true } : {}),
         variants: variants.sort(
           (a, b) => a.width - b.width || a.bytes - b.bytes
         ),

@@ -19,7 +19,9 @@
           <img
             v-for="(page, index) in pages"
             :key="page.src"
-            :src="page.src"
+            :src="pageSource(page.src)"
+            :srcset="pageCandidates(page.src)"
+            sizes="(min-width: 900px) 850px, 100vw"
             :width="page.width"
             :height="page.height"
             :alt="$t('Resume page') + ' ' + (index + 1)"
@@ -34,6 +36,7 @@
 
 <script>
 import pages from '~/static/documents/cv/pages.json'
+import { imageCandidates, imageVariant } from '~/utils/portfolio-images'
 
 const PDF = '/documents/giovanniclericetti.pdf'
 
@@ -64,6 +67,9 @@ export default {
     document.documentElement.classList.remove('cv-viewer-open')
   },
   methods: {
+    // WebP versions from the image optimizer, sized to the panel.
+    pageSource(src) { return imageVariant(src, 1280).url },
+    pageCandidates(src) { return imageCandidates(src) },
     show(trigger) {
       this.trigger = trigger
       this.open = true

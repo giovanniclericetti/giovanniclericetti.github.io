@@ -1,4 +1,12 @@
-import previews from '~/generated/image-previews.json'
+// The blurred previews of every image (~280KB compressed) stay out of the main
+// bundle: the server renders them into each page, and the browser fetches the
+// full set as a separate file after the page has started.
+const previews = {}
+export const previewsReady = process.server
+  ? Promise.resolve(Object.assign(previews, require('~/generated/image-previews.json')))
+  : import(/* webpackChunkName: "image-previews" */ '~/generated/image-previews.json')
+      .then((module) => Object.assign(previews, module.default || module))
+      .catch(() => previews)
 import manifest from '~/generated/image-manifest.json'
 
 export function imageSource(src) {

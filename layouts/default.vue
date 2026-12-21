@@ -62,7 +62,7 @@ export default {
       link: [
         ...seo.link,
         ...imagePreloads(this.$route.path),
-        { rel: 'preload', as: 'font', type: 'font/ttf', href: '/font/bricolage-grotesque-variable.ttf', crossorigin: 'anonymous' }
+        { rel: 'preload', as: 'font', type: 'font/woff2', href: '/font/bricolage-grotesque-variable.woff2', crossorigin: 'anonymous' }
       ]
     }
   }
@@ -361,7 +361,7 @@ p2 {
   font-style: normal;
   font-weight: 200 800;
   font-display: swap;
-  src: url(/font/bricolage-grotesque-variable.ttf) format('truetype');
+  src: url(/font/bricolage-grotesque-variable.woff2) format('woff2');
 }
 
 @media (max-width: 768px) {

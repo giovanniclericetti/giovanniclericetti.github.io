@@ -200,14 +200,6 @@
     "sha256": "503972364d460a706107461feaf7224003e643d1872063cbfddadf578b44eb0e"
   },
   {
-    "src": "/images/carachioggia/carachioggia5.svg",
-    "bytes": 3389592,
-    "width": 1120,
-    "height": 421,
-    "format": "svg",
-    "sha256": "75e194bb9696fda6d09e5e79686b2e2c0fdab682f2180c2b37722b5a421eda1c"
-  },
-  {
     "src": "/images/acm-events-matchday/FR3_3362_eSsy4dY7.png",
     "bytes": 3371812,
     "width": 1594,
@@ -728,22 +720,6 @@
     "sha256": "722ab0e82169be0c2f9075d209412055df76ef872b0688cdf00842650d7defec"
   },
   {
-    "src": "/images/covers/sm/acm_sm.svg",
-    "bytes": 369769,
-    "width": 565,
-    "height": 300,
-    "format": "svg",
-    "sha256": "fea4e877f0b62b36d48d2bae4c8ada1fc1491cc77c04700fa49867aed6106de5"
-  },
-  {
-    "src": "/images/covers/hero/acm.svg",
-    "bytes": 369749,
-    "width": 1139,
-    "height": 440,
-    "format": "svg",
-    "sha256": "6ec61ff520d1aa8f10979e455aaca4f718688120c79acc420dfb8ebdeafc773d"
-  },
-  {
     "src": "/images/aboutme/cvbox.png",
     "bytes": 363311,
     "width": 1504,
@@ -848,14 +824,6 @@
     "sha256": "781c86e97bbfcf99b00ff6d2f60584e9ae49ff4981a369c16ae3b71a8fdbaa3a"
   },
   {
-    "src": "/images/covers/next/avi-next.svg",
-    "bytes": 326607,
-    "width": 650,
-    "height": 200,
-    "format": "svg",
-    "sha256": "f54f64d4e77902df3ae52024a65ba1350b1d8364bd5cdb73f99e951e721bf836"
-  },
-  {
     "src": "/images/avi/avi7.jpg",
     "bytes": 324351,
     "width": 2143,
@@ -942,6 +910,14 @@
     "height": 885,
     "format": "jpeg",
     "sha256": "04cb423abe8766ffa9c56edf7e41ebd3d30306f45bb9a8674dedcf04d9702325"
+  },
+  {
+    "src": "/images/carachioggia/carachioggia5.svg",
+    "bytes": 292341,
+    "width": 1120,
+    "height": 421,
+    "format": "svg",
+    "sha256": "3056022270da97f721963b25a84f51098580f183353f645ca523b34c7b2cbf40"
   },
   {
     "src": "/images/avi/avi2.jpg",
@@ -1078,14 +1054,6 @@
     "height": 1300,
     "format": "jpeg",
     "sha256": "981c54f0949a82f693b1feb6ed5d24ca325c9a8b4144771d4449c75dd6b9c6b0"
-  },
-  {
-    "src": "/images/aboutme/spotify.svg",
-    "bytes": 252684,
-    "width": 68,
-    "height": 68,
-    "format": "svg",
-    "sha256": "1a17e7e81a9860c09c311be0e0075dfe3513a1082a37da38ebb2d091198639bb"
   },
   {
     "src": "/images/acm-branded-events/corporate-casa-milan-dinner.jpg",
@@ -1632,6 +1600,22 @@
     "sha256": "a85699000a2dbe60884ac13955f340addf4c1493eec254b479bd0c91aeda1deb"
   },
   {
+    "src": "/images/covers/sm/acm_sm.svg",
+    "bytes": 124514,
+    "width": 565,
+    "height": 300,
+    "format": "svg",
+    "sha256": "fc15c168109392443a0211bea23fdcf1b30f5b2b84c2002cac853cefd60f74e0"
+  },
+  {
+    "src": "/images/covers/hero/acm.svg",
+    "bytes": 124494,
+    "width": 1139,
+    "height": 440,
+    "format": "svg",
+    "sha256": "6200516ab347405742c758750808f7e0ba08e6b45339fb5c99d6f6df9a5f3df4"
+  },
+  {
     "src": "/images/carachioggia/carachioggia9.jpg",
     "bytes": 123195,
     "width": 2240,
@@ -1920,6 +1904,14 @@
     "sha256": "e9f1038217bc05c1cb6836d757c9eff64044e2c5da1ab8d97fc5f6a31851afe8"
   },
   {
+    "src": "/images/covers/next/avi-next.svg",
+    "bytes": 69472,
+    "width": 650,
+    "height": 200,
+    "format": "svg",
+    "sha256": "f75ff46a22b3351857b4082276f6ebca0a173994a964c85ca0f86fe95335bcf3"
+  },
+  {
     "src": "/images/disruptive/disruptive6.jpg",
     "bytes": 66892,
     "width": 2478,
@@ -2142,6 +2134,14 @@
     "height": 600,
     "format": "jpeg",
     "sha256": "c482313f93c894c33578b31ba84c641384ef7d664e0fe0b99c07d99751b8523e"
+  },
+  {
+    "src": "/images/aboutme/spotify.svg",
+    "bytes": 17145,
+    "width": 68,
+    "height": 68,
+    "format": "svg",
+    "sha256": "b91189e016eab4172e6f4540c6dcced225392229664b07bf573c36be947aeff9"
   },
   {
     "src": "/images/covers/cards-sm/disruptive_sm.jpg",

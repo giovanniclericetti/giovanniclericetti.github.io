@@ -4,6 +4,7 @@ import {
   imageSource,
   imageVariant,
   imagePreview,
+  previewsReady,
 } from '~/utils/portfolio-images'
 
 const entries = new Map()
@@ -105,11 +106,21 @@ Vue.directive('responsive-background', {
     const preview = imagePreview(
       options.mobile && window.innerWidth < 768 ? options.mobile : options.src
     )
-    if (preview) {
-      el.style.backgroundImage = `url("${preview}")`
+    const showPreview = (url) => {
+      el.style.backgroundImage = `url("${url}")`
       el.style.backgroundSize = 'cover'
       el.style.backgroundPosition = 'center'
     }
+    if (preview) showPreview(preview)
+    else
+      // On the first page the previews may still be on their way.
+      previewsReady.then(() => {
+        const entry = entries.get(el)
+        const late = imagePreview(
+          options.mobile && window.innerWidth < 768 ? options.mobile : options.src
+        )
+        if (entry && !entry.loaded && late) showPreview(late)
+      })
     const info = imageInfo(options.src)
     if (info)
       el.style.setProperty('--media-ratio', `${info.width} / ${info.height}`)

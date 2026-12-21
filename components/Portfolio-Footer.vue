@@ -64,7 +64,7 @@ export default {
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url('/font/inter-arrow-500.ttf') format('truetype');
+  src: url('/font/inter-arrow-500.woff2') format('woff2');
   unicode-range: U+2197;
 }
 

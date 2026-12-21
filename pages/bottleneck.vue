@@ -138,7 +138,7 @@
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
 
           <div style="overflow: hidden" class="bot-video p-0 m-0 projectbox d-flex justify-content-center align-items-center">
-            <ProjectMotion src="/images/bottleneck/designsystem.mp4" poster="/images/video-posters/designsystem.jpg" :width="2896" :height="1402" :label="$t(project.bio)" />
+            <ProjectMotion src="/images/bottleneck/designsystem.mp4" poster="/images/video-posters/designsystem.jpg" :width="1920" :height="930" :label="$t(project.bio)" />
           </div>
 
         </b-col>
