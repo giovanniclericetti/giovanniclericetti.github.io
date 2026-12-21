@@ -45,8 +45,8 @@ export default {
     return {
       apps: [
         { name: 'Keynote', src: '/images/aboutme/apps/keynote.png', rotate: -10, z: 2 },
-        { name: 'Figma', src: '/images/aboutme/apps/figma.png', rotate: -4, z: 4 },
-        { name: 'Adobe Illustrator', src: '/images/aboutme/apps/illustrator.png', rotate: 5, z: 3 },
+        { name: 'Adobe Illustrator', src: '/images/aboutme/apps/illustrator.png', rotate: -4, z: 3 },
+        { name: 'Figma', src: '/images/aboutme/apps/figma.png', rotate: 3, z: 4 },
         { name: 'ChatGPT', src: '/images/aboutme/apps/chatgpt.png', rotate: 11, z: 1 },
         { name: 'Adobe Photoshop', src: '/images/aboutme/apps/photoshop.png', rotate: 16, z: 0 },
       ],
