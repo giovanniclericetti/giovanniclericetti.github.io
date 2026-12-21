@@ -38,9 +38,15 @@ export default {
     scheduleVisibility() {
       cancelAnimationFrame(this.frame)
       this.frame = requestAnimationFrame(() => {
-        this.visible = window.innerWidth < 992 &&
-          window.scrollY > Math.max(320, window.innerHeight * 0.6)
+        const scrolled = window.scrollY > Math.max(320, window.innerHeight * 0.6)
+        this.visible = scrolled && (window.innerWidth < 992 || this.hasSideRoom())
       })
+    },
+    // On desktop show the button only where it fits beside the content.
+    hasSideRoom() {
+      const content = document.querySelector('#main-content .container')
+      if (!content) return false
+      return window.innerWidth - content.getBoundingClientRect().right >= 112
     },
     scrollToTop() {
       const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -82,7 +88,7 @@ export default {
   transform: translateY(8px);
 }
 @media (min-width: 992px) {
-  .back-to-top-button { display: none; }
+  .back-to-top-button { right: 32px; bottom: 32px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .back-to-top-enter-active,

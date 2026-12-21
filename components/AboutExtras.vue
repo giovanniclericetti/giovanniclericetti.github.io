@@ -48,6 +48,7 @@ export default {
         { name: 'Figma', src: '/images/aboutme/apps/figma.png', rotate: -4, z: 4 },
         { name: 'Adobe Illustrator', src: '/images/aboutme/apps/illustrator.png', rotate: 5, z: 3 },
         { name: 'ChatGPT', src: '/images/aboutme/apps/chatgpt.png', rotate: 11, z: 1 },
+        { name: 'Adobe Photoshop', src: '/images/aboutme/apps/photoshop.png', rotate: 16, z: 0 },
       ],
       photos: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `/images/aboutme/photos/${n}.png`),
       dragging: false,
