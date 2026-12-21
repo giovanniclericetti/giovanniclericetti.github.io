@@ -219,7 +219,7 @@ export default {
 }
 /* Hover: the stack fans out, straightens and grows; the icon under the cursor pops a little more. */
 .tools-box:hover .tool {
-  margin: 0 3px;
+  margin: 0 -2px;
   transform: rotate(calc(var(--r) * 0.3)) translateY(-6px) scale(1.1);
 }
 .tools-box:hover .tool:hover {
