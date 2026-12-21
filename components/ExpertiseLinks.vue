@@ -140,7 +140,7 @@ export default {
 }
 
 /* Supplied icons: white sticker outline, ink strokes, colour and motion on hover. */
-.pi svg { width: 90px; height: 90px; overflow: visible; fill: url(#pi-tint); stroke: var(--ink);
+.pi svg { width: 80px; height: 80px; overflow: visible; fill: url(#pi-tint); stroke: var(--ink);
   stroke-width: 3.88; stroke-linecap: round; stroke-linejoin: round;
   filter: drop-shadow(0 3px 2px #32151c17); }
 .pi .ink { fill: var(--ink); stroke: none; }
