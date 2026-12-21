@@ -13,10 +13,8 @@
       <span><span class="intro-row">working in the Sports</span> <span class="intro-row">Industry, focusing on</span> <span class="intro-row">Brand<br class="d-none d-md-inline"> Communication</span> <span class="intro-row">and Commercial</span> <span class="intro-row">Partnerships.</span></span>
     </h1>
     <h1 v-else class="titleindex italian-intro">
-      <span class="d-lg-none">Ciao! Sono Giovanni, <span class="name gradient">Visual</span> <br><span class="intro-link-word"><span class="name gradient">Designer</span> nel Mondo dello Sport.</span></span>
-      <span class="intro-line d-none d-lg-block">Ciao! Sono Giovanni, <span class="name gradient">Visual Designer</span> nel Mondo</span>
-      <span class="intro-line"><span class="d-none d-lg-inline">dello Sport. </span><br class="d-lg-none">Collaboro con <span class="intro-link-word"><a class="hover-a-underline-animation" href="https://www.acmilan.com/">AC Milan</a>,</span> lavorando a progetti</span>
-      <span class="intro-line">di <strong>Comunicazione Visiva</strong> e <strong>Partnership Commerciali</strong>.</span>
+      <span>Ciao! Sono Giovanni, <strong class="name gradient">Visual Designer</strong></span><br class="d-none d-md-inline">
+      <span>nel Mondo dello Sport, specializzato in Comunicazione<br class="d-none d-md-inline"> di Brand e Partnership Commerciali.</span>
     </h1>
 
     <ExpertiseLinks />
@@ -122,11 +120,6 @@ a:hover {
     font-size: clamp(20px, 2.25vw, 32px);
   }
 
-  .index .intro-line {
-    display: block;
-    white-space: nowrap;
-  }
-
 }
 
 @media (min-width: 768px) and (max-width: 991.98px) {
@@ -188,13 +181,10 @@ a:hover {
   .portfolio-shell main .index .homepage-intro .titleindex .name { font-size: 1em; }
   .index .titleindex br { display: none; }
   .index .english-intro .intro-row { display: inline; white-space: normal; }
-  .index .italian-intro > span > .intro-link-word { white-space: normal; }
 }
 
 @media (min-width: 992px) {
   .index .titleindex { font-size: clamp(28px, 2.6vw, 36px); line-height: 1.4; text-wrap: balance; }
-  .index .intro-line { display: inline; white-space: normal; }
-  .index .italian-intro .intro-line.d-lg-block { display: inline !important; }
   .index .homepage-intro { padding-bottom: 51px; }
 }
 </style>
