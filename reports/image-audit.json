@@ -440,6 +440,14 @@
     "sha256": "92ea2a972f1acff63d60c0de7a454d7e0d42ede1c3e969aa3635342734f74ff3"
   },
   {
+    "src": "/documents/cv/page-1.jpg",
+    "bytes": 678310,
+    "width": 1600,
+    "height": 2265,
+    "format": "jpeg",
+    "sha256": "6d871863063cf62dec6feab387f937afba8fedc74dda9acc9a635db50d37ff19"
+  },
+  {
     "src": "/images/sourdata/sourdata_3.png",
     "bytes": 633251,
     "width": 2240,
@@ -542,6 +550,14 @@
     "height": 1447,
     "format": "jpeg",
     "sha256": "e5e6f242a8526295613c049272e2efc4dc697ed78a3d98378260f2083018f88a"
+  },
+  {
+    "src": "/documents/cv/page-2.jpg",
+    "bytes": 483122,
+    "width": 1600,
+    "height": 2265,
+    "format": "jpeg",
+    "sha256": "00c422f17d91cfd84ae5e6d09e9673da239da525744e1d3d92f3480e16e3edc1"
   },
   {
     "src": "/images/covers/university/referto.png",
@@ -2302,6 +2318,14 @@
     "height": 94,
     "format": "png",
     "sha256": "0356fab5e0fa6646394b5252ac76070f7771af303a191e0317370c083e4e4c0e"
+  },
+  {
+    "src": "/images/aboutme/apps/photoshop.png",
+    "bytes": 3363,
+    "width": 120,
+    "height": 120,
+    "format": "png",
+    "sha256": "29fed3f6f4f5c40aa1fcf7840d31c4f3a034f368c8ee3c810cec83b9790e7146"
   },
   {
     "src": "/images/aboutme/apps/figma.png",

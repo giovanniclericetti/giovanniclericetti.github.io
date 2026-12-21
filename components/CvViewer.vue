@@ -3,7 +3,8 @@
     <div v-if="open" class="cv-viewer" @click.self="close" @keydown="trapFocus">
       <div ref="panel" class="cv-panel" role="dialog" aria-modal="true" :aria-label="$t('Resume preview')">
         <div class="cv-toolbar">
-          <p class="cv-title"><span class="d-none d-sm-inline">Giovanni Clericetti — </span>CV</p>
+          <!-- "My Resume" already means "Scarica il mio CV" on the Italian tiles, so the title has its own Italian. -->
+          <p class="cv-title">{{ $locale.state.language === 'it' ? 'Il mio CV' : 'My Resume' }}</p>
           <div class="cv-actions">
             <a class="cv-download" :href="pdf" download="Giovanni-Clericetti-CV.pdf">
               <span>{{ $t('Download') }}</span>
