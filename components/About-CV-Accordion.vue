@@ -228,51 +228,6 @@
     <div class="accordion lineacc pt-4">
       <b-card no-body class="cardaccordion">
         <b-card-header class="p-0 cardaccordion pb-3" >
-          <b-row tag="button" type="button" v-b-toggle.accordion-4 class="text-left d-flex cardaccordion justify-spa accordion-trigger" >
-            <b-col cols="auto" class=""> <h4 aria-level="2" class="gradient">{{ $t(" Languages ") }}</h4> </b-col>
-            <b-col class="text-right mr-2 ">
-
-              <HeaderIcon
-                bare
-                id-suffix="-accordion-4"
-                :size="38"
-                class="accordion-arrow"
-                :class="{ 'is-open': opened.accordion4 }"
-              />
-            </b-col>
-          </b-row>
-        </b-card-header>
-
-        <b-collapse v-model="opened.accordion4" id="accordion-4" class="cardaccordion pb-4" accordion="">
-          <b-card-body >
-
-        <AboutCvElement category="Italian" class="mt-0">
-          <template #slotcvelement>
-            <p>{{ $t("Native") }}</p>
-          </template>
-        </AboutCvElement>
-
-        <AboutCvElement category="English" class="mt-3">
-          <template #slotcvelement>
-            <p>{{ $t("B2 - IELTS Certification") }}</p>
-          </template>
-        </AboutCvElement>
-
-        <AboutCvElement category="Spanish" class="mt-3">
-          <template #slotcvelement>
-            <p>{{ $t("Basic") }}</p>
-          </template>
-        </AboutCvElement>
-
-          </b-card-body>
-        </b-collapse>
-      </b-card>
-
-    </div>
-
-    <div class="accordion lineacc lineaccsott  pt-4">
-      <b-card no-body class="cardaccordion">
-        <b-card-header class="p-0 cardaccordion pb-3" >
           <b-row tag="button" type="button" v-b-toggle.accordion-5 class="text-left d-flex cardaccordion justify-spa accordion-trigger" >
             <b-col cols="auto" class=""> <h4 aria-level="2" class="gradient">{{ $t(" Software and Tools ") }}</h4> </b-col>
             <b-col class="text-right mr-2 ">
@@ -332,6 +287,51 @@
       </b-card>
 
 
+
+    </div>
+
+    <div class="accordion lineacc lineaccsott  pt-4">
+      <b-card no-body class="cardaccordion">
+        <b-card-header class="p-0 cardaccordion pb-3" >
+          <b-row tag="button" type="button" v-b-toggle.accordion-4 class="text-left d-flex cardaccordion justify-spa accordion-trigger" >
+            <b-col cols="auto" class=""> <h4 aria-level="2" class="gradient">{{ $t(" Languages ") }}</h4> </b-col>
+            <b-col class="text-right mr-2 ">
+
+              <HeaderIcon
+                bare
+                id-suffix="-accordion-4"
+                :size="38"
+                class="accordion-arrow"
+                :class="{ 'is-open': opened.accordion4 }"
+              />
+            </b-col>
+          </b-row>
+        </b-card-header>
+
+        <b-collapse v-model="opened.accordion4" id="accordion-4" class="cardaccordion pb-4" accordion="">
+          <b-card-body >
+
+        <AboutCvElement category="Italian" class="mt-0">
+          <template #slotcvelement>
+            <p>{{ $t("Native") }}</p>
+          </template>
+        </AboutCvElement>
+
+        <AboutCvElement category="English" class="mt-3">
+          <template #slotcvelement>
+            <p>{{ $t("B2 - IELTS Certification") }}</p>
+          </template>
+        </AboutCvElement>
+
+        <AboutCvElement category="Spanish" class="mt-3">
+          <template #slotcvelement>
+            <p>{{ $t("Basic") }}</p>
+          </template>
+        </AboutCvElement>
+
+          </b-card-body>
+        </b-collapse>
+      </b-card>
 
     </div>
 

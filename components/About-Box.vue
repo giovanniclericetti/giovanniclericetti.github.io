@@ -17,7 +17,7 @@
                       <h4 class="tile-label resume-label" style="color: white">{{ $t("My Resume") }}</h4>
                     </div>
                     <div class="boxcv justify-content-center d-flex" style="height: 150%; width: 100%;">
-                      <PortfolioImage ref="cvImage" src="/images/aboutme/cvbox.png" style="transform: translateZ(0); height: 100%; width: auto;"  sizes="269px" />
+                      <PortfolioImage ref="cvImage" src="/images/aboutme/cvbox.png" style="transform: translateZ(0); height: 100%; width: auto; border-radius: 14px;"  sizes="269px" />
                     </div>
                   </div>
                 </a>

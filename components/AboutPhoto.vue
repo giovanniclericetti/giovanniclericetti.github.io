@@ -22,7 +22,7 @@
 
             <div class=" justify-content-center d-flex" style="height: 200%; width: 100%;">
 
-              <PortfolioImage alt="" ref="cvImage" style="height: 100%; width: auto;" src="/images/aboutme/cvbox.png"  sizes="203px" />
+              <PortfolioImage alt="" ref="cvImage" style="height: 100%; width: auto; border-radius: 12px;" src="/images/aboutme/cvbox.png"  sizes="203px" />
 
             </div>
           </a>

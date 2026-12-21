@@ -89,6 +89,7 @@ export default {
   display: block;
   width: 60%;
   height: auto;
+  border-radius: 12px;
   margin: 0 auto;
 }
 

@@ -11,41 +11,23 @@
 
         <AboutWorkExperience group="other" />
 
-        <h4 aria-level="2" class="gradient mt-md-5 mt-4">{{ $t(" Software and Tools ") }}</h4>
+        <h4 aria-level="2" class="gradient mt-md-5 mt-4">{{ $t(" Languages ") }}</h4>
 
-        <AboutCvElement category="Design Tools" class="software-tools-entry">
+        <AboutCvElement category="Italian">
           <template #slotcvelement>
-            <p>Figma, Illustrator, Photoshop, InDesign, Lightroom, Premiere Pro, After Effects, Audition</p>
+            <p>{{ $t("Native") }}</p>
           </template>
         </AboutCvElement>
 
-        <AboutCvElement category="Presentations" class="software-tools-entry">
+        <AboutCvElement category="English">
           <template #slotcvelement>
-            <p>Keynote, Figma Slides, PowerPoint, Slides.com</p>
+            <p>{{ $t("B2 - IELTS Certification") }}</p>
           </template>
         </AboutCvElement>
 
-        <AboutCvElement category="AI Tools" class="software-tools-entry">
+        <AboutCvElement category="Spanish">
           <template #slotcvelement>
-            <p>{{ $t("ChatGPT, Claude, Envato Labs, Nano Banana, Midjourney, Gemini, Photoshop AI") }}</p>
-          </template>
-        </AboutCvElement>
-
-        <AboutCvElement category="Digital Signage &amp; Live Production" class="software-tools-entry">
-          <template #slotcvelement>
-            <p>FluidNEXT, MagicINFO</p>
-          </template>
-        </AboutCvElement>
-
-        <AboutCvElement category="Other Tools" class="software-tools-entry">
-          <template #slotcvelement>
-            <p>{{ $t("Miro, Word, Excel, Teams, Getty Images") }}</p>
-          </template>
-        </AboutCvElement>
-
-        <AboutCvElement category="Coding &amp; Website" class="software-tools-entry">
-          <template #slotcvelement>
-            <p>{{ $t("HTML, CSS, JavaScript, Nuxt, Figma Sites, Vue, Bootstrap, WordPress, Framer") }}</p>
+            <p>{{ $t("Basic") }}</p>
           </template>
         </AboutCvElement>
 
@@ -141,23 +123,41 @@
           </template>
         </AboutCvElement>
 
-        <h4 aria-level="2" class="gradient mt-md-5 mt-4">{{ $t(" Languages ") }}</h4>
+        <h4 aria-level="2" class="gradient mt-md-5 mt-4">{{ $t(" Software and Tools ") }}</h4>
 
-        <AboutCvElement category="Italian">
+        <AboutCvElement category="Design Tools" class="software-tools-entry">
           <template #slotcvelement>
-            <p>{{ $t("Native") }}</p>
+            <p>Figma, Illustrator, Photoshop, InDesign, Lightroom, Premiere Pro, After Effects, Audition</p>
           </template>
         </AboutCvElement>
 
-        <AboutCvElement category="English">
+        <AboutCvElement category="Presentations" class="software-tools-entry">
           <template #slotcvelement>
-            <p>{{ $t("B2 - IELTS Certification") }}</p>
+            <p>Keynote, Figma Slides, PowerPoint, Slides.com</p>
           </template>
         </AboutCvElement>
 
-        <AboutCvElement category="Spanish">
+        <AboutCvElement category="AI Tools" class="software-tools-entry">
           <template #slotcvelement>
-            <p>{{ $t("Basic") }}</p>
+            <p>{{ $t("ChatGPT, Claude, Envato Labs, Nano Banana, Midjourney, Gemini, Photoshop AI") }}</p>
+          </template>
+        </AboutCvElement>
+
+        <AboutCvElement category="Digital Signage &amp; Live Production" class="software-tools-entry">
+          <template #slotcvelement>
+            <p>FluidNEXT, MagicINFO</p>
+          </template>
+        </AboutCvElement>
+
+        <AboutCvElement category="Other Tools" class="software-tools-entry">
+          <template #slotcvelement>
+            <p>{{ $t("Miro, Word, Excel, Teams, Getty Images") }}</p>
+          </template>
+        </AboutCvElement>
+
+        <AboutCvElement category="Coding &amp; Website" class="software-tools-entry">
+          <template #slotcvelement>
+            <p>{{ $t("HTML, CSS, JavaScript, Nuxt, Figma Sites, Vue, Bootstrap, WordPress, Framer") }}</p>
           </template>
         </AboutCvElement>
 

@@ -432,14 +432,6 @@
     "sha256": "92ea2a972f1acff63d60c0de7a454d7e0d42ede1c3e969aa3635342734f74ff3"
   },
   {
-    "src": "/documents/cv/page-1.jpg",
-    "bytes": 678310,
-    "width": 1600,
-    "height": 2265,
-    "format": "jpeg",
-    "sha256": "6d871863063cf62dec6feab387f937afba8fedc74dda9acc9a635db50d37ff19"
-  },
-  {
     "src": "/images/sourdata/sourdata_3.png",
     "bytes": 633251,
     "width": 2240,
@@ -456,12 +448,28 @@
     "sha256": "0c805be3a45bdef0edc6686331de6b438c6fee83b736f842a6e6134573a44f32"
   },
   {
+    "src": "/images/aboutme/cvbox.png",
+    "bytes": 597825,
+    "width": 1504,
+    "height": 1934,
+    "format": "png",
+    "sha256": "4d97de56f2d194d92b908853124f0ac08ddd9524a145d35fe573bd27bdd31829"
+  },
+  {
     "src": "/images/acm-partner-visibility/b124a2fd1b9b811b.jpg",
     "bytes": 593367,
     "width": 1407,
     "height": 1080,
     "format": "jpeg",
     "sha256": "cbd0c987fdd90744bb7166692ec9ea67944f391a5ef1698e4be6333db6d64de1"
+  },
+  {
+    "src": "/documents/cv/page-1.jpg",
+    "bytes": 591067,
+    "width": 1600,
+    "height": 2112,
+    "format": "jpeg",
+    "sha256": "80018a27bce6877e0987c882eac6aab5dd081b605a26f62c00be8d07616e6531"
   },
   {
     "src": "/images/avi/avi14.jpg",
@@ -542,14 +550,6 @@
     "height": 1447,
     "format": "jpeg",
     "sha256": "e5e6f242a8526295613c049272e2efc4dc697ed78a3d98378260f2083018f88a"
-  },
-  {
-    "src": "/documents/cv/page-2.jpg",
-    "bytes": 483122,
-    "width": 1600,
-    "height": 2265,
-    "format": "jpeg",
-    "sha256": "00c422f17d91cfd84ae5e6d09e9673da239da525744e1d3d92f3480e16e3edc1"
   },
   {
     "src": "/images/covers/university/referto.png",
@@ -718,14 +718,6 @@
     "height": 1108,
     "format": "jpeg",
     "sha256": "722ab0e82169be0c2f9075d209412055df76ef872b0688cdf00842650d7defec"
-  },
-  {
-    "src": "/images/aboutme/cvbox.png",
-    "bytes": 363311,
-    "width": 1504,
-    "height": 1934,
-    "format": "png",
-    "sha256": "17b4730a2dd984b0f7f439dd61a3ee2f4925034e5d6b99e48709d6049b45e8d3"
   },
   {
     "src": "/images/acm-branded-events/christmas-menu.jpg",

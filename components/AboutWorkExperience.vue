@@ -72,7 +72,7 @@ export default {
         },
         {
           company: 'IT Carlo Acutis',
-          period: '2026–Present',
+          period: '2026–2027',
           logo: 'itca',
           url: 'https://itcarloacutis.it/',
           role: 'Graphic Design Lab Teacher',
