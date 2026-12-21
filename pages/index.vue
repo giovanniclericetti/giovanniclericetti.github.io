@@ -13,7 +13,7 @@
       <span><span class="intro-row">working in the Sports</span> <span class="intro-row">Industry, focusing on</span> <span class="intro-row">Brand<br class="d-none d-md-inline"> Communication</span> <span class="intro-row">and Commercial</span> <span class="intro-row">Partnerships.</span></span>
     </h1>
     <h1 v-else class="titleindex italian-intro">
-      <span class="d-lg-none">Ciao! Sono Giovanni, <span class="name gradient">Visual</span><br><span class="intro-link-word"><span class="name gradient">Designer</span> nel Mondo dello Sport.</span></span>
+      <span class="d-lg-none">Ciao! Sono Giovanni, <span class="name gradient">Visual</span> <br><span class="intro-link-word"><span class="name gradient">Designer</span> nel Mondo dello Sport.</span></span>
       <span class="intro-line d-none d-lg-block">Ciao! Sono Giovanni, <span class="name gradient">Visual Designer</span> nel Mondo</span>
       <span class="intro-line"><span class="d-none d-lg-inline">dello Sport. </span><br class="d-lg-none">Collaboro con <span class="intro-link-word"><a class="hover-a-underline-animation" href="https://www.acmilan.com/">AC Milan</a>,</span> lavorando a progetti</span>
       <span class="intro-line">di <strong>Comunicazione Visiva</strong> e <strong>Partnership Commerciali</strong>.</span>
@@ -173,18 +173,21 @@ a:hover {
 
 
 
-/* Phones: always the same seven lines; the type scales to the width so no line wraps. */
+/* Phones: large statement type with generous air above and below; the copy
+   wraps naturally in both languages so no line can leave the viewport. */
 @media (max-width: 767.98px) {
-  .index .homepage-intro { container-type: inline-size; }
-  .portfolio-shell main .index .homepage-intro .titleindex.english-intro {
+  .portfolio-shell main .index .homepage-intro { padding-block: 64px 112px; }
+  .portfolio-shell main .index .homepage-intro .titleindex {
     width: 100%;
-    font-size: min(calc(100cqi / 11.1), 36px);
-    line-height: 1.35;
+    font-size: clamp(30px, 9.2vw, 42px);
+    line-height: 1.16;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+    overflow-wrap: break-word;
   }
-  .index .english-intro .intro-row { display: block; white-space: nowrap; }
-}
-
-@media (max-width: 359.98px) {
+  .portfolio-shell main .index .homepage-intro .titleindex .name { font-size: 1em; }
+  .index .titleindex br { display: none; }
+  .index .english-intro .intro-row { display: inline; white-space: normal; }
   .index .italian-intro > span > .intro-link-word { white-space: normal; }
 }
 
