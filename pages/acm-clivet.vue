@@ -58,6 +58,32 @@ import projectContent from '~/utils/project-content'
 export default {
   name: 'AcmClivet',
   data() { return { project: projectContent['acm-clivet'], projectContent } },
+  mounted() {
+    const images = this.$el.querySelectorAll('.gallery-row > .gallery-image')
+    if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    images.forEach((image) => image.classList.add('scroll-reveal'))
+    this.revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(({ isIntersecting, target }) => {
+        if (!isIntersecting) return
+        target.classList.add('is-visible')
+        this.revealObserver.unobserve(target)
+      })
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.12 })
+    // Start once the page transition is over, so the entrance is actually seen.
+    const root = document.documentElement
+    const start = () => images.forEach((image) => this.revealObserver.observe(image))
+    if (!root.classList.contains('page-is-transitioning')) return start()
+    this.transitionWatch = new MutationObserver(() => {
+      if (root.classList.contains('page-is-transitioning')) return
+      this.transitionWatch.disconnect()
+      start()
+    })
+    this.transitionWatch.observe(root, { attributes: true, attributeFilter: ['class'] })
+  },
+  beforeDestroy() {
+    if (this.revealObserver) this.revealObserver.disconnect()
+    if (this.transitionWatch) this.transitionWatch.disconnect()
+  },
 }
 </script>
 
@@ -87,6 +113,29 @@ export default {
 /* Original designs carry no photo credit. */
 .no-credit::after {
   content: none !important;
+}
+
+/* Scroll entrance: each photo rises, opens from a rounded mask and settles
+   from a slight zoom. Uses translate/scale so the parallax transform is untouched. */
+.gallery-image.scroll-reveal {
+  opacity: 0;
+  translate: 0 56px;
+  scale: 1.04;
+  clip-path: inset(10% 6% 0 6% round var(--radius-medium, 20px));
+  transition:
+    opacity 0.7s ease,
+    translate 1.1s cubic-bezier(0.22, 1, 0.36, 1),
+    scale 1.3s cubic-bezier(0.22, 1, 0.36, 1),
+    clip-path 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.gallery-image.scroll-reveal.is-visible {
+  opacity: 1;
+  translate: 0 0;
+  scale: 1;
+  clip-path: inset(0 0 0 0 round var(--radius-medium, 20px));
+}
+@media (min-width: 768px) {
+  .gallery-row > .gallery-image.scroll-reveal:nth-child(2) { transition-delay: 0.12s; }
 }
 
 .image-credits {
