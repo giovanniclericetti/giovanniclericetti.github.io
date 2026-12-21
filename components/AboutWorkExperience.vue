@@ -1,6 +1,6 @@
 <template>
   <div class="work-experience">
-    <article v-for="experience in experiences" :key="experience.company" class="work-experience-item">
+    <article v-for="experience in shown" :key="experience.company" class="work-experience-item">
       <component
         :is="experience.url ? 'a' : 'span'"
         :href="experience.url"
@@ -29,6 +29,11 @@
         </template>
       </AboutCvElement>
       <p class="subtitlecv work-experience-description pr-md-5">{{ $t(experience.description) }}</p>
+      <ul v-if="experience.highlights" class="work-experience-highlights pr-md-5">
+        <li v-for="item in experience.highlights" :key="item.label" class="subtitlecv">
+          <strong>{{ $t(item.label) }}:</strong> {{ $t(item.text) }}
+        </li>
+      </ul>
     </article>
   </div>
 </template>
@@ -36,6 +41,15 @@
 <script>
 export default {
   name: 'AboutWorkExperience',
+  props: {
+    // 'professional' lists the AC Milan role, 'other' the remaining work.
+    group: { type: String, default: 'professional' },
+  },
+  computed: {
+    shown() {
+      return this.experiences.filter((experience) => (experience.group || 'other') === this.group)
+    },
+  },
   data() {
     return {
       experiences: [
@@ -44,12 +58,21 @@ export default {
           period: '2024–Present',
           logo: 'milan',
           url: 'https://www.acmilan.com/it',
-          role: 'Visual & Brand Design Consultant',
-          description: "Visual design and brand communication for AC Milan, with a focus on commercial presentations, partner visibility, branded events and matchday activities. I work with the Commercial, Marketing and Strategy teams to develop materials aligned with the Club's identity across digital channels, physical spaces and live environments. The role also includes event support and live visual operations at San Siro, from coordinating camera operators and incoming television feeds to managing content across the stadium's main screens, LED boards and video towers. Some of the work is subject to confidentiality restrictions.",
+          group: 'professional',
+          role: 'Commercial & Brand Designer',
+          description: "Design and development of visual assets grounded in the Club's brand identity, working across marketing, sales, sponsorship and strategy teams. All activities carried out under strict confidentiality.",
+          highlights: [
+            { label: 'Partner Visibility', text: 'end-to-end management of partner visibility across all Club touchpoints, from San Siro LED walls, press room and pitchside to hospitality, Milanello and the Vismara Sports Centre. Static and animated assets for every format, graphics for new partnership announcements, sets for partner content shoots, and coordination with suppliers for on-site installations.' },
+            { label: 'Sales Presentations & Mockups', text: 'commercial presentations for partners and prospects, with tailored mockups (retouching and AI-assisted tools) simulating activations to support negotiations.' },
+            { label: 'Partnership Guidelines & Brand Control', text: "author of the Club's Partnership Style Guide for co-branded activities; day-to-day review and approval of partner-produced assets." },
+            { label: 'Events & Partner Activations', text: 'physical and digital materials for institutional, commercial and sporting events, from partner forums and corporate events to matchday fan experiences.' },
+            { label: 'Matchday Direction & Hospitality', text: "direction of San Siro's big screen and pitchside displays across pre-, in- and post-match programming; supervision of hospitality lounges, screen content and branded setups." },
+            { label: 'Communications & Football Operations', text: 'confidential presentations for the football department (Milan Futuro, youth divisions, transfers) and institutional presentations with the communications team.' },
+          ],
         },
         {
           company: 'IT Carlo Acutis',
-          period: '2026',
+          period: '2026–Present',
           logo: 'itca',
           url: 'https://itcarloacutis.it/',
           role: 'Graphic Design Lab Teacher',
@@ -149,6 +172,22 @@ export default {
 
 .work-experience-description {
   grid-column: 1 / -1;
+}
+
+.work-experience-highlights {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.work-experience-highlights li + li {
+  margin-top: 10px;
+}
+
+.work-experience-highlights strong {
+  color: #29272b;
+  font-weight: 600;
 }
 
 .work-experience-content ::v-deep h6 {

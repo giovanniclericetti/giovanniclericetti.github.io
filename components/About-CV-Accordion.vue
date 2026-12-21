@@ -23,7 +23,36 @@
         <b-collapse v-model="opened.accordion6" id="accordion-6" class="cardaccordion pb-4" accordion="">
           <b-card-body >
 
-        <AboutWorkExperience />
+        <AboutWorkExperience group="professional" />
+
+          </b-card-body>
+        </b-collapse>
+      </b-card>
+
+    </div>
+
+    <div class="accordion lineacc pt-4">
+      <b-card no-body class="cardaccordion">
+        <b-card-header class="p-0 cardaccordion pb-3" >
+          <b-row tag="button" type="button" v-b-toggle.accordion-7 class="text-left d-flex cardaccordion justify-spa accordion-trigger" >
+            <b-col cols="auto" class=""> <h4 aria-level="2" class="gradient">{{ $t(" Other Work Experience ") }}</h4> </b-col>
+            <b-col class="text-right mr-2 ">
+
+              <HeaderIcon
+                bare
+                id-suffix="-accordion-7"
+                :size="38"
+                class="accordion-arrow"
+                :class="{ 'is-open': opened.accordion7 }"
+              />
+            </b-col>
+          </b-row>
+        </b-card-header>
+
+        <b-collapse v-model="opened.accordion7" id="accordion-7" class="cardaccordion pb-4" accordion="">
+          <b-card-body >
+
+        <AboutWorkExperience group="other" />
 
           </b-card-body>
         </b-collapse>
@@ -61,7 +90,7 @@
 
         <AboutCvElement category="2024" class="mt-3">
           <template #slotcvelement>
-            <p>{{ $t("Erasmus Exchange - Master Digital Design") }}</p>
+            <p>{{ $t("Erasmus Exchange - Master’s in Digital Design") }}</p>
             <p class="subtitlecv"><a class="underlinemobile" href="https://cmd-amsterdam.nl/">Hogeschool van Amsterdam</a>{{ $t(", Amsterdam, NL") }}</p>
           </template>
         </AboutCvElement>
@@ -91,7 +120,7 @@
       <b-card no-body class="cardaccordion">
         <b-card-header class="p-0 cardaccordion pb-3" >
           <b-row tag="button" type="button" v-b-toggle.accordion-2 class="text-left d-flex cardaccordion justify-spa accordion-trigger" >
-            <b-col cols="auto" class=""> <h4 aria-level="2" class="gradient">{{ $t(" Exhibitions and Project Awards ") }}</h4> </b-col>
+            <b-col cols="auto" class=""> <h4 aria-level="2" class="gradient">{{ $t(" Certificates and Exhibitions ") }}</h4> </b-col>
             <b-col class="text-right mr-2 ">
 
               <HeaderIcon
@@ -108,7 +137,13 @@
         <b-collapse v-model="opened.accordion2" id="accordion-2" class="cardaccordion pb-4" accordion="">
           <b-card-body >
 
-        <AboutCvElement category="2023, Polimi Design School" class="mt-0">
+        <AboutCvElement category="2026, DOABLE" class="mt-0">
+          <template #slotcvelement>
+            <p>{{ $t("Creative AI for Brands Certificate") }}</p>
+          </template>
+        </AboutCvElement>
+
+        <AboutCvElement category="2023, Polimi Design School" class="mt-3">
           <template #slotcvelement>
             <p class="exhibition-title">{{ $t("Belonging / Not Belonging - Indie Magazine for social change at La Stecca 3 exhibition space") }}</p>
             <p class="subtitlecv">{{ $t("Presentation of the ") }}<NuxtLink class="underlinemobile" to="/referto">Referto Magazine</NuxtLink>{{ $locale.state.language === 'it' ? '.' : ' project' }}</p>
@@ -258,7 +293,7 @@
 
         <AboutCvElement category="Design Tools" class="software-tools-entry mt-0">
           <template #slotcvelement>
-            <p>Figma, Illustrator, Photoshop, InDesign, Lightroom, Premiere Pro, iMovie, Audition</p>
+            <p>Figma, Illustrator, Photoshop, InDesign, Lightroom, Premiere Pro, After Effects, Audition</p>
           </template>
         </AboutCvElement>
 
@@ -270,7 +305,7 @@
 
         <AboutCvElement category="AI Tools" class="software-tools-entry mt-3">
           <template #slotcvelement>
-            <p>{{ $t("ChatGPT, Claude, EnvatoLab, Nanobanana, Midjourney, Gemini, Photoshop AI") }}</p>
+            <p>{{ $t("ChatGPT, Claude, Envato Labs, Nano Banana, Midjourney, Gemini, Photoshop AI") }}</p>
           </template>
         </AboutCvElement>
 
@@ -282,13 +317,13 @@
 
         <AboutCvElement category="Other Tools" class="software-tools-entry mt-3">
           <template #slotcvelement>
-            <p>{{ $t("Miro, Word, Excel, Teams, GettyImages") }}</p>
+            <p>{{ $t("Miro, Word, Excel, Teams, Getty Images") }}</p>
           </template>
         </AboutCvElement>
 
         <AboutCvElement category="Coding &amp; Website" class="software-tools-entry mt-3">
           <template #slotcvelement>
-            <p>{{ $t("HTML, CSS, JavaScript, Nuxt, Figma Site, Vue, Bootstrap, WordPress, Framer") }}</p>
+            <p>{{ $t("HTML, CSS, JavaScript, Nuxt, Figma Sites, Vue, Bootstrap, WordPress, Framer") }}</p>
           </template>
         </AboutCvElement>
 
@@ -317,6 +352,7 @@ export default {
     return {
       opened: {
         accordion1: false,
+        accordion7: false,
         accordion2: false,
         accordion3: false,
         accordion4: false,

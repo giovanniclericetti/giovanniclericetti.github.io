@@ -5,13 +5,17 @@
         <h4 aria-level="2" class="gradient">{{ $t(" Professional Experience ") }}</h4>
 
 
-        <AboutWorkExperience />
+        <AboutWorkExperience group="professional" />
+
+        <h4 aria-level="2" class="gradient mt-md-5 mt-4">{{ $t(" Other Work Experience ") }}</h4>
+
+        <AboutWorkExperience group="other" />
 
         <h4 aria-level="2" class="gradient mt-md-5 mt-4">{{ $t(" Software and Tools ") }}</h4>
 
         <AboutCvElement category="Design Tools" class="software-tools-entry">
           <template #slotcvelement>
-            <p>Figma, Illustrator, Photoshop, InDesign, Lightroom, Premiere Pro, iMovie, Audition</p>
+            <p>Figma, Illustrator, Photoshop, InDesign, Lightroom, Premiere Pro, After Effects, Audition</p>
           </template>
         </AboutCvElement>
 
@@ -23,7 +27,7 @@
 
         <AboutCvElement category="AI Tools" class="software-tools-entry">
           <template #slotcvelement>
-            <p>{{ $t("ChatGPT, Claude, EnvatoLab, Nanobanana, Midjourney, Gemini, Photoshop AI") }}</p>
+            <p>{{ $t("ChatGPT, Claude, Envato Labs, Nano Banana, Midjourney, Gemini, Photoshop AI") }}</p>
           </template>
         </AboutCvElement>
 
@@ -35,13 +39,13 @@
 
         <AboutCvElement category="Other Tools" class="software-tools-entry">
           <template #slotcvelement>
-            <p>{{ $t("Miro, Word, Excel, Teams, GettyImages") }}</p>
+            <p>{{ $t("Miro, Word, Excel, Teams, Getty Images") }}</p>
           </template>
         </AboutCvElement>
 
         <AboutCvElement category="Coding &amp; Website" class="software-tools-entry">
           <template #slotcvelement>
-            <p>{{ $t("HTML, CSS, JavaScript, Nuxt, Figma Site, Vue, Bootstrap, WordPress, Framer") }}</p>
+            <p>{{ $t("HTML, CSS, JavaScript, Nuxt, Figma Sites, Vue, Bootstrap, WordPress, Framer") }}</p>
           </template>
         </AboutCvElement>
 
@@ -59,7 +63,7 @@
 
         <AboutCvElement category="2024">
           <template #slotcvelement>
-            <p>{{ $t("Erasmus Exchange - Master Digital Design") }}</p>
+            <p>{{ $t("Erasmus Exchange - Master’s in Digital Design") }}</p>
             <p class="subtitlecv"><a class="hover-a-underline-animation" href="https://cmd-amsterdam.nl/">Hogeschool van Amsterdam</a>{{ $t(", Amsterdam, NL") }}</p>
           </template>
         </AboutCvElement>
@@ -78,7 +82,13 @@
           </template>
         </AboutCvElement>
 
-        <h4 aria-level="2" class="gradient mt-md-5 mt-4">{{ $t(" Exhibitions and Project Awards ") }}</h4>
+        <h4 aria-level="2" class="gradient mt-md-5 mt-4">{{ $t(" Certificates and Exhibitions ") }}</h4>
+
+        <AboutCvElement category="2026, DOABLE">
+          <template #slotcvelement>
+            <p>{{ $t("Creative AI for Brands Certificate") }}</p>
+          </template>
+        </AboutCvElement>
 
         <AboutCvElement category="2023, Polimi Design School">
           <template #slotcvelement>
