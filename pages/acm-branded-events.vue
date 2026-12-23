@@ -10,7 +10,7 @@
         <div v-responsive-background="'/images/acm-branded-events/cover.jpg'" data-image-src="/images/acm-branded-events/cover.jpg" class="cover-parallax" :aria-label="$t(&quot;Summer of Bud branded installation&quot;)" data-parallax-image v-parallax role="img"></div>
       </div>
       <div class="cover-mobile d-block d-md-none">
-        <PortfolioImage src="/images/covers/milan/branded-events.jpg" :alt="$t(&quot;Summer of Bud branded installation&quot;)" loading="eager" fetchpriority="high" />
+        <PortfolioImage src="/images/covers/milan/branded-events.jpg" :alt="$t(&quot;Summer of Bud branded installation&quot;)" loading="eager" fetchpriority="high" sizes="(min-width: 576px) 561px, calc((100vw - 30px) * 1.1)" />
       </div>
       <section class="project-section" aria-labelledby="section-0">
         <div class="section-copy">

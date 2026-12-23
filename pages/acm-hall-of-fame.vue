@@ -9,8 +9,8 @@
       <div class="pt-md-3 d-none d-md-block">
         <div v-responsive-background="'/images/acm-hall-of-fame/cover.jpg'" data-image-src="/images/acm-hall-of-fame/cover.jpg" class="cover-parallax no-credit framed" :aria-label="$t(&quot;Emirates Hall of Fame identity and player cards&quot;)" data-parallax-image data-parallax-mode="frame" v-parallax role="img"></div>
       </div>
-      <div class="cover-mobile no-credit framed d-block d-md-none">
-        <PortfolioImage src="/images/acm-hall-of-fame/cover.jpg" :alt="$t(&quot;Emirates Hall of Fame identity and player cards&quot;)" loading="eager" fetchpriority="high" />
+      <div class="cover-mobile d-block d-md-none">
+        <PortfolioImage src="/images/covers/milan/hall-of-fame.jpg" :alt="$t(&quot;Emirates hostesses unveiling the Hall of Fame plate at San Siro&quot;)" loading="eager" fetchpriority="high" sizes="(min-width: 576px) 510px, calc(100vw - 30px)" />
       </div>
       <section class="project-section" aria-labelledby="section-0">
         <div class="section-copy">

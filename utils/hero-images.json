@@ -68,7 +68,7 @@
     {
       "src": "/images/covers/hero/avi.jpg",
       "media": "(max-width: 767px)",
-      "sizes": "(min-width: 576px) 510px, calc(100vw - 30px)"
+      "sizes": "(min-width: 576px) 959px, calc((100vw - 30px) * 1.88)"
     }
   ],
   "/referto": [

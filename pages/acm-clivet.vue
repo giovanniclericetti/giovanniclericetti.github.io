@@ -9,7 +9,7 @@
       <div class="pt-md-3 d-none d-md-block">
         <div v-responsive-background="'/images/acm-clivet/cover.jpg'" data-image-src="/images/acm-clivet/cover.jpg" class="cover-parallax no-credit" :aria-label="$t(&quot;Clivet Christmas campaign and contest postcard&quot;)" data-parallax-image data-parallax-mode="frame" v-parallax role="img"></div>
       </div>
-      <div class="cover-mobile no-credit d-block d-md-none">
+      <div class="cover-mobile cover-natural no-credit d-block d-md-none">
         <PortfolioImage src="/images/acm-clivet/cover.jpg" :alt="$t(&quot;Clivet Christmas campaign and contest postcard&quot;)" loading="eager" fetchpriority="high" />
       </div>
       <section class="project-section" aria-labelledby="section-0">

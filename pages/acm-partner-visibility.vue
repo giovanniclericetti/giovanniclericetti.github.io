@@ -10,7 +10,7 @@
         <div v-responsive-background="'/images/acm-partner-visibility/9d3325330553433f.jpg'" data-image-src="/images/acm-partner-visibility/9d3325330553433f.jpg" class="cover-parallax" :aria-label="$t(&quot;Partner branding at Milanello&quot;)" data-parallax-image v-parallax  role="img"></div>
       </div>
       <div class="cover-mobile d-block d-md-none">
-        <PortfolioImage src="/images/acm-partner-visibility/9d3325330553433f.jpg" :alt="$t(&quot;Partner branding at Milanello&quot;)" loading="eager" fetchpriority="high" />
+        <PortfolioImage src="/images/acm-partner-visibility/9d3325330553433f.jpg" :alt="$t(&quot;Partner branding at Milanello&quot;)" loading="eager" fetchpriority="high" sizes="(min-width: 576px) 1025px, calc((100vw - 30px) * 2.01)" />
       </div>
       <section class="project-section" aria-labelledby="project-overview">
         <div class="section-copy">

@@ -25,11 +25,11 @@
       </div>
 
 
-      <div cols="12" class="pt-0 my-4 cover-mobile d-block d-md-none" >
+      <div cols="12" class="pt-0 my-4 cover-mobile d-block d-md-none cover-left" >
 
         <PortfolioImage :alt="$t(&quot;Audiovisual Identity thesis and blue typographic cover&quot;)" class=""
      src="/images/covers/hero/avi.jpg"
- loading="eager" fetchpriority="high" style="height: auto;" />
+ loading="eager" fetchpriority="high" style="height: auto;" sizes="(min-width: 576px) 959px, calc((100vw - 30px) * 1.88)" />
 
       </div>
 

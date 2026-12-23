@@ -266,10 +266,26 @@
     height: auto;
     max-height: none;
   }
+  /* Every project opens with the same cover height: the university covers'
+     360 x 280 frame, with wider artwork filling it from the centre. */
   .portfolio-shell .cover-mobile img {
     display: block;
     width: 100%;
-    height: auto;
+    height: auto !important;
+    aspect-ratio: 9 / 7 !important;
+    object-fit: cover;
+    object-position: center;
+    background-size: cover !important;
+    background-position: center !important;
+  }
+  /* Covers whose lettering sits on the left keep it in frame. */
+  .portfolio-shell .cover-left img {
+    object-position: 10% center;
+  }
+  /* Artwork that must be seen whole keeps its own proportions. */
+  .portfolio-shell .cover-natural img {
+    aspect-ratio: auto !important;
+    object-fit: initial;
   }
   .portfolio-shell .imgbox .imgproject {
     display: block;
