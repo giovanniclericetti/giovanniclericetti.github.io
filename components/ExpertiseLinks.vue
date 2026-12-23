@@ -2,22 +2,21 @@
   <nav
     class="expertise-links"
     aria-label="Design expertise"
-    @click.capture="open"
-    @mouseover="wake"
-    @mouseleave="awake = null"
-    @focusin="wake"
-    @focusout="awake = null"
+    @mouseover="hover"
+    @mouseleave="hovered = null"
+    @focusin="hover"
+    @focusout="hovered = null"
   >
-    <a href="#university-projects" class="pi" data-icon="visual">
-      <DrawnIcon ref="visual" name="visual" :alive="awake === 'visual'" />
+    <a href="#university-projects" class="pi" data-icon="visual" @click="scrollToProjects">
+      <DrawnIcon name="visual" :active="hovered === 'visual'" />
       <span class="gradient">Visual &amp; Branding</span>
     </a>
     <NuxtLink to="/acm-clivet" class="pi" data-icon="tickets">
-      <DrawnIcon ref="tickets" name="tickets" :alive="awake === 'tickets'" />
+      <DrawnIcon name="tickets" :active="hovered === 'tickets'" />
       <span class="gradient">Partnership Marketing</span>
     </NuxtLink>
     <NuxtLink to="/acmilan" class="pi" data-icon="slides">
-      <DrawnIcon ref="slides" name="slides" :alive="awake === 'slides'" />
+      <DrawnIcon name="slides" :active="hovered === 'slides'" />
       <span class="gradient">Sales Presentation</span>
     </NuxtLink>
   </nav>
@@ -32,40 +31,19 @@ const stopEvents = ['wheel', 'touchstart', 'keydown', 'mousedown']
 export default {
   name: 'ExpertiseLinks',
   components: { DrawnIcon },
-  data: () => ({ awake: null }),
-  beforeDestroy() {
-    this.leaving = null
-    this.stopScroll()
-  },
+  data: () => ({ hovered: null }),
+  beforeDestroy() { this.stopScroll() },
   methods: {
-    wake(event) {
+    hover(event) {
       const link = event.target.closest('.pi')
-      this.awake = link && link.dataset.icon
-    },
-    // The icon plays first, then the link opens; a second click skips the wait.
-    // Captured on the nav so it runs before NuxtLink's own click handler.
-    async open(event) {
-      const link = event.target.closest('.pi')
-      if (!link) return
-      const { icon } = link.dataset
-      const skip = this.leaving === icon
-      const animation = skip ? null : this.$refs[icon].play()
-      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
-      event.preventDefault()
-      if (!skip) {
-        this.leaving = icon
-        await animation
-        if (this.leaving !== icon) return
-      }
-      this.leaving = null
-      if (icon === 'visual') this.scrollToProjects()
-      else this.$router.push(link.getAttribute('href'))
+      this.hovered = link && link.dataset.icon
     },
     // Smoothly scroll to the university projects; the target is re-measured
     // every frame because images above it may still be loading.
-    scrollToProjects() {
+    scrollToProjects(event) {
       const target = document.getElementById('university-projects')
       if (!target) return
+      event.preventDefault()
       this.stopScroll()
       const margin = parseFloat(getComputedStyle(target).scrollMarginTop) || 0
       const destination = () => Math.max(0, target.getBoundingClientRect().top + window.scrollY - margin)

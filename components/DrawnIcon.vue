@@ -4,92 +4,105 @@
     viewBox="0 0 540 540"
     aria-hidden="true"
   >
-    <mask :id="maskId" maskUnits="userSpaceOnUse" x="-150" y="-150" width="840" height="840">
-      <path d="M-150-150H690V690H-150Z" fill="#fff" />
-      <path ref="cover" :d="coverPath(paths)" fill="#000" />
-    </mask>
-    <g :mask="`url(#${maskId})`">
-      <path v-for="stroke in behind" :key="stroke" ref="behind" :d="paths[stroke]" />
+    <defs>
+      <!-- Same colours and direction as the .gradient class. -->
+      <linearGradient :id="`${id}-gradient`" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" stop-color="#FFA857" />
+        <stop offset="1" stop-color="#FF4466" />
+      </linearGradient>
+      <mask :id="`${id}-mask`" maskUnits="userSpaceOnUse" x="-300" y="-300" width="1140" height="1140">
+        <path d="M-300-300H840V840H-300Z" fill="#fff" />
+        <path ref="cover" :d="strokes[cover].d" fill="#000" />
+      </mask>
+    </defs>
+    <g :mask="`url(#${id}-mask)`">
+      <path
+        v-for="stroke in behind"
+        :key="stroke"
+        ref="behind"
+        :d="strokes[stroke].d"
+        :fill="paint(stroke)"
+        fill-opacity="0"
+      />
     </g>
-    <path v-for="stroke in inFront" :key="stroke" ref="inFront" :d="paths[stroke]" />
+    <path
+      v-for="stroke in inFront"
+      :key="stroke"
+      ref="inFront"
+      :d="strokes[stroke].d"
+      :fill="paint(stroke)"
+      fill-opacity="0"
+    />
   </svg>
 </template>
 
 <script>
-import { covers, drawIcon, drawings, DURATION } from '~/utils/handDrawnIcons'
-
-const FRAME = 1000 / 24 // Drawn at 24 frames per second…
-const TAKE = 110 // …with a new shaky line every few frames.
-const WOBBLE = 3.5
+import { drawIcon, drawings, DURATION, fills, HOLD, layers } from '~/utils/handDrawnIcons'
 
 export default {
   name: 'DrawnIcon',
   props: {
     name: { type: String, required: true },
-    // Lets the line tremble, e.g. while the link is hovered.
-    alive: { type: Boolean, default: false },
+    // Plays the animation and holds its last pose, e.g. while the link is hovered.
+    active: { type: Boolean, default: false },
   },
   data() {
-    const { hides } = covers[this.name]
+    const { cover, behind } = layers[this.name]
+    const names = Object.keys(drawings[this.name])
     return {
-      maskId: `drawn-icon-${this.name}`,
-      paths: drawIcon(this.name),
-      behind: hides,
-      inFront: Object.keys(drawings[this.name]).filter(stroke => !hides.includes(stroke)),
+      id: `drawn-${this.name}`,
+      strokes: drawIcon(this.name),
+      cover,
+      behind,
+      // The covering shape comes first, its details are drawn on top of it.
+      inFront: [cover, ...names.filter(stroke => stroke !== cover && !behind.includes(stroke))],
     }
   },
   watch: {
-    alive() { this.run() },
+    active(active) { if (active) this.play() },
   },
   beforeDestroy() { cancelAnimationFrame(this.frame) },
   methods: {
-    // Plays the click animation; resolves when it is over.
-    play() {
-      if (this.calm()) return Promise.resolve()
-      return new Promise(resolve => {
-        this.began = performance.now()
-        this.finish = resolve
-        this.run()
-      })
+    paint(stroke) {
+      return { gradient: `url(#${this.id}-gradient)`, paper: '#fff' }[fills[stroke]] || 'none'
     },
-    calm() { return window.matchMedia('(prefers-reduced-motion: reduce)').matches },
-    run() {
-      if (this.frame || this.calm()) return
-      let drawnAt = 0
+    play() {
+      if (this.frame || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+      const hold = HOLD[this.name]
+      let time = 0
+      let before = performance.now()
       const step = now => {
-        const playing = this.began != null
-        if (playing && now - this.began >= DURATION) {
-          this.began = null
-          this.finish()
-        }
-        if (this.began == null && !this.alive) {
-          this.frame = null
-          this.render(drawIcon(this.name))
+        // Long gaps (a busy or hidden page) do not skip the animation.
+        const next = time + Math.min(50, Math.max(0, now - before))
+        before = now
+        // Hovered: stop at the held pose. Left: go on and settle.
+        time = this.active && time <= hold ? Math.min(hold, next) : next
+        this.frame = null
+        if (time < DURATION) {
+          this.render(drawIcon(this.name, time))
+          this.frame = requestAnimationFrame(step)
           return
         }
-        if (now - drawnAt >= FRAME - 4) {
-          drawnAt = now
-          const time = this.began == null ? null : Math.max(0, now - this.began)
-          this.render(drawIcon(this.name, time, WOBBLE, Math.floor(now / TAKE) % 60))
-        }
-        this.frame = requestAnimationFrame(step)
+        this.render(drawIcon(this.name))
+        // Hovered again while settling.
+        if (this.active) this.play()
       }
       this.frame = requestAnimationFrame(step)
     },
-    coverPath(paths) {
-      return covers[this.name].shapes.map(shape => paths[shape]).join('')
-    },
-    // Straight to the DOM: no component update 24 times per second.
-    render(paths) {
-      this.behind.forEach((stroke, i) => this.$refs.behind[i].setAttribute('d', paths[stroke]))
-      this.inFront.forEach((stroke, i) => this.$refs.inFront[i].setAttribute('d', paths[stroke]))
-      this.$refs.cover.setAttribute('d', this.coverPath(paths))
+    // Straight to the DOM: no component update on every frame.
+    render(strokes) {
+      ['behind', 'inFront'].forEach(layer => this[layer].forEach((stroke, i) => {
+        const path = this.$refs[layer][i]
+        path.setAttribute('d', strokes[stroke].d)
+        path.setAttribute('fill-opacity', strokes[stroke].fill)
+      }))
+      this.$refs.cover.setAttribute('d', strokes[this.cover].d)
     },
   },
 }
 </script>
 
 <style scoped>
-.drawn-icon { overflow: visible; fill: none; stroke: currentColor; stroke-width: 19; stroke-linecap: round; stroke-linejoin: round; }
+.drawn-icon { overflow: visible; stroke: currentColor; stroke-width: 19; stroke-linecap: round; stroke-linejoin: round; }
 .drawn-icon mask path { stroke: none; }
 </style>
