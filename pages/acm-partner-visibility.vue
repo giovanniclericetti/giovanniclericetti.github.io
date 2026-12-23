@@ -59,6 +59,10 @@
             <div v-responsive-background="'/images/acm-partner-visibility/4ad57687a0455563.jpg'" v-parallax data-parallax-image data-image-src="/images/acm-partner-visibility/4ad57687a0455563.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Partner backdrop for a flash interview&quot;)" style="--image-ratio: 1440 / 1080"></div>
           </div>
         </div>
+        <div class="video-frame">
+          <iframe :title="$t(&quot;Rúben Amorim’s pre-derby press conference in front of the partner backdrop — video&quot;)" src="https://www.youtube.com/embed/KPzyqKGW5NA?rel=0&amp;playsinline=1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <a class="video-link" href="https://www.youtube.com/watch?v=KPzyqKGW5NA" target="_blank" rel="noopener">{{ $t("Watch on YouTube") }} ↗</a>
       </section>
       <section class="project-section" aria-labelledby="section-2">
         <div class="section-copy">
@@ -134,6 +138,28 @@ export default {
 .partner-visibility ::v-deep .subtitle {
   max-width: 85%;
   text-wrap: balance;
+}
+.video-frame {
+  position: relative;
+  margin-top: 30px;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: var(--radius-medium, 20px);
+  background: #000;
+}
+.video-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.video-link {
+  display: block;
+  width: fit-content;
+  margin: 12px auto 0;
+  color: var(--color-primary);
+  font-size: 14px;
+  font-weight: 600;
 }
 .section-copy {
   width: 80%;
@@ -229,6 +255,9 @@ export default {
   grid-template-columns: 3fr 4fr 3fr;
 }
 @media (max-width: 767.98px) {
+  .video-frame {
+    margin-top: 16px;
+  }
   .cover-mobile {
     margin-top: 40px;
     margin-bottom: 16px;
