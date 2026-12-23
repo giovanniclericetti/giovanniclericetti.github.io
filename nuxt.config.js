@@ -39,6 +39,7 @@ export default {
     { src: '~/plugins/image-guard.client.js', mode: 'client' },
     { src: '~/plugins/parallax.client.js', mode: 'client' },
     { src: '~/plugins/vue-prlx.js', mode: 'client' },
+    { src: '~/plugins/visite.client.js', mode: 'client' },
   ],
 
   // Auto import components: https://go.nuxtjs.dev/config-components
