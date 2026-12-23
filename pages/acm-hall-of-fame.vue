@@ -35,7 +35,6 @@
           <div v-responsive-background="'/images/acm-hall-of-fame/video-tower.jpg'" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-hall-of-fame/video-tower.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Hall of Fame content on a San Siro video tower&quot;)" style="--image-ratio: 1.31"></div>
           <div v-responsive-background="'/images/acm-hall-of-fame/pitchside-led.jpg'" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-hall-of-fame/pitchside-led.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Hall of Fame predictor on the pitchside LED boards&quot;)" style="--image-ratio: 1.71"></div>
         </div>
-      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
       <section class="project-section" aria-labelledby="section-2">
         <div class="section-copy">
@@ -49,12 +48,12 @@
           <div v-responsive-background="'/images/acm-hall-of-fame/gullit-award.jpg'" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-hall-of-fame/gullit-award.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Ruud Gullit with the Hall of Fame award&quot;)" style="--image-ratio: 1.5"></div>
           <div v-responsive-background="'/images/acm-hall-of-fame/ceremony-group.jpg'" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-hall-of-fame/ceremony-group.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Hall of Fame ceremony on the San Siro pitch&quot;)" style="--image-ratio: 1.48"></div>
         </div>
-      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
         <div class="video-frame">
           <iframe :title="$t(&quot;Ruud Gullit enters the AC Milan Hall of Fame — video&quot;)" src="https://www.youtube.com/embed/Rio97BMeDAw?rel=0&amp;playsinline=1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
         <a class="video-link" href="https://www.youtube.com/watch?v=Rio97BMeDAw" target="_blank" rel="noopener">{{ $t("Watch on YouTube") }} ↗</a>
       </section>
+      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       <ProjectNextPrevious
         thumbnail="/images/acm-branded-events/cover.jpg"
         class="column card-large biowhite branded-event"

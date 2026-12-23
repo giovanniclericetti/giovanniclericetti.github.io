@@ -38,7 +38,6 @@
           <div v-responsive-background="'/images/acm-branded-events/christmas-parking-ledwall.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/christmas-parking-ledwall.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Partner Christmas Gathering LED walls at San Siro&quot;)" style="--image-ratio: 2.24"></div>
           <div v-responsive-background="'/images/acm-branded-events/christmas-stadium-exterior.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/christmas-stadium-exterior.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Holiday greetings on the screens outside San Siro&quot;)" style="--image-ratio: 2.24"></div>
         </div>
-      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
       <section class="project-section" aria-labelledby="section-1">
         <div class="section-copy">
@@ -53,7 +52,6 @@
           <div v-responsive-background="'/images/acm-branded-events/summer-of-bud-san-siro-lounge.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/summer-of-bud-san-siro-lounge.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Bud branded totem in the San Siro hospitality area&quot;)" style="--image-ratio: 1.24"></div>
           <div v-responsive-background="'/images/acm-branded-events/summer-of-bud-san-siro-backdrop.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/summer-of-bud-san-siro-backdrop.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Bud and AC Milan backdrop and totem at San Siro&quot;)" style="--image-ratio: 1.75"></div>
         </div>
-      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
       <section class="project-section" aria-labelledby="section-2">
         <div class="section-copy">
@@ -77,8 +75,8 @@
           <div v-responsive-background="'/images/acm-branded-events/corporate-casa-milan-dinner.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/corporate-casa-milan-dinner.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Partner dinner setup at Casa Milan&quot;)" style="--image-ratio: 1.38"></div>
           <div v-responsive-background="'/images/acm-branded-events/corporate-table-number.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/corporate-table-number.jpg" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;All Eyes on Milan table number&quot;)" style="--image-ratio: 0.73"></div>
         </div>
-      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
+      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       <ProjectNextPrevious
         thumbnail="/images/covers/hero/sourdata.jpg"
         class="column card-large biowhite sourdata"

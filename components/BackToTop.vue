@@ -39,8 +39,14 @@ export default {
       cancelAnimationFrame(this.frame)
       this.frame = requestAnimationFrame(() => {
         const scrolled = window.scrollY > Math.max(320, window.innerHeight * 0.6)
-        this.visible = scrolled && (window.innerWidth < 992 || this.hasSideRoom())
+        this.visible = scrolled && !this.footerInView() &&
+          (window.innerWidth < 992 || this.hasSideRoom())
       })
+    },
+    // The footer has its own links (LinkedIn, Mail): step aside once it shows.
+    footerInView() {
+      const footer = document.querySelector('footer.footer')
+      return !!footer && footer.getBoundingClientRect().top < window.innerHeight
     },
     // On desktop show the button only where it fits beside the content.
     hasSideRoom() {

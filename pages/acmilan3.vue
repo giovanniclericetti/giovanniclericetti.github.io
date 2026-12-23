@@ -19,7 +19,6 @@
           <div v-responsive-background="{ src: '/images/acm-events-matchday/GCR33836_K5K03rLd_20261102114032 3.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/GCR33836_K5K03rLd_20261102114032 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Kaká during the Emirates content production&quot;)" style="--image-ratio: 1.5"></div>
           <div v-responsive-background="{ src: '/images/acm-events-matchday/kaka-newspaper.jpg', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/kaka-newspaper.jpg" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Emirates branded editorial content&quot;)" style="--image-ratio: 0.67"></div>
         </div>
-        <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
       <section class="project-section" aria-labelledby="section-1">
         <div class="section-copy">
@@ -39,7 +38,6 @@
           <div v-responsive-background="{ src: '/images/acm-events-matchday/SRC_3770_XsFjWIcN_20251214112707 3.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/SRC_3770_XsFjWIcN_20251214112707 3.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Branded arch at the Christmas Village&quot;)" style="--image-ratio: 1.5"></div>
           <div v-responsive-background="{ src: '/images/acm-events-matchday/SRC_3968_wts7OfYI_20251214112648 3.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/SRC_3968_wts7OfYI_20251214112648 3.png" class="gallery-image" role="img" :aria-label="$t(&quot;Christmas Village activation desk&quot;)" style="--image-ratio: 1.5"></div>
         </div>
-        <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
       <section class="project-section" aria-labelledby="section-2">
         <div class="section-copy">
@@ -62,8 +60,8 @@
           <div v-responsive-background="{ src: '/images/acm-events-matchday/MM3_5117_0a36dvTx_20261019071035 2.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/MM3_5117_0a36dvTx_20261019071035 2.png" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Live match programming on the stadium screen&quot;)" style="--image-ratio: 1.5"></div>
           <div v-responsive-background="{ src: '/images/acm-events-matchday/MM1_1219_iHKGKyhq_20251215105709 2.png', fullResolution: true }" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-events-matchday/MM1_1219_iHKGKyhq_20251215105709 2.png" class="gallery-image" role="img" :aria-label="$t(&quot;Bud activation on the San Siro big screen&quot;)" style="--image-ratio: 1.5"></div>
         </div>
-        <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
+      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       <ProjectNextPrevious
         thumbnail="/images/covers/hero/acm.svg"
         class="column card-large biowhite acmilan"

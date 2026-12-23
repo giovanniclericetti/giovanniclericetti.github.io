@@ -21,7 +21,6 @@
           <div v-responsive-background="'/images/acm-clivet/postcard-hand.jpg'" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-clivet/postcard-hand.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Clivet contest postcard at San Siro&quot;)" style="--image-ratio: 1.5"></div>
           <div v-responsive-background="'/images/acm-clivet/postcards-seats.jpg'" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-clivet/postcards-seats.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Clivet postcards placed on the San Siro seats&quot;)" style="--image-ratio: 1.5"></div>
         </div>
-      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
       <section class="project-section" aria-labelledby="section-1">
         <div class="section-copy">
@@ -40,8 +39,8 @@
           <div v-responsive-background="'/images/acm-clivet/social-posts.jpg'" v-parallax data-parallax-image data-parallax-mode="frame" data-image-src="/images/acm-clivet/social-posts.jpg" class="gallery-image no-credit" role="img" :aria-label="$t(&quot;Clivet contest social media posts&quot;)" style="--image-ratio: 1.118"></div>
           <div v-responsive-background="'/images/acm-clivet/pitchside-led.jpg'" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-clivet/pitchside-led.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Clivet branding on the pitchside LED boards&quot;)" style="--image-ratio: 1.63"></div>
         </div>
-      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
+      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       <ProjectNextPrevious
         thumbnail="/images/acm-events-matchday/GCR24765_0PQcufMC_20261102113848 2.png"
         class="column card-large biowhite acmilan3"

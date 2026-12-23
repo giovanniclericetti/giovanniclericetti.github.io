@@ -40,7 +40,6 @@
         <div class="gallery-row venue-row">
           <div v-responsive-background="'/images/acm-partner-visibility/c1a270e6455dd652.jpg'" v-parallax data-parallax-image data-image-src="/images/acm-partner-visibility/c1a270e6455dd652.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Partner branding alongside the training pitch&quot;)" style="--image-ratio: 1924 / 1080"></div><div v-responsive-background="'/images/acm-partner-visibility/68c1649453b74a41.jpg'" v-parallax data-parallax-image data-image-src="/images/acm-partner-visibility/68c1649453b74a41.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Co-branded wayfinding at the Vismara Sports Centre&quot;)" style="--image-ratio: 1472 / 1080"></div><div v-responsive-background="'/images/acm-partner-visibility/53359ec6ea87445f.jpg'" v-parallax data-parallax-image data-image-src="/images/acm-partner-visibility/53359ec6ea87445f.jpg" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;PUMA House of Football entrance signage&quot;)" style="--image-ratio: 1417 / 1080"></div>
         </div>
-      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
       <section class="project-section" aria-labelledby="section-1">
         <div class="section-copy">
@@ -60,7 +59,6 @@
             <div v-responsive-background="'/images/acm-partner-visibility/4ad57687a0455563.jpg'" v-parallax data-parallax-image data-image-src="/images/acm-partner-visibility/4ad57687a0455563.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Partner backdrop for a flash interview&quot;)" style="--image-ratio: 1440 / 1080"></div>
           </div>
         </div>
-      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
       <section class="project-section" aria-labelledby="section-2">
         <div class="section-copy">
@@ -73,8 +71,8 @@
         <div class="gallery-row partner-row">
           <div v-responsive-background="'/images/acm-partner-visibility/0eda9cf12926c906.jpg'" v-parallax data-parallax-image data-image-src="/images/acm-partner-visibility/0eda9cf12926c906.jpg" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Banco BPM partnership on a stadium screen&quot;)" style="--image-ratio: 1417 / 1080"></div><div v-responsive-background="'/images/acm-partner-visibility/a621ac585fb8718a.jpg'" v-parallax data-parallax-image data-image-src="/images/acm-partner-visibility/a621ac585fb8718a.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Clivet pitch-side LED boards&quot;)" style="--image-ratio: 1907 / 1080"></div><div v-responsive-background="'/images/acm-partner-visibility/b124a2fd1b9b811b.jpg'" v-parallax data-parallax-image data-image-src="/images/acm-partner-visibility/b124a2fd1b9b811b.jpg" class="gallery-image mobile-hidden" role="img" :aria-label="$t(&quot;Clivet branding in the hospitality area&quot;)" style="--image-ratio: 1407 / 1080"></div>
         </div>
-      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       </section>
+      <p class="image-credits">{{ $t("Selected photographs are sourced from Getty Images and are used solely to provide visual context for the design work presented. All image rights remain with their respective copyright holders.") }}</p>
       <ProjectNextPrevious
         thumbnail="/images/acm-clivet/cover.jpg"
         class="column card-large biowhite acm-clivet"
