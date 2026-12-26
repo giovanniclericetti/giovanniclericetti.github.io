@@ -3,7 +3,7 @@
 </template>
 
 <script>
-import { inSeason, loadSnow, snow } from '~/utils/snow'
+import { inSeason } from '~/utils/snow'
 
 // Homepage only.
 const pages = { '/': 'home' }
@@ -38,15 +38,10 @@ export default {
   data: () => ({ snowing: false }),
   watch: {
     '$route.path': 'update',
-    enabled: 'update',
-  },
-  computed: {
-    enabled: () => snow.enabled,
   },
   mounted() {
     this.still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     this.caps = new Map()
-    loadSnow()
     this.update()
   },
   beforeDestroy() { this.stop() },
@@ -56,7 +51,7 @@ export default {
       this.clearCaps()
       this.stop()
       this.snowing = false
-      if (!available || !this.enabled) return
+      if (!available) return
       // After the page transition, then again once images have settled the layout.
       clearTimeout(this.settle)
       this.settle = setTimeout(() => this.placeCaps(), 700)
