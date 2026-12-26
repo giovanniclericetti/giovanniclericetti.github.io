@@ -50,8 +50,6 @@
         <h2>{{ $t('Data outside the EU') }}</h2>
         <p>{{ $t('Vercel and the other providers may process data in the United States. Vercel states that it is certified under the EU–U.S. Data Privacy Framework and uses standard contractual clauses where required.') }}</p>
 
-        <h2>{{ $t('Your rights') }}</h2>
-        <p>{{ $t('You can ask me for access to your data, or to correct, delete or restrict it, and you can object to its use. Write to the address above.') }}</p>
       </article>
     </div>
     <PortfolioFooter />
