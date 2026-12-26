@@ -7,11 +7,8 @@
 const inSeason = (day = new Date()) => day.getMonth() === 11 || (day.getMonth() === 0 && day.getDate() <= 6)
 const pages = { '/': 'home', '/about': 'about' }
 
-// The boxes snow settles on: their top edges.
-const boxes = [
-  '.university-card', '.random-card',
-  '.photobox', '.boxround', '.contact-tile', '.tile', '.aboutmephoto', '.boxcvmobile', '.socialboxsm', '.extras-box',
-].join(',')
+// The boxes snow settles on: the home cards, which have a solid top edge to rest on.
+const boxes = '.university-card, .random-card'
 
 // Two outlines of a snow cap, drawn on a 200 × 16 sheet with the box edge at the bottom.
 const caps = [
