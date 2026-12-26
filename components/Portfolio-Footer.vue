@@ -87,7 +87,7 @@ export default {
 
 /* Every footer link: underline measured from the middle of the text, so it sits the same distance below each word whatever the box height. */
 .footer .hover-underline-animation::after {
-  top: calc(50% + 0.5em);
+  top: calc(50% + 0.6em);
   bottom: auto;
 }
 
