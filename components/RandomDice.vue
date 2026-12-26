@@ -34,7 +34,7 @@ export default {
   display: flex;
   align-items: center;
   justify-content: center;
-  aspect-ratio: 584 / 640;
+  aspect-ratio: 1;
   overflow: hidden;
   background: linear-gradient(135deg, #FFA857, #FF4466);
   perspective: 260px;
