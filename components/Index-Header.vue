@@ -48,6 +48,10 @@ export default {
 .header-season .season-about a { display: flex; align-items: center; }
 /* The letters sit high in their line: nudged down to look centred on the icon. */
 .header-season .season-about { transform: translateY(2px); }
+/* On phones and tablets: just the switch and About Me. */
+@media (max-width: 991.98px) {
+  .header-season .season-home { display: none; }
+}
 
 a{
   text-decoration: none;
