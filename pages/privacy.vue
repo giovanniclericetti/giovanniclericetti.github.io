@@ -51,10 +51,7 @@
         <p>{{ $t('Vercel and the other providers may process data in the United States. Vercel states that it is certified under the EU–U.S. Data Privacy Framework and uses standard contractual clauses where required.') }}</p>
 
         <h2>{{ $t('Your rights') }}</h2>
-        <p>
-          {{ $t('You can ask me for access to your data, or to correct, delete or restrict it, and you can object to its use. Write to the address above. You can also complain to the Italian data protection authority, the') }}
-          <a href="https://www.garanteprivacy.it/" target="_blank" rel="noopener">Garante per la protezione dei dati personali</a>.
-        </p>
+        <p>{{ $t('You can ask me for access to your data, or to correct, delete or restrict it, and you can object to its use. Write to the address above.') }}</p>
       </article>
     </div>
     <PortfolioFooter />
