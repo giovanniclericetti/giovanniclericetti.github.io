@@ -27,7 +27,7 @@ const capImage = d => `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns=
 // The edge snow rests on, in page coordinates: { left, top, width, height } of the cap.
 function ledge(element, { kind, radius }) {
   if (kind === 'text') {
-    // Text: the snow rests on top of the letters, measured on the tallest one in this font.
+    // Text: the snow settles on the baseline, at the foot of the letters.
     const range = document.createRange()
     range.selectNodeContents(element)
     const letters = range.getClientRects()[0]
@@ -37,14 +37,10 @@ function ledge(element, { kind, radius }) {
     element.appendChild(mark)
     const baseline = mark.getBoundingClientRect().top
     mark.remove()
-    const style = getComputedStyle(element)
-    const pen = document.createElement('canvas').getContext('2d')
-    pen.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`
-    const lettersTop = baseline - pen.measureText(element.textContent.trim()).actualBoundingBoxAscent
-    const size = parseFloat(style.fontSize)
+    const size = parseFloat(getComputedStyle(element).fontSize)
     const height = Math.min(10, Math.max(5, size * 0.22))
     const inset = letters.width * 0.03
-    return { left: letters.left + inset, top: lettersTop - height + 2, width: letters.width - inset * 2, height }
+    return { left: letters.left + inset, top: baseline - height + 1, width: letters.width - inset * 2, height }
   }
   const box = element.getBoundingClientRect()
   const corner = radius ? box.width * radius : parseFloat(getComputedStyle(element).borderTopLeftRadius) || 0
