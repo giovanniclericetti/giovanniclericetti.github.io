@@ -5,6 +5,7 @@
     <PortfolioCursor />
     <BackToTop />
     <CvViewer />
+    <ChristmasSnow />
   </div>
 </template>
 
