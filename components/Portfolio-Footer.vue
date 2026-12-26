@@ -85,6 +85,12 @@ export default {
 
 .privacy-arrow { margin-left: 3px; }
 
+/* Every footer link: underline measured from the middle of the text, so it sits the same distance below each word whatever the box height. */
+.footer .hover-underline-animation::after {
+  top: calc(50% + 0.6em);
+  bottom: auto;
+}
+
 .footer-language {
   position: relative;
   justify-self: start;
