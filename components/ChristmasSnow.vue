@@ -40,7 +40,7 @@ function ledge(element, { kind, radius }) {
     const size = parseFloat(getComputedStyle(element).fontSize)
     const height = Math.min(10, Math.max(5, size * 0.22))
     const inset = letters.width * 0.03
-    return { left: letters.left + inset, top: baseline - height + 1, width: letters.width - inset * 2, height }
+    return { left: letters.left + inset, top: baseline - height + 3, width: letters.width - inset * 2, height }
   }
   const box = element.getBoundingClientRect()
   const corner = radius ? box.width * radius : parseFloat(getComputedStyle(element).borderTopLeftRadius) || 0
