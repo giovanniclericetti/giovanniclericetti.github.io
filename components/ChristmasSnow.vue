@@ -1,5 +1,11 @@
 <template>
-  <canvas v-if="snowing" ref="sky" class="snow-sky" aria-hidden="true" />
+  <div v-if="available" class="snow">
+    <canvas v-if="snowing" ref="sky" class="snow-sky" aria-hidden="true" />
+    <button type="button" role="switch" class="snow-switch" :aria-checked="String(enabled)" @click="toggle">
+      <span class="snow-switch-label">{{ $locale.state.language === 'it' ? 'Neve' : 'Snow' }}</span>
+      <span class="snow-switch-track" aria-hidden="true"><span class="snow-switch-knob" /></span>
+    </button>
+  </div>
 </template>
 
 <script>
@@ -35,31 +41,37 @@ function ledge(element, { radius }) {
 
 export default {
   name: 'ChristmasSnow',
-  data: () => ({ snowing: false }),
+  data: () => ({ available: false, enabled: true, snowing: false }),
   watch: {
     '$route.path': 'update',
   },
   mounted() {
     this.still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     this.caps = new Map()
+    // The visitor's choice is remembered between visits.
+    try { this.enabled = localStorage.getItem('snow') !== 'off' } catch (error) {}
     this.update()
   },
   beforeDestroy() { this.stop() },
   methods: {
+    toggle() {
+      this.enabled = !this.enabled
+      try { localStorage.setItem('snow', this.enabled ? 'on' : 'off') } catch (error) {}
+      this.update()
+    },
     update() {
-      const page = inSeason() && pages[this.$route.path.replace(/(.)\/$/, '$1')]
+      this.available = Boolean(inSeason() && pages[this.$route.path.replace(/(.)\/$/, '$1')])
       this.clearCaps()
-      if (!page) {
-        this.snowing = false
-        return this.stop()
-      }
+      this.stop()
+      this.snowing = false
+      if (!this.available || !this.enabled) return
       // After the page transition, then again once images have settled the layout.
       clearTimeout(this.settle)
       this.settle = setTimeout(() => this.placeCaps(), 700)
       clearTimeout(this.resettle)
       this.resettle = setTimeout(() => this.placeCaps(), 2500)
       if (document.fonts) document.fonts.ready.then(() => this.placeCaps())
-      if (!this.layer) this.start()
+      this.start()
     },
     start() {
       this.layer = document.createElement('div')
@@ -225,6 +237,56 @@ export default {
   pointer-events: none;
   z-index: 1030;
 }
+/* Small switch in the bottom right corner, left of the back-to-top button. */
+.snow-switch {
+  position: fixed;
+  right: calc(max(12px, env(safe-area-inset-right)) + 58px);
+  bottom: calc(max(16px, env(safe-area-inset-bottom)) + 10px);
+  z-index: 1035;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  height: 28px;
+  padding: 0 6px 0 11px;
+  border: 1px solid #dedede;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  color: #222;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+}
+.snow-switch:focus-visible { outline: 3px solid #ff4466; outline-offset: 3px; }
+.snow-switch-track {
+  position: relative;
+  width: 28px;
+  height: 16px;
+  border-radius: 999px;
+  background: #d6d3d3;
+  transition: background 0.2s ease;
+}
+.snow-switch[aria-checked="true"] .snow-switch-track { background: linear-gradient(135deg, #FFA857, #FF4466); }
+.snow-switch-knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease;
+}
+.snow-switch[aria-checked="true"] .snow-switch-knob { transform: translateX(12px); }
+@media (min-width: 992px) {
+  .snow-switch { right: 92px; bottom: 42px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snow-switch-track, .snow-switch-knob { transition: none; }
+}
+
 /* Snow caps sit in their own layer over the page, so boxes that clip their content still get them. */
 .snow-caps {
   position: absolute;
