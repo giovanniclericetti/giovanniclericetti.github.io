@@ -8,13 +8,11 @@ const inSeason = (day = new Date()) => day.getMonth() === 11 || (day.getMonth() 
 // Homepage only.
 const pages = { '/': 'home' }
 
-// Where snow settles: boxes rest it on their top edge, text on the top of its letters.
+// Where snow settles: on the top edge of these boxes.
 const targets = [
-  { selector: '.university-card, .random-card', kind: 'box' },
-  { selector: '.footer', kind: 'box' },
-  { selector: '.header-icon', kind: 'box', radius: 0.35 },
-  { selector: '.header a[href="/about"] h5', kind: 'text' },
-  { selector: '.homepage-intro .name', kind: 'text' },
+  { selector: '.university-card, .random-card' },
+  { selector: '.footer' },
+  { selector: '.header-icon', radius: 0.35 },
 ]
 
 // Two outlines of a snow cap, drawn on a 200 × 16 sheet with the edge at the bottom.
@@ -25,23 +23,7 @@ const caps = [
 const capImage = d => `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 16' preserveAspectRatio='none'><path fill='white' d='${d}'/><path fill='#e7edf6' d='M6 16C40 13 160 13 194 16Z'/></svg>`)}")`
 
 // The edge snow rests on, in page coordinates: { left, top, width, height } of the cap.
-function ledge(element, { kind, radius }) {
-  if (kind === 'text') {
-    // Text: the snow settles on the baseline, at the foot of the letters.
-    const range = document.createRange()
-    range.selectNodeContents(element)
-    const letters = range.getClientRects()[0]
-    if (!letters) return null
-    const mark = document.createElement('span')
-    mark.style.cssText = 'display:inline-block;width:0;height:0;vertical-align:baseline'
-    element.appendChild(mark)
-    const baseline = mark.getBoundingClientRect().top
-    mark.remove()
-    const size = parseFloat(getComputedStyle(element).fontSize)
-    const height = Math.min(10, Math.max(5, size * 0.22))
-    const inset = letters.width * 0.03
-    return { left: letters.left + inset, top: baseline - height + 3, width: letters.width - inset * 2, height }
-  }
+function ledge(element, { radius }) {
   const box = element.getBoundingClientRect()
   const corner = radius ? box.width * radius : parseFloat(getComputedStyle(element).borderTopLeftRadius) || 0
   const inset = Math.min(box.width / 4, Math.max(6, corner * 0.4))
@@ -123,7 +105,7 @@ export default {
         if (!edge || edge.width < 12) return
         // Long edges get several drifts side by side, so the lumps keep their size.
         const pieces = this.caps.get(element) || []
-        const wanted = Math.max(1, Math.round(edge.width / (target.kind === 'text' ? 110 : 260)))
+        const wanted = Math.max(1, Math.round(edge.width / 260))
         while (pieces.length < wanted) {
           const piece = document.createElement('span')
           piece.className = 'snow-cap'
