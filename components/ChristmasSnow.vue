@@ -180,8 +180,8 @@ export default {
       sky.height = this.height * ratio
       this.pen = sky.getContext('2d')
       this.pen.setTransform(ratio, 0, 0, ratio, 0, 0)
-      // Light snowfall: about one flake for every 11 000 px² of screen.
-      const count = Math.round(Math.min(180, Math.max(40, this.width * this.height / 11000)))
+      // Steady snowfall: about one flake for every 6 500 px² of screen.
+      const count = Math.round(Math.min(300, Math.max(70, this.width * this.height / 6500)))
       this.flakes = Array.from({ length: count }, () => this.flake(Math.random() * this.height))
     },
     flake(y = -6) {

@@ -40,6 +40,12 @@ export default {
 .header-season .season-switch { grid-column: 1; grid-row: 1; justify-self: start; }
 .header-season .season-home { grid-column: 2; grid-row: 1; }
 .header-season .season-about { grid-column: 3; grid-row: 1; justify-self: end; }
+/* No line box around the icon and the link: their middles line up exactly. */
+.header-season .season-switch,
+.header-season .season-home,
+.header-season .season-about { display: flex; align-items: center; }
+.header-season .season-home a,
+.header-season .season-about a { display: flex; align-items: center; }
 
 a{
   text-decoration: none;
