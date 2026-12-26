@@ -65,8 +65,7 @@
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
 
           <div style="padding:56.25% 0 0 0;position:relative;" class="projectbox">
-            <iframe :title="$t(project.bio + ' — video')" loading="lazy" src="https://player.vimeo.com/video/838849711?h=3e45c03c7b&title=0&byline=0&portrait=0"
-                    style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+            <ClickVideo provider="vimeo" video-id="838849711" hash="3e45c03c7b" :title="$t(project.bio + ' — video')" /></div>
 
         </b-col>
 

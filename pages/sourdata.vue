@@ -73,8 +73,7 @@
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
 
           <div style="padding:56.25% 0 0 0;position:relative;" class="projectbox">
-            <iframe :title="$t(project.bio + ' — video')" loading="lazy" src="https://player.vimeo.com/video/728646170?h=c26dc4bb98&title=0&byline=0&portrait=0"
-                    style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+            <ClickVideo provider="vimeo" video-id="728646170" hash="c26dc4bb98" :title="$t(project.bio + ' — video')" /></div>
 
         </b-col>
 
@@ -131,8 +130,7 @@
 
           <div style="padding:56.25% 0 0 0;position:relative;" class="projectbox">
 
-            <iframe :title="$t(project.bio + ' — video')" loading="lazy" src="https://player.vimeo.com/video/753126993?h=81c5baeaa7&title=0&byline=0&portrait=0"
-                    style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+            <ClickVideo provider="vimeo" video-id="753126993" hash="81c5baeaa7" :title="$t(project.bio + ' — video')" /></div>
 
         </b-col>
 
@@ -164,8 +162,7 @@
         <b-col cols="12" md="12" class=" py-md-3 py-2 px-3">
 
           <div style="padding:56.25% 0 0 0;position:relative;" class="projectbox">
-            <iframe :title="$t(project.bio + ' — video')" loading="lazy" src="https://player.vimeo.com/video/728645150?h=1e9d32eb71&title=0&byline=0&portrait=0"
-                    style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+            <ClickVideo provider="vimeo" video-id="728645150" hash="1e9d32eb71" :title="$t(project.bio + ' — video')" /></div>
 
         </b-col>
 

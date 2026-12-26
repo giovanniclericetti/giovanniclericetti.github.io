@@ -10,8 +10,8 @@ export function portfolioSeo(path, language = 'en') {
   const route = path.replace(/\/$/, '') || '/'
   const project = projects[route.slice(1)]
   const localized = language === 'it' ? italianSeo[route] : undefined
-  const title = localized ? localized.title : project ? `${project.title} — Giovanni Clericetti` : route === '/about' ? 'About — Giovanni Clericetti | Commercial & Brand Designer' : portfolioTitle
-  const description = localized ? localized.description : project ? project.bio : portfolioDescription
+  const title = localized ? localized.title : project ? `${project.title} — Giovanni Clericetti` : route === '/about' ? 'About — Giovanni Clericetti | Commercial & Brand Designer' : route === '/privacy' ? 'Privacy — Giovanni Clericetti' : portfolioTitle
+  const description = localized ? localized.description : project ? project.bio : route === '/privacy' ? 'How this portfolio handles visit statistics, embedded videos and your data.' : portfolioDescription
   const isPortfolioBanner = route === '/' || route === '/about'
   const imagePath = isPortfolioBanner ? '/images/social/giovanni-clericetti.jpg' : route === '/acmilan' ? '/images/covers/cards/milan-card.jpg' : route === '/acm-partner-visibility'
     ? '/images/acm-partner-visibility/preview_acm2.png'

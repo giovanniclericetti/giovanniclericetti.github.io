@@ -3,7 +3,7 @@
     <div class="footer-layout">
       <LanguagePicker class="footer-language" />
 
-      <p class="copyright">© <strong>Giovanni Clericetti, 2026</strong></p>
+      <p class="copyright">© <strong>Giovanni Clericetti, 2026</strong> · <NuxtLink to="/privacy" class="privacy-link">Privacy</NuxtLink></p>
 
       <nav class="footer-links" :aria-label="$t(&quot;Contact links&quot;)">
         <a href="https://www.linkedin.com/in/giovanniclericetti/" target="_blank" rel="noopener noreferrer" class="social hover-underline-animation">LinkedIn <span class="social-arrow" aria-hidden="true">↗</span></a>
@@ -76,6 +76,13 @@ export default {
   line-height: 1.4;
 }
 
+.privacy-link,
+.privacy-link:hover {
+  color: rgba(0, 0, 0, 0.7);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .footer-language {
   position: relative;
   justify-self: start;
@@ -100,6 +107,12 @@ export default {
   .social { font-size: 16px; }
   .footer-language { grid-column: 1; grid-row: 1; }
   .copyright { grid-column: 1 / -1; grid-row: 2; }
+}
+
+/* On phones and tablets the whole line is already dimmed to the same grey. */
+@media (max-width: 991.98px) {
+  .privacy-link,
+  .privacy-link:hover { color: inherit; }
 }
 
 </style>

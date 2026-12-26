@@ -60,7 +60,7 @@
           </div>
         </div>
         <div class="video-frame">
-          <iframe :title="$t(&quot;Rúben Amorim’s pre-derby press conference in front of the partner backdrop — video&quot;)" src="https://www.youtube.com/embed/KPzyqKGW5NA?rel=0&amp;playsinline=1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <ClickVideo provider="youtube" video-id="KPzyqKGW5NA" :title="$t(&quot;Rúben Amorim’s pre-derby press conference in front of the partner backdrop — video&quot;)" />
         </div>
         <a class="video-link" href="https://www.youtube.com/watch?v=KPzyqKGW5NA" target="_blank" rel="noopener">{{ $t("Watch on YouTube") }} ↗</a>
       </section>

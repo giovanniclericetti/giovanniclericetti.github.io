@@ -42,14 +42,14 @@
           <p><RichText :text="project.sections[2].description" /></p>
         </div>
         <div class="video-frame">
-          <iframe :title="$t(&quot;Emirates Hall of Fame celebration — video&quot;)" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7453011713374699520?compact=1" loading="lazy" allowfullscreen></iframe>
+          <ClickVideo provider="linkedin" video-id="7453011713374699520" :title="$t(&quot;Emirates Hall of Fame celebration — video&quot;)" />
         </div>
         <div class="gallery-row" style="--columns: 1.5fr 1.48fr">
           <div v-responsive-background="'/images/acm-hall-of-fame/gullit-award.jpg'" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-hall-of-fame/gullit-award.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Ruud Gullit with the Hall of Fame award&quot;)" style="--image-ratio: 1.5"></div>
           <div v-responsive-background="'/images/acm-hall-of-fame/ceremony-group.jpg'" v-parallax data-parallax-image data-parallax-travel="24" data-image-src="/images/acm-hall-of-fame/ceremony-group.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Hall of Fame ceremony on the San Siro pitch&quot;)" style="--image-ratio: 1.48"></div>
         </div>
         <div class="video-frame">
-          <iframe :title="$t(&quot;Ruud Gullit enters the AC Milan Hall of Fame — video&quot;)" src="https://www.youtube.com/embed/Rio97BMeDAw?rel=0&amp;playsinline=1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <ClickVideo provider="youtube" video-id="Rio97BMeDAw" :title="$t(&quot;Ruud Gullit enters the AC Milan Hall of Fame — video&quot;)" />
         </div>
         <a class="video-link" href="https://www.youtube.com/watch?v=Rio97BMeDAw" target="_blank" rel="noopener">{{ $t("Watch on YouTube") }} ↗</a>
       </section>

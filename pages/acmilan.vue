@@ -57,7 +57,7 @@
             <p>{{ $t(video.type) }}</p>
           </figcaption>
           <div class="video-frame">
-            <iframe :title="`${video.partner} — ${$t(video.type)} — video`" :src="`https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:${video.id}?compact=1`" loading="lazy" allowfullscreen></iframe>
+            <ClickVideo provider="linkedin" :video-id="video.id" :title="`${video.partner} — ${$t(video.type)} — video`" />
           </div>
         </figure>
       </section>
@@ -199,6 +199,7 @@ export default {
 }
 
 .video-frame {
+  position: relative;
   aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: var(--radius-medium, 20px);

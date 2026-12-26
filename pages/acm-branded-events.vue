@@ -18,7 +18,7 @@
           <p><RichText :text="project.sections[0].description" /></p>
         </div>
         <div class="linkedin-frame">
-          <iframe :title="$t(&quot;Christmas Party 2026 — video&quot;)" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7539668787382534144?compact=1" loading="lazy" allowfullscreen></iframe>
+          <ClickVideo provider="linkedin" video-id="7539668787382534144" :title="$t(&quot;Christmas Party 2026 — video&quot;)" />
         </div>
         <div class="gallery-row" style="--columns: 0.92fr 1.32fr 0.7fr">
           <div v-responsive-background="'/images/acm-branded-events/christmas-entrance.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/christmas-entrance.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Branded screens at the Christmas party entrance&quot;)" style="--image-ratio: 0.92"></div>
@@ -59,7 +59,7 @@
           <p><RichText :text="project.sections[2].description" /></p>
         </div>
         <div class="linkedin-frame">
-          <iframe :title="$t(&quot;Corporate Event — video&quot;)" src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7462461063725502464?compact=1" loading="lazy" allowfullscreen></iframe>
+          <ClickVideo provider="linkedin" video-id="7462461063725502464" :title="$t(&quot;Corporate Event — video&quot;)" />
         </div>
         <div class="gallery-row" style="--columns: 1.06fr 1.25fr 0.67fr">
           <div v-responsive-background="'/images/acm-branded-events/corporate-game-changers.jpg'" v-parallax data-parallax-image data-parallax-travel="32" data-image-src="/images/acm-branded-events/corporate-game-changers.jpg" class="gallery-image" role="img" :aria-label="$t(&quot;Game Changers corporate event materials&quot;)" style="--image-ratio: 1.06"></div>
@@ -120,6 +120,7 @@ export default {
 }
 
 .linkedin-frame {
+  position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
   overflow: hidden;
