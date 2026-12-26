@@ -3,7 +3,6 @@
     <span class="dice-hop">
       <span class="dice">
         <span v-for="(pips, side) in faces" :key="side" class="dice-face" :class="side">
-          <svg class="dice-ink" viewBox="0 0 100 100"><path :d="outlines[side]" /></svg>
           <span v-for="cell in pips" :key="cell" class="dice-pip" :style="{ gridArea: cell }" />
         </span>
       </span>
@@ -14,31 +13,8 @@
 <script>
 // Pips sit on a 3x3 grid ("row / column"); opposite faces add up to seven.
 const corners = ['1 / 1', '1 / 3', '3 / 1', '3 / 3']
-
-// A hand-drawn rounded square: a little wobble, and the line runs past its start.
-function outline(seed) {
-  const random = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647 - 0.5 }
-  const [lo, hi, r] = [5, 95, 17]
-  const centres = [[hi - r, lo + r], [hi - r, hi - r], [lo + r, hi - r], [lo + r, lo + r]]
-  const points = []
-  centres.forEach(([cx, cy], corner) => {
-    for (let step = 0; step <= 4; step++) {
-      const angle = (corner - 1 + step / 4) * Math.PI / 2
-      points.push([cx + r * Math.cos(angle), cy + r * Math.sin(angle)])
-    }
-  })
-  points.push(points[0], points[1])
-  const ink = points.map(([x, y]) => [x + random() * 3, y + random() * 3])
-  ink[ink.length - 1] = [ink[ink.length - 1][0] + 4, ink[ink.length - 1][1] + 2]
-  return ink.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`).join('')
-}
-const outlines = Object.fromEntries(
-  ['top', 'front', 'right', 'left', 'back', 'bottom'].map((side, i) => [side, outline(i * 7919 + 13)]),
-)
-
 export default {
   name: 'RandomDice',
-  data: () => ({ outlines }),
   computed: {
     faces: () => ({
       top: ['2 / 2'],
@@ -89,20 +65,6 @@ export default {
   background: #e9dcd8;
   transform: translateZ(-2px);
 }
-.dice-ink {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-  fill: none;
-  stroke: #29272b;
-  stroke-width: 2.2px;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  vector-effect: non-scaling-stroke;
-}
-.dice-ink path { vector-effect: non-scaling-stroke; }
 .dice-pip { width: calc(var(--size) * 0.18); height: calc(var(--size) * 0.18); border-radius: 50%; background: #1e1e1e; }
 .top { transform: rotateX(90deg) translateZ(calc(var(--size) / 2)); }
 .top .dice-pip { width: calc(var(--size) * 0.29); height: calc(var(--size) * 0.29); background: #ff4466; }
