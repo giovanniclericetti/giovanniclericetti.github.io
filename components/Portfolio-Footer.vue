@@ -78,7 +78,7 @@ export default {
 
 .privacy-link,
 .privacy-link:hover {
-  color: rgba(0, 0, 0, 0.7);
+  color: rgba(0, 0, 0, 0.5);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -109,10 +109,10 @@ export default {
   .copyright { grid-column: 1 / -1; grid-row: 2; }
 }
 
-/* On phones and tablets the whole line is already dimmed to the same grey. */
+/* On phones and tablets the whole line is already dimmed (opacity 0.7), so this lands on the same grey. */
 @media (max-width: 991.98px) {
   .privacy-link,
-  .privacy-link:hover { color: inherit; }
+  .privacy-link:hover { color: rgba(0, 0, 0, 0.72); }
 }
 
 </style>

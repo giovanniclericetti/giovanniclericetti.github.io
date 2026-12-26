@@ -97,7 +97,7 @@ export default {
   overflow: visible;
   fill: none;
   stroke: #29272b;
-  stroke-width: calc(var(--size) * 0.085);
+  stroke-width: calc(var(--size) * 0.06);
   stroke-linecap: round;
   stroke-linejoin: round;
 }
