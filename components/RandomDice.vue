@@ -18,7 +18,7 @@ const corners = ['1 / 1', '1 / 3', '3 / 1', '3 / 3']
 // A hand-drawn rounded square: a little wobble, and the line runs past its start.
 function outline(seed) {
   const random = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647 - 0.5 }
-  const [lo, hi, r] = [5, 95, 17]
+  const [lo, hi, r] = [1, 99, 20]
   const centres = [[hi - r, lo + r], [hi - r, hi - r], [lo + r, hi - r], [lo + r, lo + r]]
   const points = []
   centres.forEach(([cx, cy], corner) => {
@@ -28,8 +28,8 @@ function outline(seed) {
     }
   })
   points.push(points[0], points[1])
-  const ink = points.map(([x, y]) => [x + random() * 3, y + random() * 3])
-  ink[ink.length - 1] = [ink[ink.length - 1][0] + 4, ink[ink.length - 1][1] + 2]
+  const ink = points.map(([x, y]) => [x + random() * 2.5, y + random() * 2.5])
+  ink[ink.length - 1] = [ink[ink.length - 1][0] + 2, ink[ink.length - 1][1] + 1]
   return ink.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`).join('')
 }
 const outlines = Object.fromEntries(
@@ -42,10 +42,10 @@ export default {
   computed: {
     faces: () => ({
       top: ['2 / 2'],
-      front: ['1 / 1', '3 / 3'],
+      front: [...corners, '2 / 2'],
       right: ['1 / 3', '2 / 2', '3 / 1'],
       left: corners,
-      back: [...corners, '2 / 2'],
+      back: ['1 / 1', '3 / 3'],
       bottom: [...corners, '2 / 1', '2 / 3'],
     }),
   },
@@ -78,15 +78,15 @@ export default {
   grid-template: repeat(3, 1fr) / repeat(3, 1fr);
   place-items: center;
   padding: calc(var(--size) * 0.13);
-  border-radius: calc(var(--size) * 0.18);
+  border-radius: calc(var(--size) * 0.2);
   background: #fff;
 }
-/* Solid core: fills the gaps left by the rounded corners. */
+/* Ink core: fills the gaps left by the rounded corners, so the edges read as one thick line. */
 .dice-face::before {
   content: '';
   position: absolute;
   inset: 2px;
-  background: #e9dcd8;
+  background: #29272b;
   transform: translateZ(-2px);
 }
 .dice-ink {
@@ -97,20 +97,22 @@ export default {
   overflow: visible;
   fill: none;
   stroke: #29272b;
-  stroke-width: 2.2px;
+  stroke-width: calc(var(--size) * 0.085);
   stroke-linecap: round;
   stroke-linejoin: round;
-  vector-effect: non-scaling-stroke;
 }
 .dice-ink path { vector-effect: non-scaling-stroke; }
-.dice-pip { width: calc(var(--size) * 0.18); height: calc(var(--size) * 0.18); border-radius: 50%; background: #1e1e1e; }
+/* Slightly uneven dots, like ink pressed with a marker. */
+.dice-pip { width: calc(var(--size) * 0.19); height: calc(var(--size) * 0.21); border-radius: 52% 48% 50% 50% / 55% 50% 50% 45%; background: #29272b; }
+.dice-pip:nth-child(odd) { transform: rotate(-14deg); }
+.dice-pip:nth-child(even) { transform: rotate(10deg); }
 .top { transform: rotateX(90deg) translateZ(calc(var(--size) / 2)); }
-.top .dice-pip { width: calc(var(--size) * 0.29); height: calc(var(--size) * 0.29); background: #ff4466; }
+.top .dice-pip { width: calc(var(--size) * 0.2); height: calc(var(--size) * 0.17); }
 .bottom { transform: rotateX(-90deg) translateZ(calc(var(--size) / 2)); }
-.front { transform: translateZ(calc(var(--size) / 2)); background: #f6eeec; }
-.back { transform: rotateY(180deg) translateZ(calc(var(--size) / 2)); background: #f6eeec; }
-.right { transform: rotateY(90deg) translateZ(calc(var(--size) / 2)); background: #ebdfdc; }
-.left { transform: rotateY(-90deg) translateZ(calc(var(--size) / 2)); background: #ebdfdc; }
+.front { transform: translateZ(calc(var(--size) / 2)); }
+.back { transform: rotateY(180deg) translateZ(calc(var(--size) / 2)); }
+.right { transform: rotateY(90deg) translateZ(calc(var(--size) / 2)); }
+.left { transform: rotateY(-90deg) translateZ(calc(var(--size) / 2)); }
 
 @media (min-width: 768px) and (max-width: 991.98px) {
   .dice-frame { --size: 30px; }
