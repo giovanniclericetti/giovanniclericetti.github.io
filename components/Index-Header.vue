@@ -46,6 +46,8 @@ export default {
 .header-season .season-about { display: flex; align-items: center; }
 .header-season .season-home a,
 .header-season .season-about a { display: flex; align-items: center; }
+/* The letters sit high in their line: nudged down to look centred on the icon. */
+.header-season .season-about { transform: translateY(2px); }
 
 a{
   text-decoration: none;
