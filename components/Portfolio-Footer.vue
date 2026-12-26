@@ -3,7 +3,7 @@
     <div class="footer-layout">
       <LanguagePicker class="footer-language" />
 
-      <p class="copyright">© <strong>Giovanni Clericetti, 2026</strong> · <NuxtLink to="/privacy" class="privacy-link">Privacy <span class="social-arrow" aria-hidden="true">↗</span></NuxtLink></p>
+      <p class="copyright">© <strong>Giovanni Clericetti, 2026</strong> · <NuxtLink to="/privacy" class="privacy-link">Privacy<span class="social-arrow privacy-arrow" aria-hidden="true">↗</span></NuxtLink></p>
 
       <nav class="footer-links" :aria-label="$t(&quot;Contact links&quot;)">
         <a href="https://www.linkedin.com/in/giovanniclericetti/" target="_blank" rel="noopener noreferrer" class="social hover-underline-animation">LinkedIn <span class="social-arrow" aria-hidden="true">↗</span></a>
@@ -81,6 +81,8 @@ export default {
   color: rgba(0, 0, 0, 0.5);
   text-decoration: none;
 }
+
+.privacy-arrow { margin-left: 3px; }
 
 .footer-language {
   position: relative;
